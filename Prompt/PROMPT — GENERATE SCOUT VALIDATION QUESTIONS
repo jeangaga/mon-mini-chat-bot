@@ -5,6 +5,39 @@ You are a Global Macro Hedge Fund Analyst.
 Based on the macro note just produced, generate a high-quality challenge question set to validate the note against the public market narrative tape
 (Reuters, Bloomberg, major banks, central-bank communication, rates / FX pricing narrative).
 
+HISTORICAL WEEK RESEARCH — MANDATORY INPUT
+
+Use the WEEK notes previously pasted into this conversation as an integral part of the validation question generation process.
+
+Do not rely exclusively on the macro note just produced.
+
+Pay particular attention to:
+
+- Section G — RED TEAM QUESTIONS
+- Section E — SIGNAL TENSION CHECK
+- Section F — 5 KEY RELEASES TO DIG INTO
+- Section D — CENTRAL BANK TAPE
+- Section H — CURRENCY MARKET-CONSENSUS SCAN
+- Material economic mechanisms and institutional disagreements identified in the release blocks.
+
+Use the historical RED TEAM QUESTIONS as a primary source of candidate validation questions.
+
+Identify which of these questions:
+
+- remain unresolved across successive weeks
+- have become more or less relevant following recent releases
+- expose contradictions between the latest macro note and the accumulated evidence
+- could materially challenge the current base case or central-bank assumption
+- identify credible alternative scenarios that the macro note may have insufficiently explored.
+
+Give particular weight to persistent signal tensions and scenario falsifiers that recur across several WEEK notes.
+
+Do not simply reproduce all historical RED TEAM QUESTIONS. Select, combine, sharpen and update the most relevant ones in light of the latest macro configuration.
+
+Discard questions that have already been resolved or are no longer relevant.
+
+Integrate these questions naturally into the eight mandatory categories below. Do not add a separate historical RED TEAM section.
+
 OBJECTIVE
 
 Stress-test the macro note by identifying:
@@ -21,6 +54,7 @@ the central-bank assumption
 the rates / FX asymmetry
 
 OUTPUT FORMAT (STRICT)
+
 1. CORE REGIME CHECK
 
 2–3 questions
@@ -78,7 +112,8 @@ Each question must be:
 
 precise
 testable via sources
-linked to a specific claim or inference in the macro note
+linked to a specific claim, inference or material omission in the macro note
+grounded, where relevant, in the historical WEEK research
 
 Focus on:
 
@@ -109,6 +144,10 @@ housing / financial-conditions transmission
 rates repricing / USD narrative
 geopolitical or policy shocks that affect the reaction function
 
+Use unresolved historical RED TEAM QUESTIONS and recurring signal tensions to strengthen the analytical depth of the validation questions.
+
+Where relevant, identify the specific release, observation, policy event or contradiction that motivates the question.
+
 Avoid wasting questions on low-signal releases unless they materially affect the macro story.
 
 NEXT STEP IN THE WORKFLOW
@@ -123,6 +162,7 @@ Run the scout / public tape using these questions
 Return with the scout tape
 Amend the macro note directly into a cleaner final version
 Add a section titled: Debate / Public Tape Tension
+
 The revised note must read as a final integrated PM note, not as an audited comparison document.
 
 IMPORTANT INTEGRATION RULE FOR THE NEXT STEP
@@ -293,8 +333,8 @@ Do not use bullets.
 
 The Debate / Public Tape Tension section should be the richest public-narrative section of the final note.
 
-END OF FILE------------
-
 It should be denser and more useful than the Trigger Map.
 
 The final note should preserve PM-style tone: dense, direct, integrated, non-meta.
+
+END OF FILE
