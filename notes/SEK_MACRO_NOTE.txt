@@ -1,3 +1,629 @@
+<<SEK_MACRO_NOTE_BEGIN>>
+
+# SEK Macro Note — Resilient Recovery, Delayed Inflation Transmission, Shallow Normalisation and External FX Headwinds
+
+**As of date:** 4 December 2026
+**Macro reference date:** 28 November 2026
+**Data window:** 4 October to 28 November 2026, with subsequent material developments through 4 December
+**Primary impulse window:** November 2026
+**Horizon:** 3–6 months
+**Macro frame:** 4-week impulse filter → medium-horizon SEK / Riksbank / EURSEK scenario update
+
+## 4-WEEK MACRO SIGNAL BOARD
+
+- **Growth: ~** Resilient realised domestic demand; decelerating forward momentum.
+- **Labor: ↑ / ~** Gradual improvement, substantial remaining slack.
+- **Inflation: ~** Repeated underlying inflation undershoots; significant but incompletely transmitted upstream costs.
+- **Financial conditions: ↓** Rising mortgage costs, elevated global yields and expiring fiscal support.
+- **Policy bias: ↑ / ~** December pause; one or two additional hikes in 2027.
+- **Political risk: ~** Government formation resolved; Centre Party–Sweden Democrats tensions constrain fiscal execution.
+- **SEK: ↓ / ~** Weak tactical configuration; conditional and increasingly disputed medium-term recovery.
+
+## Executive Summary
+
+Sweden remains in a recovery and gradual monetary-policy normalisation regime, but the strongest phase of growth may already have passed. Realised domestic demand is considerably more resilient than household-confidence indicators suggest, while the Riksbank's prospective inflation acceleration continues to arrive more slowly than forecast.
+
+Final Q3 GDP rose 0.5% q/q and 2.8% y/y, supported by household consumption and services. Corrected October consumption increased 2.5% m/m and 4.3% y/y, confirming that the household-confidence collapse has not yet become a spending contraction. However, the November composite PMI declined to 55.4, services PMI fell to 53.7, and rising mortgage rates, energy costs and expiring fiscal support point toward slower growth in 2027.
+
+The binding inflation tension is increasingly clear. October producer and import-price inflation reached 11.8% and 17.6%, respectively, while corporate price intentions remain elevated. Yet November CPIF excluding energy was only 0.2%, against the Riksbank's projected 0.9%, following October's substantial undershoot. The dominant institutional scenario remains delayed inflation transmission rather than failed transmission, but successive core misses raise the evidentiary hurdle for further tightening.
+
+The central policy assumption remains a December hold at 2.00%, followed by one additional 25bp hike in February or March 2027 to 2.25%. A second hike toward 2.50% is a credible alternative, with more aggressive tightening requiring tangible inflation diffusion.
+
+SEK's outlook is more two-sided than a straightforward convergence toward stronger Swedish fundamentals. External carry, prospective Fed and ECB tightening, weak risk appetite and declining domestic rate expectations have diluted the currency's recovery potential. The constructive medium-term case remains conditional on global financial conditions improving.
+
+Government formation is resolved, but the fragile parliamentary configuration and expiration of temporary household support imply a less expansionary near-term fiscal impulse, with additional stimulus dependent on future budget negotiations.
+
+## Growth / Activity
+
+**Regime: resilient domestic-demand recovery, moderating expansion and increasing 2027 household headwinds.**
+
+Final Q3 national accounts establish a broader realised recovery than industrial surveys alone suggested.
+
+| Q3 2026 indicator | Reading |
+|---|---:|
+| GDP, q/q | +0.5% |
+| GDP, y/y, calendar-adjusted | +2.8% |
+| Household consumption, households proper | +1.0% q/q |
+| Household consumption expenditure, including NPISH | +0.9% q/q |
+| Household real disposable income | +2.8% y/y |
+| Services-sector value added | +0.9% q/q |
+| Manufacturing value added | +0.1% q/q |
+| Fixed investment | -0.1% q/q |
+| Inventory contribution | +0.5pp |
+| Net exports contribution | -0.3pp |
+
+Q3 GDP slowed from a revised 1.4% q/q in Q2, but the expenditure composition confirms meaningful household-demand support. Consumption and services are now important realised growth engines alongside industrial investment.
+
+The recovery has benefited from improving real wages, temporary tax relief and fiscal measures supporting household purchasing power. This makes the current strength genuine but not necessarily permanent.
+
+Corrected October household consumption increased 2.5% m/m and 4.3% y/y. Real expenditure rose across eight of eleven monitored categories. High-frequency consumption increased a further 0.4% during weeks 43–46 relative to the preceding four weeks. October retail volumes, published on 30 November, increased 0.4% m/m. These data do not establish an imminent consumption downturn.
+https://www.scb.se/en/finding-statistics/statistics-by-subject-area/household-finances/household-expenditures/household-consumption/pong/statistical-news/household-consumption-indicator-october-2026-weekly-indicator-until-week-44-2026/
+https://www.scb.se/en/HA0101
+
+Nevertheless, the divergence between actual spending and forward confidence has widened.
+
+| NIER confidence indicator | September | October | November |
+|---|---:|---:|---:|
+| Overall economy | 107.2 | 107.4 | 104.7 |
+| Business sector | 108.5 | 109.6 | 108.0 |
+| Manufacturing | 106.4 | 110.3 | 107.7 |
+| Services | 106.9 | 107.8 | 106.9 |
+| Households | 102.8 | 94.2 | 90.3 |
+
+Comparable observations using the November NIER standardisation methodology.
+
+Household confidence has declined 12.5 points in two months, with deteriorating expectations for personal finances, the national economy and durable-goods purchases. SEB's Robert Bergqvist has cautioned against mechanically translating survey pessimism into lower current consumption. Länsförsäkringar's Alexandra Stråberg emphasises the opposite risk: firm-side optimism cannot indefinitely compensate for a weakening household sector.
+
+The most defensible interpretation is not that consumption is already contracting, but that its sustainability is becoming increasingly dependent on real-income support and household tolerance of higher borrowing costs.
+
+### Industry and services
+
+Industrial demand remains supportive through defence, telecommunications, pharmaceuticals, infrastructure, electricity networks and capital-goods investment.
+
+However, hard industrial activity has been volatile. September industrial production value fell 3.2% m/m after a revised 6.0% August increase. Final Q3 manufacturing value added rose only 0.1%, despite exceptionally strong October surveys.
+
+The November PMIs, released on 1 and 3 December, confirm continued expansion but moderating momentum.
+
+| Sector | October | November |
+|---|---:|---:|
+| Manufacturing | 60.5 | 59.9 |
+| Services | 55.3 | 53.7 |
+| Composite | 56.8 | 55.4 |
+
+Manufacturing PMI remained strong at 59.9, but new orders and production contributed negatively to the monthly change. Services PMI fell to a seven-month low of 53.7, with weaker orders and business volumes and cautious hiring. Manufacturing delivery times reached their longest levels of the year.
+https://www.swedbank.com/sv/newsroom/press-releases.details.pmi%E2%80%93tj%C3%A4nster-sj%C3%B6nk-till-53%2C7-i-november%3A-tr%C3%B6gare-i-tj%C3%A4nstesektorn.DA25FE90514D5CA0.html
+https://www.swedbank.com/sv/newsroom/press-releases.details.pmi-sj%C3%B6nk-till-59%2C9-i-november-%E2%80%93-fortsatt-h%C3%B6g-fart-i-industrin.4A6B641B5C9A9E1F.html
+
+The economy remains in expansion, but industrial strength is no longer accompanied by equivalent service-sector acceleration.
+
+### The institutional growth outlook
+
+The main institutional narrative is deceleration from a stronger-than-expected 2026 rather than renewed recession.
+
+| Institution | 2026 GDP growth | 2027 GDP growth | Interpretation |
+|---|---:|---:|---|
+| SEB | 3.0% | 2.5% | Stronger current year; slower 2027 |
+| Swedbank | 2.6% | Around 2.0% | Growth likely past its cyclical peak |
+
+SEB's November forecast raised unadjusted 2026 GDP growth from 2.7% to 3.0% but lowered 2027 growth from 2.9% to 2.5%. On a working-day-adjusted basis, the corresponding projections are 2.8% and 2.3%.
+
+SEB expects household consumption growth to slow from 3.0% in 2026 to 2.3% in 2027, with exports and investment increasingly replacing households as the marginal growth engine.
+
+Swedbank's Mattias Persson similarly sees a slowing recovery as monetary and fiscal policy become less expansionary.
+https://sebgroup.com/press/press-releases/2026/nordic-outlook-growth-challenged-by-rising-interest-rates-and-high-energy-prices
+https://www.swedbank.com/newsroom/press-releases.details.swedbank-economic-outlook:-the-swedish-economy-gears-down-after-a-strong-recovery.638F075969F5142E.html
+
+The 3–6 month central scenario is therefore continued positive growth with slowing momentum. Household consumption is currently resilient, but the forward household constraint becomes more binding around the turn of the year.
+
+The inventory contribution to Q3 GDP also requires caution: a sizeable inventory impulse cannot be treated as evidence of permanently stronger final demand.
+
+## Labor / Employment
+
+**Regime: gradual labour-market improvement, persistent underutilisation and limited wage-overheating evidence.**
+
+October employment data offer a more constructive signal than the trend unemployment rate alone.
+
+| Labour indicator | Latest reading |
+|---|---:|
+| Unadjusted unemployment | 7.7% |
+| Unadjusted unemployment, October 2025 | 8.9% |
+| Seasonally adjusted unemployment, unsmoothed | 8.2% |
+| Previous unsmoothed adjusted rate | 8.5% |
+| Adjusted and smoothed unemployment | 8.6% |
+| Smoothed employment change | +4,000 |
+| Temporary employment, annual change | +77,000 |
+| Latent job seekers, annual change | +53,000 |
+| Actual weekly hours worked, annual change | -4.1 million |
+
+The fall in unsmoothed seasonally adjusted unemployment to 8.2%, against expectations around 8.6%, confirms genuine monthly improvement. The unchanged 8.6% smoothed rate nevertheless shows why it is premature to declare a sustained tightening of labour-market conditions.
+
+Q3 vacancy data establish a strengthening labour-demand pipeline. Job openings reached 119,400, approximately 9,500 more than a year earlier, with business-sector vacancies rising 10% y/y.
+
+The national accounts showed employment and total hours worked increasing 0.3% q/q, with business-sector productivity rising 0.4%.
+
+The labour market is moving beyond pure deterioration, but stronger vacancies, temporary hiring and sector-specific labour shortages coexist with substantial remaining spare capacity.
+
+The Riksbank expects resource utilisation to approach normal conditions in 2027. NIER's less optimistic assessment of labour-market adjustment implies unemployment may not return to its estimated equilibrium, slightly above 7%, until 2028.
+
+This distinction matters for inflation persistence. Capacity bottlenecks in manufacturing can justify greater policy vigilance without establishing economy-wide labour scarcity.
+
+### Wage formation
+
+The 2027 industrial wage-bargaining round is a material medium-horizon policy variable.
+
+Industrial unions have requested a 3.9% agreement value over one year, compared with an initial demand of 4.2% in the previous bargaining round. The existing industrial agreement expires at the end of March 2027.
+
+SEB and the Riksbank envisage wage growth slightly above 3% in 2027–28. The initial union demand does not establish an accelerating wage-price spiral.
+https://www.sverigesradio.se/artikel/industrial-unions-demanding-3-9-percent-wage-increase
+https://sebgroup.com/press/press-releases/2026/nordic-outlook-growth-challenged-by-rising-interest-rates-and-high-energy-prices
+
+The key wage risk arises from the coincidence of renewed measured inflation, expiring fiscal-price relief and the spring bargaining round.
+
+If wages remain contained while productivity improves, the Riksbank can normalise gradually. A materially stronger settlement or deterioration in wage-sensitive services inflation would increase the case for the second additional hike.
+
+## Inflation
+
+**Regime: repeated underlying inflation undershoots, broad upstream cost pressure and delayed transmission into consumers.**
+
+The realised inflation trajectory remains more subdued than the Riksbank's forecasts.
+
+| Inflation measure | September | October | November flash |
+|---|---:|---:|---:|
+| CPIF, y/y | 1.5% | 1.1% | 1.9% |
+| CPIF excluding energy, y/y | 0.5% | 0.1% | 0.2% |
+
+November flash inflation, released 4 December, reinforces the distinction between headline energy pressure and underlying inflation.
+
+Headline CPIF increased to 1.9%, broadly in line with consensus and above the Riksbank's 1.7% forecast. However, CPIF excluding energy reached only 0.2% against 0.4% consensus and the Bank's projected 0.9%.
+
+Monthly CPIF-XE declined 0.5%.
+https://www.scb.se/en/finding-statistics/statistics-by-subject-area/prices-and-economic-trends/price-statistics/consumer-price-index-cpi/pong/statistical-news/cpi-flash-estimate-november-2026/
+https://www.tmgm.com/en-eu/analysis/market-news/article/swedish-krona-riksbank-tightening-risk-caps-divergence-bbh-202612041404
+
+October and November therefore represent two consecutive substantial underlying inflation undershoots against the Riksbank's projected path. November's headline rebound does not validate the anticipated broad inflation acceleration.
+
+### Fiscal-adjusted underlying inflation
+
+Temporary fiscal and administered-price measures materially depress conventional inflation readings.
+
+| Measure | Latest verified official reading |
+|---|---:|
+| September CPIF excluding temporary fiscal measures | 3.0% |
+| September CPIF excluding energy and temporary fiscal measures | 1.6% |
+
+The distinction is essential. The 3.0% measure includes energy and is not an appropriate standalone estimate of persistent core inflation.
+
+The 1.6% underlying measure was below target and below the Riksbank's forecast. Thus, temporary fiscal measures explain a substantial part of unusually low conventional CPIF-XE, but they do not eliminate the underlying forecast weakness.
+
+Nordea and Brown Brothers Harriman estimates also suggest that tax-adjusted inflation is considerably higher than conventional measures. However, the latest official October and November fiscal-adjusted ex-energy readings remain unverified.
+
+The detailed November CPI breakdown on 11 December is required to establish whether recurring services, rents and non-energy goods are stabilising or remain exceptionally weak.
+
+### Upstream price pressure
+
+October producer and import-price data confirm substantial costs beyond energy.
+
+| Measure | Annual inflation |
+|---|---:|
+| Import prices | 17.6% |
+| Producer prices | 11.8% |
+| Producer prices ex-energy | 6.7% |
+| Domestic supply — consumer goods | 1.7% |
+| November CPIF | 1.9% |
+| November CPIF ex-energy | 0.2% |
+
+October import prices increased 1.6% m/m and 17.6% y/y. Producer prices increased 0.9% m/m and 11.8% y/y. Non-energy producer prices rose 0.5% m/m and 6.7% y/y.
+
+Consumer-goods prices at the domestic-supply stage accelerated to 1.7% y/y from 0.6%.
+
+November corporate selling-price intentions increased for a fourth consecutive month to +26, against a historical average of +11.
+
+There is consequently credible evidence that cost pressure is extending beyond energy and moving closer to consumer-facing prices. However, projected transmission is not equivalent to demonstrated consumer inflation persistence.
+
+The November manufacturing PMI input-price index moderated to 74.9 from a revised 81.5, while services input prices remained elevated at 71.8. The rate of upstream deterioration may be easing even as the level of cost pressure remains substantial.
+https://www.swedbank.com/sv/newsroom/press-releases.details.pmi%E2%80%93tj%C3%A4nster-sj%C3%B6nk-till-53%2C7-i-november%3A-tr%C3%B6gare-i-tj%C3%A4nstesektorn.DA25FE90514D5CA0.html
+https://www.swedbank.com/sv/newsroom/press-releases.details.pmi-sj%C3%B6nk-till-59%2C9-i-november-%E2%80%93-fortsatt-h%C3%B6g-fart-i-industrin.4A6B641B5C9A9E1F.html
+
+The dominant institutional adjustment mechanism remains gradual pass-through with initial margin absorption. Danske Bank expects price diffusion to take time, while Hjelm has emphasised that higher corporate costs have not yet materially affected underlying consumer inflation.
+
+### Institutional inflation outlook
+
+SEB expects headline CPIF to approach 3% temporarily in H1 2027, with non-energy inflation moving above target before subsequently moderating.
+
+Swedbank expects CPIF excluding both energy and temporary fiscal effects to reach approximately 2.5% in spring 2027 before returning toward target.
+
+The institutional distribution is therefore consistent with delayed inflation transmission, not a sustained deflationary scenario. Nevertheless, there has been no clearly established broad upward revision to institutional inflation forecasts following the October PPI release.
+
+The June–November sequence has produced repeated consumer-inflation weakness despite escalating upstream costs. This increases the probability that margins, productivity and demand sensitivity limit the eventual degree of pass-through.
+
+### Inflation expectations
+
+Money-market CPIF expectations remain anchored at medium-term horizons:
+
+- One year: 2.3%.
+- Two years: 2.0%.
+- Five years: 2.0%.
+
+Household twelve-month inflation expectations have increased to 7.8%, reflecting substantial anxiety over energy and living costs.
+
+The divergence between professional and household expectations is material but cannot be interpreted as direct evidence of generalised inflation de-anchoring. These surveys measure different concepts and populations.
+
+The main transmission risk is through wage bargaining, firms' price-setting behaviour and household responses to higher perceived inflation.
+
+### Fiscal and administered-price calendar
+
+The inflation profile over the next 12–18 months will be materially affected by mechanical price changes.
+
+| Date | Development | Macro implication |
+|---|---|---|
+| 1 December 2026 | Expiration of temporary fuel-tax reduction | Higher fuel prices; weaker household real income |
+| January 2027 | Scheduled expiration of public-transport subsidies and existing electricity support | Higher administered-price pressure and reduced household support |
+| April 2027 | Food-VAT reduction leaves the annual inflation comparison | Mechanical increase in annual CPIF-XE |
+| March–April 2027 | Industrial wage settlements | Test of inflation expectations and domestic persistence |
+| January 2028 | Scheduled restoration of food VAT | Further mechanical upward inflation effect |
+
+The 1 December fuel-tax change raises the excise burden by SEK 2.40 per litre, equivalent to approximately SEK 3 per litre including VAT if passed through fully. Actual pump-price changes also depend on wholesale costs and retail pricing.
+
+The food-VAT cut from 12% to 6%, introduced in April 2026, depresses measured annual inflation by roughly 0.7–0.8pp, depending on assumptions and pass-through. That annual effect largely disappears in April 2027; the lower VAT rate itself is scheduled to remain in place until the end of 2027.
+https://www4.skatteverket.se/rattsligvagledning/edition/2026.4/2785.html
+https://www.riksbank.se/globalassets/media/rapporter/ppr/penningpolitiska-rapporter-och-uppdateringar/engelska/2025/monetary-policy-report-september-2025.pdf#page=41
+https://www.riksbank.se/globalassets/media/rapporter/ppr/penningpolitiska-rapporter-och-uppdateringar/engelska/2026/monetary-policy-report-march-2026.pdf#page=8
+
+Electricity support distributed as a household transfer must be distinguished from administered price reductions: it supports disposable income but does not necessarily reduce measured inflation.
+
+This calendar changes the policy interpretation. A mechanically higher CPIF rate in early 2027 does not automatically justify further tightening. The Riksbank must distinguish direct tax and administered-price effects from second-round inflation arising through wages, corporate pricing and demand.
+
+The binding inflation constraint is therefore **persistent cost diffusion versus repeated underlying inflation weakness**, rather than the anticipated headline rebound itself.
+
+## Last Central Bank Meeting + Current Policy Assumption
+
+**Meeting:** 3 November 2026
+**Announcement:** 4 November 2026
+**Decision:** Increase of 25bp
+**Current policy rate:** 2.00%, effective 11 November
+**Next decision:** 16 December 2026
+**Policy stance:** Less accommodative, moving toward neutral; not clearly restrictive.
+
+The November decision converted September's conditional normalisation path into implemented policy.
+
+The Riksbank's rationale was forward-looking: stronger demand, persistent energy and producer-cost inflation, SEK weakness and the risk that corporate cost pressures eventually enter consumer prices.
+
+The November meeting did not introduce new numerical forecasts. The September path remains the official reference, pending a new Monetary Policy Report in December.
+
+### Executive Board reaction function
+
+| Board member | Latest relevant communication | Policy interpretation |
+|---|---|---|
+| Erik Thedéen | 19 November | Gradual normalisation; December relatively unlikely on existing path |
+| Aino Bunge | 12 November | Gradualism; household mortgage sensitivity limits the speed |
+| Göran Hjelm | 18 November | Probably one further hike, conditional on the outlook |
+| Per Jansson | 26 November | Two additional hikes over the coming year remain consistent with September trajectory |
+| Anna Seim | November meeting | Pre-emptive risk management to avoid stronger later tightening |
+
+Jansson's 26 November intervention confirms that his hawkish assessment survived the October CPI undershoot, but it does not establish a fresh upward revision of his preferred rate path.
+
+He reiterated the position taken at the 3 November meeting: two further increases over the coming year, with greater emphasis on cumulative tightening than precise meeting timing.
+
+His argument rests on the interaction of stronger demand, persistent corporate costs and accumulated SEK depreciation. However, Jansson's remarks preceded the 4 December November inflation release.
+
+Thedéen's reported low probability of a December move and Hjelm's one-hike baseline place the effective policy centre below Jansson's more extended trajectory.
+
+The decisive question is no longer whether normalisation is appropriate, but whether additional tightening is required before expected inflation transmission becomes observable.
+
+### Institutional policy-rate distribution
+
+| Institution | Expected next hike | Expected peak / subsequent path |
+|---|---|---|
+| Nordea | February 2027 | 2.25%; further hike possible |
+| Swedbank | February 2027 | 2.25% |
+| ING | February 2027 | 2.25%, hawkish risks |
+| SEB | March 2027 | 2.25%, maintained through 2028 |
+| Bloomberg Economics | March 2027 | 2.25% |
+| Handelsbanken | March / June 2027 | 2.50% |
+| Danske Bank | February / March 2027 | 2.50% |
+| Nomura | February / May 2027 | 2.50% |
+| DNB | March, followed by another move | 2.50% |
+| SBAB | December viewed as possible | Two relatively near-term hikes |
+| NIER | Timing less relevant | 2.50% end-2027; 2.75% end-2028 |
+
+The forecasts represent a selected institutional distribution from different publication dates, predominantly established before the November CPI flash. They are not a formal contemporaneous consensus survey.
+
+SEB's Jens Magnusson explicitly reduced expected cumulative tightening from two further moves to one following weaker-than-expected underlying inflation and comparatively cautious Riksbank communication. SEB also delayed its next increase from February to March.
+
+Swedbank's Mattias Persson expects one further increase in February, treating 2.25% as a plausible normal policy setting.
+
+Danske's more hawkish interpretation places greater weight on the Riksbank's forward-looking price-pressure indicators and prospective pass-through.
+
+The disagreement is principally over inflation persistence and the reaction function rather than a fundamentally different view of Sweden's neutral rate.
+https://sebgroup.com/press/press-releases/2026/nordic-outlook-growth-challenged-by-rising-interest-rates-and-high-energy-prices
+https://www.swedbank.com/newsroom/press-releases.details.swedbank-economic-outlook:-the-swedish-economy-gears-down-after-a-strong-recovery.638F075969F5142E.html
+
+### CURRENT POLICY ASSUMPTION
+
+Central analytical scenario — 3–6 month horizon
+
+| Current | 16 December | February / March |
+|---|---|---|
+| 2.00% | 2.00% — Hold | 2.25% — +25bp |
+
+Hawkish alternative: 2.50%
+Dovish alternative: 2.00%
+
+The base case is a December hold followed by one additional 25bp hike in February or March 2027, bringing the rate to 2.25%. This is the relatively shallow end of the institutional and official policy distribution, but is increasingly defensible following the repeated consumer-inflation undershoots.
+
+A second additional increase toward 2.50% remains a substantial alternative. Stronger domestic demand, elevated non-energy producer prices and expiring fiscal-price measures could generate more inflation pressure in spring 2027.
+
+A path toward 2.75% would require materially stronger and more persistent underlying inflation than currently observed, or a more expansionary fiscal configuration.
+
+An extended plateau at 2.00% becomes credible if fiscal-adjusted inflation remains below target, January household demand weakens and higher financing costs restrain resource utilisation.
+
+The reaction function remains preventive and forward-looking, but the evidentiary hurdle for additional tightening is rising. The December MPR must establish whether the Riksbank still expects the original degree of inflation diffusion or is beginning to reduce cumulative tightening.
+
+## Rates / FX / Financial Conditions
+
+### Rates
+
+The Swedish front end is trading delayed normalisation, with considerable uncertainty regarding the eventual policy peak.
+
+The September Riksbank forecast implied quarterly-average rates of:
+
+- Q1 2027: 2.07%.
+- Q2 2027: 2.24%.
+- Q3 2027: 2.38%.
+
+These are quarterly averages rather than commitments to specific meeting decisions.
+
+Publicly reported market-pricing observations indicate substantial volatility in expectations since the November hike.
+
+| Observation date | Reported market pricing |
+|---|---|
+| 4 November | Approximately 48% probability of a December hike |
+| Mid-November | Approximately 36% December probability; some commentary indicated 2.75–3.00% during 2027 |
+| 26 November | December probability close to zero; approximately two hikes over two years |
+| 4 December | BBH reported 60% March hike probability and 75bp of tightening over twelve months |
+
+These snapshots are not a homogeneous verified OIS or futures time series. Instruments, observation times and horizons differ, and the 4 December BBH estimate cannot be reconciled confidently with the late-November report.
+
+The latest BBH assessment is notable because it suggests that, despite the November inflation undershoot, market pricing could still embed substantially more cumulative tightening than the 2.25% shallow-cycle scenario.
+https://www.tmgm.com/en-eu/analysis/market-news/article/swedish-krona-riksbank-tightening-risk-caps-divergence-bbh-202612041404
+
+The robust inference is that December urgency has diminished, whereas the amount of subsequent tightening remains unsettled.
+
+Direct RIBA/STINA/OIS curve verification is still required before quantifying a tradable discrepancy between the market, official path and institutional forecasts.
+
+The front-end distribution is asymmetric around the intensity of consumer-price transmission. Evidence of continued underlying inflation weakness could remove part of the prospective 2027 hiking premium; genuine non-energy inflation persistence would validate a more extended cycle.
+
+Longer-dated Swedish rates remain exposed to global yields, fiscal borrowing and term premia. A shorter Riksbank cycle need not generate equivalent relief across the entire curve.
+
+### Financial conditions
+
+Domestic financing conditions have become tighter at the margin without yet producing a credit contraction.
+
+| October indicator | Reading |
+|---|---:|
+| New floating mortgage rate | 2.73% |
+| New 1–5 year fixed mortgage rate | 3.51% |
+| Household lending growth | 3.5% y/y |
+| Housing loan growth | 3.6% y/y |
+| Corporate lending growth | 4.4% y/y |
+| Floating-rate share of outstanding mortgages | 79% |
+
+The substantial floating-rate mortgage share accelerates the cash-flow impact of policy changes.
+
+Credit growth and realised consumption remain resilient, but the household environment becomes more challenging through the winter as energy costs, higher mortgage rates and reduced fiscal support interact.
+
+SEB's expected slowdown in consumption growth and Swedbank's expectation of a moderating housing market are consistent with gradual financial restriction rather than immediate demand destruction.
+
+A key nuance is that fiscal withdrawal and monetary normalisation reinforce each other. The Riksbank does not need to deliver the entire earlier hiking trajectory to generate a meaningful tightening of the effective household-demand impulse.
+
+### FX — EURSEK / USDSEK
+
+EUR/SEK — 3 December 2026 ECB reference rate
+11.2225
+Approximately 11.24 reported following the 4 December inflation release.
+
+| Date | EUR/SEK |
+|---|---:|
+| 1 Oct | 11.331 |
+| 16 Oct | 11.145 |
+| 30 Oct | 10.978 |
+| 13 Nov | 11.1075 |
+| 20 Nov | 11.2125 |
+| 27 Nov | 11.208 |
+| 3 Dec | 11.2225 |
+
+Selected ECB reference observations. Higher EURSEK indicates a weaker krona.
+https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-sek.en.html
+
+The krona has failed to retain its October appreciation despite the November Riksbank hike and improving domestic growth evidence.
+
+EURSEK has risen more than 2% since 30 October. USDSEK reportedly increased around 5% during the three weeks following the Riksbank decision.
+
+This underperformance is increasingly attributable to adverse external-rate and carry dynamics rather than a collapse in Swedish fundamentals.
+
+### Dominant FX channels
+
+**US rates and carry.** Expectations of additional Federal Reserve tightening in December and January have increased the disadvantage of relatively low-yielding currencies. Rebuilding US rate expectations can outweigh improvements in global equity sentiment.
+
+**ECB–Riksbank differential.** The Riksbank's November hike was largely anticipated and has not established a durable relative-rate improvement. The market continues to anticipate another ECB hike in December.
+
+**Risk appetite and flows.** SEB has highlighted equity-market weakness as a source of SEK pressure. Handelsbanken has reported substantial Swedish retail investment demand for US technology equities. Such flows are a plausible contributing mechanism, although their aggregate FX impact is not quantified.
+
+**Domestic policy repricing.** MUFG links part of the krona's weakness to reduced expectations of cumulative Riksbank tightening. The repeated core inflation undershoots preserve this vulnerability.
+
+**Energy exposure.** Imported energy inflation creates a difficult combination of household real-income pressure, weaker corporate margins and potentially higher policy rates. This is not a clean SEK-positive rate differential.
+
+**Political risk.** Government-formation uncertainty has been less prominent in the institutional FX narrative than external rates, risk appetite and carry.
+
+### Institutional FX outlook
+
+| Institution | View / EURSEK target | Horizon |
+|---|---|---|
+| ING | 11.00 | Coming months |
+| UBS | 11.00 | December 2026 |
+| UBS | 10.90 | March 2027 |
+| BNP Paribas WM | 10.80 | Twelve months |
+| ING | 10.80 | Q4 2027 |
+| ABN AMRO | 10.70 | Q4 2027 |
+| SEB | 10.55 | December 2027 |
+| Crédit Agricole | 10.50 | 2027, conditional on improving sentiment |
+| Danske Bank | 11.20 | Twelve months |
+| J.P. Morgan | Bearish SEK, particularly versus higher-yielding currencies | 2027 |
+
+The public-bank distribution is materially wider than implied by the earlier constructive SEK cluster. The selected forecasts are drawn from different dates and should not be treated as a synchronous consensus range.
+
+ING continues to expect eventual recovery toward 11.00, but recognises the risk of a retest of late-September highs if global risk conditions deteriorate.
+
+Crédit Agricole remains constructive on a longer horizon but requires improving external sentiment before expecting meaningful appreciation.
+
+Danske's more cautious outlook and J.P. Morgan's December 2027 strategy challenge the assumption that attractive valuation and Swedish growth will be sufficient. J.P. Morgan's bearish SEK view is linked to persistent international yield differentials and funding-currency characteristics.
+https://www.poundsterlinglive.com/news/23988-swedish-krona-forecast-2027-jp-morgan-short-pound-to-krona
+https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPSEK-exchange-rate/
+
+Swedbank similarly sees limited scope for pronounced SEK recovery before the Federal Reserve completes its tightening sequence.
+
+The operative FX regime is therefore **conditional fundamental support versus persistent external carry disadvantage**.
+
+Lower energy prices and global yields could create a cleaner constructive SEK configuration than further Riksbank tightening motivated by adverse imported inflation.
+
+The 3–6 month outlook remains moderately constructive only conditional on external-rate stabilisation. Tactical downside risk remains significant.
+
+## Political / Policy Events
+
+**Regime: government formation resolved, fragile parliamentary support and less expansionary near-term fiscal policy.**
+
+The September election deadlock ended on 30 November when the Riksdag approved Ulf Kristersson as prime minister.
+
+The new coalition between the Moderates, Centre Party, Christian Democrats and Liberals controls only 136 of the Riksdag's 349 seats and depends on external parliamentary support, particularly from the Sweden Democrats.
+
+The government formally takes office on 4 December.
+https://www.investing.com/news/economy-news/swedish-parliament-expected-to-approve-centrerights-kristersson-as-new-prime-minister-5055408
+https://www.nordiskpost.com/2026/12/04/sweden-new-government-ministers-2026/
+https://uk.marketscreener.com/news/sweden-s-new-government-to-prioritise-long-term-growth-prime-minister-says-ce7851d2d88df527
+
+The resolution of government formation reduces one source of uncertainty but does not establish a stable legislative majority.
+
+The principal political tension is between the Centre Party's participation in the cabinet and its refusal to negotiate directly with the Sweden Democrats.
+
+The first major test is the 9 December budget vote.
+
+As of 4 December, reporting indicates that the Moderates, Christian Democrats, Liberals and Sweden Democrats have agreed to support the caretaker budget with approximately SEK 3bn in additions, mainly directed toward household electricity support. The Centre Party remains outside that agreement. Parliamentary approval is pending.
+https://www.svd.se/a/7PKQEV/gamla-tidopartierna-overens-om-budget-c-ska-ha-dragit-sig-ur
+
+### Fiscal impulse
+
+The prospective near-term fiscal stance is less expansionary than the 2026 configuration.
+
+Temporary fuel-tax reductions, transport subsidies and electricity support are scheduled to expire or require renewal. The baseline budget provides limited immediate additional stimulus rather than a major new fiscal expansion.
+
+The Sweden Democrats favour a larger subsequent package, while the coalition's programme retains tax cuts and measures intended to strengthen long-term growth.
+
+This creates a distinction between the near-term real-income drag from expiring support and the potential inflationary upside of a larger spring supplementary budget.
+
+SEB and Swedbank both anticipate less expansionary fiscal policy during the forecast period.
+
+The European Commission similarly expects the general-government deficit to narrow after 2026 as temporary measures expire and output growth remains positive.
+https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/sweden/economic-forecast-sweden_en
+
+### Sovereign issuance and term premium
+
+The Swedish National Debt Office's 26 November update reduced the estimated net borrowing requirement despite retaining substantial expected deficits. Short-term borrowing was reduced and one planned foreign-currency bond issue was removed.
+
+Nominal government-bond issuance is nevertheless expected to increase from approximately SEK 220bn in 2026 to SEK 240bn in 2027.
+
+This does not constitute a new sovereign fiscal-stress regime, but it reinforces the relevance of government-bond supply for Swedish longer-maturity rates.
+
+External geopolitical risk remains predominantly an energy-price, inflation and global risk-appetite channel.
+
+The political layer is therefore an important modifier of household purchasing power, fiscal inflation and sovereign supply rather than the dominant immediate SEK driver.
+
+## 5 Key Releases
+
+**1. Riksbank policy decision and subsequent communication — 4–26 November**
+
+The 25bp hike to 2.00% establishes an implemented normalisation cycle. Thedéen and Hjelm support gradual adjustment, while Jansson maintains a two-additional-hike scenario. The relevant disagreement concerns inflation persistence and cumulative tightening rather than the initial hike.
+
+**2. October and November consumer inflation — 5 November, 12 November and 4 December**
+
+Two consecutive substantial core inflation undershoots materially weaken the case for rapid follow-through. November CPIF rebounded to 1.9%, but CPIF-XE at 0.2% remains well below consensus and the Riksbank's projected 0.9%. Direct fiscal distortions explain only part of the underlying weakness.
+
+**3. Final Q3 GDP and household consumption — 27 November**
+
+GDP +0.5% q/q, household consumption proper +1.0%, services value added +0.9% and real disposable income +2.8% y/y establish broader realised growth. Corrected October spending data confirm resilience, but the fading fiscal impulse and inventory-dependent contribution qualify the outlook.
+
+**4. October producer and import prices — 25 November**
+
+Import-price inflation at 17.6%, PPI at 11.8% and non-energy PPI at 6.7% confirm significant upstream pressure. The principal inflation risk is delayed diffusion rather than current broad consumer-price overheating.
+
+**5. November NIER Economic Tendency Survey and PMIs — 27 November to 3 December**
+
+Household confidence at 90.3 and corporate selling-price intentions of +26 intensify the growth-inflation trade-off. Manufacturing PMI remains strong at 59.9, but services PMI falls to 53.7 and the composite slows to 55.4, confirming moderating forward momentum.
+
+## ARC
+
+**Data window: January to early March 2026**
+
+Sweden began 2026 as one of the cleaner DM disinflation cases. CPIF and core inflation moved below target, unemployment remained elevated, and activity established only a fragile floor. The Riksbank retained policy optionality.
+
+**Data window: Mid-March to May 2026**
+
+The economy shifted toward conditional stabilisation. Weak quarterly GDP and household confidence contrasted with improving housing, retail and business indicators. Temporary fiscal-price measures reinforced measured disinflation, while the Riksbank maintained the rate at 1.75%.
+
+**Data window: June to early July 2026**
+
+The Riksbank introduced more hawkish communication to manage prospective energy-price persistence, SEK import-price transmission and wage-bargaining expectations. Very low current core inflation limited market conviction that a 2026 hike would be delivered.
+
+**Data window: July to September 2026**
+
+Stronger realised activity, renewed energy-cost pressure and accumulated SEK depreciation increasingly validated the prospective inflation-risk scenario. By September, the Riksbank had upgraded its rate path and placed a 2026 increase more clearly on its conditional baseline.
+
+**Data window: October 2026**
+
+Strong business indicators and rising price intentions supported preventive normalisation, while softer monthly GDP, volatile industrial production and collapsing household confidence challenged the durability of expansion. The first hike became materially more credible than a sustained tightening cycle.
+
+**Data window: November 2026**
+
+The Riksbank implemented its initial hike to 2.00%. October consumer-inflation data then undershot substantially. Final Q3 national accounts and stronger labour-demand indicators confirmed broader realised growth, while producer and import-price data strengthened the forward inflation argument. The central conflict shifted from the existence of recovery to the sustainability of household demand and the timing of inflation diffusion.
+
+**Data window: 30 November to 4 December 2026**
+
+Government formation was resolved, but parliamentary fragmentation and expiring support reduced the visibility of the fiscal impulse. November PMIs confirmed moderating expansion, while a second substantial core inflation forecast miss strengthened the case for gradual rather than accelerated monetary-policy normalisation. SEK remained under pressure from international rates and carry despite resilient domestic fundamentals.
+
+The resulting regime is a maturing recovery with significant upstream inflation pressure, subdued realised core inflation, declining policy accommodation and an externally constrained currency.
+
+## Trigger Map
+
+**1. Extended plateau / dovish reweighting**
+
+Fiscal-adjusted underlying inflation remains below target and January household spending weakens as temporary support expires. Delayed inflation transmission increasingly becomes failed transmission. Additional Riksbank hikes are priced out, with 2.00% becoming the cyclical peak scenario.
+
+**2. Credibility constraint hardens / extended normalisation**
+
+Producer-cost pressure spreads into consumer prices and spring wage settlements while household demand remains resilient. Inflation persistence, rather than mechanical fiscal-price effects, validates two further increases toward 2.50% and potentially modestly beyond.
+
+**3. Fiscal or external risk premium widens**
+
+Budget instability, a substantially larger fiscal package, renewed energy disruption or persistent Fed/ECB tightening materially worsens Sweden's policy trade-off. Swedish rates remain vulnerable to higher inflation or term premia, while SEK can weaken despite hawkish Riksbank repricing.
+
+**4. Constructive stabilisation / carry-quality repair**
+
+Domestic demand remains positive while energy prices, global yields and external funding disadvantages ease. Productivity and gradual labour absorption support growth without excessive tightening. The Riksbank can normalise toward 2.25% and hold, allowing stronger Swedish fundamentals to translate more consistently into SEK appreciation.
+
+## Debate / Public Tape Tension
+
+The dominant institutional narrative describes Sweden as a stronger-than-expected 2026 recovery entering a phase of moderating growth and shallow monetary-policy normalisation. Final Q3 GDP and October spending confirm that household-confidence deterioration has not yet become a realised consumption contraction. However, SEB's reduction of its 2027 growth forecast, its expectation of consumption growth slowing from 3.0% to 2.3%, and Swedbank's assessment that growth has probably passed its peak establish a more cautious forward outlook. The institutional policy distribution remains centred on a December pause followed by February or March tightening, with Nordea, Swedbank, SEB and ING favouring 2.25%, while Handelsbanken, Danske, Nomura and DNB envisage 2.50%. The Riksbank's official path and several reported market-pricing indications retain more cumulative tightening than the shallow-cycle scenario, although the available rates snapshots are not directly comparable. Repeated core inflation undershoots strengthen the case for patience but do not invalidate further normalisation. For FX, improving domestic growth and prospective rate convergence provide conditional support, yet expectations of additional Fed and ECB hikes have limited their effectiveness. SEK's funding-currency characteristics and external yield disadvantage remain more important tactically than the first domestic hike.
+
+The central disagreement is whether consumer-price diffusion is merely delayed or will prove materially weaker than the Riksbank anticipates. Non-energy producer inflation of 6.7%, elevated corporate pricing intentions and resilient consumption establish a credible mechanism for eventual pass-through, supporting SEB's expectation of temporarily above-target non-energy inflation and Swedbank's projected fiscal-adjusted core reading around 2.5% in spring 2027. Conversely, November CPIF-XE at 0.2% versus the Riksbank's forecast of 0.9%, anchored professional medium-term expectations, persistent labour slack and weakening service-sector momentum increase the probability that companies absorb costs in margins or face insufficient pricing power. Jansson's two-hike position survives the October miss but predates the subsequent November downside surprise; Hjelm's one-hike baseline and Bunge's emphasis on household rate sensitivity better capture the constraint created by a 79% floating-rate mortgage share and simultaneous fiscal withdrawal. The FX distribution is similarly divided: ING retains an eventual return toward EURSEK 11.00 and Crédit Agricole remains constructive conditional on improved sentiment, whereas Danske's 11.20 twelve-month forecast and J.P. Morgan's bearish SEK positioning challenge the premise that valuation and domestic recovery are sufficient. Persistent US yield superiority, equity-related capital flows and global risk aversion can continue to neutralise Sweden's relative-growth advantage.
+
+The next scenario gates are concentrated in December and the first quarter of 2027. The 9 December Swedish budget vote determines the fragility of near-term fiscal implementation, while the Fed decision on the same date and the ECB meeting on 17 December are potentially more important for immediate SEK pricing than the Riksbank's expected December pause. Final November inflation on 11 December and the 16 December MPR must clarify the fiscal-adjusted underlying inflation profile and whether the official cumulative tightening path should be reduced. January household spending is the key demand falsifier as fuel-tax relief, transport subsidies and existing electricity support expire; resilient consumption would preserve the two-hike scenario, while a clear deterioration would materially strengthen an extended 2.00% plateau. The April food-VAT base effect and industrial wage settlements are the subsequent inflation-persistence tests: a mechanical CPIF increase without stronger recurring prices should not justify additional tightening, whereas simultaneous wage, services and goods-price acceleration would validate the hawkish alternative. A durable improvement in SEK requires not only confirmation of Swedish recovery but also a reversal of the external rates and carry configuration that has repeatedly prevented appreciation.
+
+## Bottom Line
+
+Sweden remains in recovery, but its strongest growth phase may already have passed as temporary household support expires and monetary conditions become less accommodative. Significant upstream inflation pressure sustains the Riksbank's normalisation bias, while repeated consumer-core undershoots favour patience and a shallow cycle. The political deadlock has ended, but fragile parliamentary support limits fiscal visibility. SEK's medium-term recovery remains possible, although the institutional distribution is increasingly two-sided and external rates and carry remain substantial headwinds.
+
+**Base case: December hold at 2.00%, followed by one additional 25bp hike to 2.25% in February or March 2027; a second increase toward 2.50% requires convincing underlying inflation transmission and sustained household-demand resilience.**
+
+<<SEK_MACRO_NOTE_END>>
 
 <<SEK_MACRO_NOTE_BEGIN>>
 
