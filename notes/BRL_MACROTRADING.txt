@@ -1,0 +1,67 @@
+<<BRL_MACROTRADING_BEGIN>>
+
+BRL — MACRO TRADING DESK
+Status: INITIALIZED — provisional design / catch-up not yet performed
+State initialized: 7 December 2026
+Last analytical update: Not yet performed
+
+A. RESEARCH BASELINE & COVERAGE
+
+MACRO NOTE
+File: notes/BRL_MACRO_NOTE.txt
+As-of date: 5 December 2026
+Primary 4-week impulse window: 1–28 November 2026
+Macro and public tape update: 29 November–5 December 2026.
+GitHub blob: 4d37a95bdee06f0230e810368ae58479292a7b4a
+
+WEEK NOTES
+File: notes/BRL_WEEK.txt
+Latest saved data window: 22–28 November 2026
+GitHub blob: b5a403003b863462221c9d2f77f569c10cd10a4e
+
+CENTRAL BANK FEED
+Separate source file and coverage date: Not yet verified.
+
+CATCH-UP & MARKET COVERAGE
+Last macro catch-up: Not yet performed.
+Last central-bank catch-up: Not yet performed.
+Last market intelligence update: Not yet performed.
+Initial macro gap assessment: Review material developments from 29 November 2026 to the present, accounting for developments selectively incorporated in the latest MACRO NOTE. Do not equate its as-of date with exhaustive release coverage.
+
+B. MACRO CATCH-UP
+
+No catch-up research integrated yet.
+
+C. CENTRAL-BANK CATCH-UP
+
+No catch-up research integrated yet.
+
+D. MARKET INTELLIGENCE
+
+No live market research integrated yet.
+
+E. MARKET EXPECTATIONS, POSITIONING & VALUATION
+
+No current market pricing, positioning, flows, valuation or consensus observations verified yet.
+
+F. TRADING THESIS & ONGOING DEBATES
+
+No new Trading Desk assessment or user positions recorded yet. Consult the latest MACRO NOTE for the structural baseline; do not treat it as a live trading assessment.
+
+G. UPCOMING CATALYSTS & OPEN QUESTIONS
+
+- Establish the separate CENTRAL BANK FEED source and coverage date.
+- Complete targeted macro and central-bank catch-up.
+- Establish relevant current market pricing, recent catalysts and outstanding trading debates when requested.
+
+PROVISIONAL MAINTENANCE RULES
+- Saved research is the starting point, never the endpoint.
+- Maintain one rolling file per currency; do not reproduce the permanent research archives.
+- Track actual coverage dates independently for each stream.
+- Retain uncovered material macro and central-bank research; remove it from the catch-up sections once adequately covered by finalized research.
+- Timestamp and source market observations; distinguish verified evidence, professional commentary and analytical inference.
+- Preserve the evolving trading thesis and relevant debate; do not treat stale market observations as current.
+- Integrate validated external Scout contributions into the relevant section, with attribution.
+- Keep this structure flexible during the design and testing phase.
+
+<<BRL_MACROTRADING_END>>
