@@ -3,6 +3,7 @@
 BRL — MACRO TRADING DESK
 Status: INITIALIZED — provisional design / catch-up not yet performed
 State initialized: 7 December 2026
+Research baseline references checked: 8 December 2026
 Last analytical update: Not yet performed
 
 A. RESEARCH BASELINE & COVERAGE
@@ -19,14 +20,18 @@ File: notes/BRL_WEEK.txt
 Latest saved data window: 22–28 November 2026
 GitHub blob: b5a403003b863462221c9d2f77f569c10cd10a4e
 
-CENTRAL BANK FEED
-Separate source file and coverage date: Not yet verified.
+CENTRAL BANK RESEARCH
+Primary detailed source: notes/BRL_WEEK.txt — section D. CENTRAL BANK TAPE in each relevant finalized block.
+Latest saved central-bank tape window: 22–28 November 2026 (policy remarks on 23 November; FX liquidity operations on 25 November). Coverage is not exhaustive; the tape discloses source and search limitations.
+Supplementary source: notes/BRL_MACRO_NOTE.txt — monetary policy assessment includes selected early-December Galípolo remarks; public tape update through 5 December 2026.
+Read the embedded WEEK central-bank tape first; consult any additional separate feed or supplied Scout material if available. A separate central-bank file is not required.
 
 CATCH-UP & MARKET COVERAGE
 Last macro catch-up: Not yet performed.
 Last central-bank catch-up: Not yet performed.
 Last market intelligence update: Not yet performed.
 Initial macro gap assessment: Review material developments from 29 November 2026 to the present, accounting for developments selectively incorporated in the latest MACRO NOTE. Do not equate its as-of date with exhaustive release coverage.
+Initial central-bank gap assessment: Review communications and policy developments from 29 November 2026 to the present, accounting for selected updates already integrated in the MACRO NOTE.
 
 B. MACRO CATCH-UP
 
@@ -50,14 +55,13 @@ No new Trading Desk assessment or user positions recorded yet. Consult the lates
 
 G. UPCOMING CATALYSTS & OPEN QUESTIONS
 
-- Establish the separate CENTRAL BANK FEED source and coverage date.
 - Complete targeted macro and central-bank catch-up.
 - Establish relevant current market pricing, recent catalysts and outstanding trading debates when requested.
 
 PROVISIONAL MAINTENANCE RULES
 - Saved research is the starting point, never the endpoint.
 - Maintain one rolling file per currency; do not reproduce the permanent research archives.
-- Track actual coverage dates independently for each stream.
+- Track actual coverage dates independently for each stream, even when macro and central-bank research are stored in the same WEEK file.
 - Retain uncovered material macro and central-bank research; remove it from the catch-up sections once adequately covered by finalized research.
 - Timestamp and source market observations; distinguish verified evidence, professional commentary and analytical inference.
 - Preserve the evolving trading thesis and relevant debate; do not treat stale market observations as current.
