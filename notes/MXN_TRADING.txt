@@ -1,0 +1,275 @@
+<<MXN_TRADING_BEGIN>>
+
+MXN — MACRO TRADING DESK
+Status: INITIALIZATION v0.1 — provisional rolling trading state (BRL pilot architecture)
+State initialized / last analytical update: 8 December 2026, Paris time
+Latest verified market observation: Banxico 8 December interbank closing rate, 14:10 Mexico City / 21:10 Paris publication convention (not a streaming quote)
+Research horizon: 3–6 months; impulse 1 November–8 December; recent market sessions 2–8 December.
+
+PM FLASH
+Mexico is experiencing a narrow recovery, not an outright recession, but domestic demand breadth is weaker than aggregate headline consumption/investment suggests. Banxico's 6.25% conditional hold is supported by the Governor's previously missed 3 December speech and unanimous December hold expectations in the latest Citi survey. The actual 10.5% 2027 minimum-wage increase intensifies the structural-services-cost debate without constituting a large surprise relative to the prior 10–11% indications.
+USD/MXN closed at 19.8794 on 8 December. Three consecutive sessions of weakness through Monday extended to four on Tuesday, even after Monday's dollar correction. The immediate market question is not whether the Fed hikes 25bp (substantially discounted), but the new 2027 rate path, the resulting carry differential and whether the Mexican CPI composition validates Banxico's pass-through assumption.
+Strategic assessment: weak conviction in sustained MXN appreciation; conditional recovery possible if US rates/volatility ease and trade relief becomes binding. Local rates have a separate potential asymmetry: a credible hold could unwind the reported 2027 tightening premium without requiring another cut. This is a research thesis, not an order or personalized investment recommendation.
+
+A. RESEARCH BASELINE & COVERAGE
+
+Source inventory (main branch, retrieved 8 Dec 2026):
+- notes/MXN_MACRO_NOTE.txt, blob e938c0af5e2f2ab1f20346f45c646228439f51da. Latest marked block: reference 28 Nov, updated through 5 Dec; main impulse 1–28 Nov, with selected early-Dec developments.
+- notes/MXN_WEEK.txt, blob 81697e1493e69ec3eac670a5e9c54a77bb206c2e. Latest frozen window 29 Nov–5 Dec; preceding blocks 22–28 Nov, 15–21 Nov, 1–14 Nov. The latest week's designated Reuters scope contains only one release (S&P manufacturing PMI); Section D contains policy tape, H contains FX consensus. Not a comprehensive domestic release calendar.
+- notes/BRL_TRADING.txt, blob 17d75533de14e91b0eaf75e3d750d3c8dfe1abea. Methodology only; not a Mexico fundamental source.
+- notes/MXN_TRADING.txt: not present before this initialization (file-specific GitHub 404 while other files accessible).
+- No permanent archive changes made. All below marked CATCH-UP remain in this trading file until incorporated in a subsequent validated permanent note.
+
+COVERAGE LEDGER — distinguish archive cutoff from research depth
+Macro: latest archive window ends 5 Dec; selected actual releases in MACRO NOTE and WEEK extend to 1 Dec, with later selected commentary. Supplementary calendar-oriented sweep 1–8 Dec finds omitted business confidence, remittances, auto sales, private consumption and investment within already-covered calendar dates; additionally 7 Dec consumer confidence, auto full report and wage decision. New data verified to 7 Dec; 8 Dec IMSS scheduled date uncertain and results not established. Not a claim of exhaustive routine publication capture. Targeted high-impact coverage satisfactory; residual items below.
+Central bank: saved WEEK documents 29 Nov (Heath), 30 Nov (Mejía), 4 Dec (Heath reporting). Targeted official speech/presentation index and five-member media search through 8 Dec recover Governor Rodríguez's 3 Dec ABM speech and education-related Contacto speech, plus 1 Dec issue of Expansión with Heath's previously missed interview. No independently verified new policy speech since 5 Dec. Distinguish interview conduct date from publication. Succession remains unresolved.
+Market: saved close and consensus through 4 Dec; refreshed official CA18 closing series through 8 Dec; professional Monex tape 7 Dec close and 8 Dec US open, Reuters 7 Dec. Peer reference rates through 7 Dec (IMF); CFTC observation 1 Dec, released 4 Dec; narrow set of local bond references dated 7 Dec; market-implied Banxico path remains a reported 4 Dec estimate, not a fresh swap curve.
+Expectations: Banxico survey 1 Dec (responses 18–27 Nov, archive); Citi 7 Dec primary release; BBVA December research edition retrieved on 8 Dec (exact publication day not independently established beyond edition date and current retrieval). No fresh post-FOMC data used.
+
+Sources: permanent files as above; primary research links included at point of use. All release and market observation dates below are dated 2026 unless otherwise specified. Prices USD/MXN (more pesos per USD = weaker peso). For data use source-specific convention, not a mixture of FIX, interbank close, retail or LSEG close.
+
+B. MACRO SCENARIO — 3–6 MONTHS
+
+REGIME
+Uneven cyclical recovery entering slower sequential growth; incomplete disinflation and a near-neutral, externally constrained monetary stance. Strong Q2/Q3 GDP and external trade coexist with weak auto/industrial employment, declining confidence and vulnerable domestic demand breadth. Structural FX risk is shifting from high-carry attraction toward carry quality and policy credibility.
+
+Growth: Q2 +1.6%, Q3 +0.9% q/q, Q3 +3.3% y/y in archive vintage; September IGAE -0.7% m/m and industrial production -1.4%. Banxico 26 Nov annual growth forecast 1.9% 2026 / 2.0% 2027; its 1 Dec survey median Q4 roughly flat, mean -0.25% q/q, mean contraction probability 38.23%. New September expenditure data confirm selective recovery but imported goods and public investment account for much of the positive impulse; November confidence suggests moderation. BBVA's December research edition raises growth to 1.9% / 2.3% with upside bias, explicitly more constructive on cyclical investment and domestic demand. This is a meaningful counter-scenario, not an observed Q4 acceleration. Trade/technology concentration keeps base case a weak Q4 then gradual recovery.
+Labor: October ENOE unemployment 3.0%, employment -185k y/y; October IMSS registrations 23.088m (+1.3% y/y), different concept and partly influenced by platform inclusion. BBVA estimates October seasonally adjusted formal jobs excluding platforms flat m/m, +1.0% y/y, and sees +1.8%/+2.4% year-end formal jobs growth in 2026/27. Industrial PMI employment weakness (31 months) persists. Rising statutory wages support incomes but may raise informality/labor-intensive prices. Estimate of aggregate slack remains uncertain.
+Inflation: October headline/core 3.75%/3.80%; first-half Nov 3.96%/3.68%, services 4.17%, with Buen Fin promotional effects and energy/agriculture shocks. October producer inflation 5.60%; manufacturing intermediate prices 6.84%. The lagged pass-through from autumn peso depreciation is the binding forward test, not yet observed one-for-one transmission. Wage policy and workweek reform create services-cost risks. Citi sees end-2027 headline/core 3.90%/3.85%, versus Banxico Q4 2027 3.0%/3.0%; BBVA expects headline 3.7% and core 3.6% in 2027/28. Neither private-sector projection fully validates target convergence.
+Monetary policy: 6.25% after 5 Nov 25bp cut, effective 6 Nov; 3–2 split. Extended conditional hold remains base 3–6 months. Ex-ante real rate approximately 2.36% using archived 3.89% twelve-month inflation expectation; compare Banxico neutral range 1.8–3.6% with uncertainty. BBVA judges real rate below central neutral estimate. Fed baseline hike on 9 Dec would reduce differential from 225bp to 200bp using upper target bound. BBVA sees a further Fed hike in January, taking it to 175bp assuming Banxico unchanged; not a predetermined trigger. Banxico need not follow Fed mechanically, but volatility, inflation expectations and import costs limit autonomy.
+Fiscal/Pemex: better-than-programmed Q3 fiscal execution in archive, but projected 2027 broad deficit 3.9% GDP and Pemex support ~MXN81bn constrain long-term credibility. BBVA December outlook sees 2027 deficit 4.0% and debt 55.8% GDP, an insufficient adjustment for stabilization; estimates deficits near 2.4% needed to hold debt at that level in 2027–30. BBVA's conditional debt-near-60% scenario is a forecast sensitivity, not a current rating action. No new verified fiscal shock or rating change since archive cutoff.
+External: October exports +30.2% y/y (archive), exceptional electronics/US AI equipment demand; imported input content limits domestic value added. Autos are a major weak link, with Nov production -7.7% y/y and exports -7.5%. October remittances improve markedly in USD; more transfer value, not more transactions. Trade improvement is a genuine external cushion, not proof of broad industrial expansion or immediate portfolio inflows.
+Political: possible US bilateral Section 232 tariff relief for autos, steel and aluminium at 14–15 Dec G20 is a binary catalyst, not resolution of USMCA uncertainty. No binding text or implementation verified. Jonathan Heath leaves Banxico 31 Dec; reported potential successor María del Carmen Bonilla Rodríguez, no formal nomination/ratification verified. Credentials do not establish voting behavior.
+
+SCENARIO MAP (qualitative, no invented probabilities)
+Base: conditional 6.25% hold, slow Q4 then recovery, partial disinflation, FX near-term vulnerable; medium-term strength conditional on relief in USD rates and trade risks.
+Constructive MXN: less hawkish Fed path and falling global volatility, credible Banxico hold, demonstrable tariff relief, improving domestic manufacturing/capex breadth. Currency risk premium compresses; local bonds can benefit without needing aggressive cuts.
+Dovish local rates but fragile MXN: post-discount genuine core disinflation and persistent slack, market hike premium unwinds. If renewed easing increases carry compression without US relief, peso may still weaken.
+Adverse: renewed Fed tightening, persistent services/core goods inflation, longer or sharper import-cost transmission, perceived Board credibility deterioration or failed tariff relief. Weak MXN with higher risk premium; possible Banxico reversal, not automatic support for currency.
+Growth upside (BBVA challenge): sustained equipment investment, domestic goods/services demand and formal employment broaden recovery, reducing slack; supports growth and trade but can also limit disinflation and local duration upside.
+
+Scenario breakers: consistent rise in core goods and services net of discounts; sustained collapse of domestic hard demand; binding tariff deal/no deal; actual Board appointment and subsequent communication; materially changed Fed expectations; structural sovereign-risk evidence. USD/MXN level alone is not proof of policy failure; pace, market functioning, and inflation transmission matter.
+
+C. MACRO IMPULSE — ROLLING 4–6 WEEKS
+
+Window: 1 Nov–8 Dec, using permanent archives and new supplementary evidence.
+State transition: interrupted pause / 25bp cut -> extended conditional hold amid prospective Fed hikes -> mixed Q3 exit -> localized Nov order improvement but broader confidence weak -> policy/carry vulnerability intensifies as wages rise and FX approaches 20.
+
+SCOREBOARD (direction, with incremental evidence)
+Growth ~ | Improved realized September aggregate investment/consumption but weak domestic composition; November auto production/exports and confidence soften. No broad acceleration.
+Labor ~ | IMSS/ENOE divergence, continued factory employment losses. No new November IMSS print established; actual statutory wage increase 10.5%.
+Inflation ~ / upside tail | Core disinflation baseline remains; near-term full CPI pending. Wage increase confirms forward cost pressure; no new CPI actual before 9 Dec.
+Financial conditions - | FX deteriorates; front-end/local risk pricing remains high. Long yields relatively stable, risk-adjusted carry adverse. Broad credit stress not verified.
+Policy constraint - | Hold guidance reconfirmed explicitly; US hike and cost pressures limit easing optionality. Market-vs-economist divergence still material.
+External ~ / + | Remittance receipts stronger; export concentration and auto drag; contingent tariff relief.
+Fiscal / political ~ | Improved prior budget execution; structural debt/Pemex and Board succession risks unresolved.
+
+COMPRESSED WEEK MAJOR RELEASE TAPE (saved evidence, not reproduced)
+5 Nov Banxico: 25bp cut to 6.25%, 3–2; reinstated prolonged hold; majority slack/limited pass-through versus caution of Borja/Heath.
+23–26 Nov GDP, IGAE, labor and Banxico quarterly report: Q3 strength but Sep exit weak; formal labor resilience relative to ENOE; cautious hold, 2026 growth upgraded while inflation target convergence remains Q4 2027.
+24 Nov first-half CPI: headline 3.96%, core 3.68%, services 4.17%; promotional contamination. Key test = sustained post-promotion disinflation.
+1 Dec PMI: 50.2 vs 49.5; new orders seventh month of increase, export orders/purchases stronger, output and jobs contract, stocks fall, confidence down; no independent release-specific economist found in archive. IMEF production 50.8 vs official IPM expected orders 49.8 and employment 49.7. Do not equate surveys with hard output. Source archive latest WEEK, section C.
+1 Dec Banxico professional survey: growth 1.90%/2.00% for 2026/27, higher near-term headline, core slightly lower, end-year policy median 6.25% for both years; mean probability of Q4 contraction increases to 38.23%.
+
+CATCH-UP WITHIN SAVED 29 NOV–5 DEC WINDOW (not adequately covered)
+1 Dec — INEGI business confidence (Nov): IGOEC 47.6, down 0.6pt m/m, below 50 for 21 months (reported). Weak willingness to invest challenges inference that AI/selected machinery spending has generalized. Official source: https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ice/ice2026_12.pdf ; context: https://www.eleconomista.com.mx/empresas/confianza-empresarial-mexico-cae-noviembre-suma-21-meses-terreno-pesimista-20261201-846718.html
+1 Dec — Banxico Oct remittances: USD6.069bn, +6.3% y/y, +4.7% m/m seasonally adjusted; unadjusted m/m is a different convention. Net balance USD5.961bn (rounding), YTD receipts USD53.255bn +2.6%; count -0.3% y/y and average transfer USD426 +6.6%. Supports household disposable income and external receipts but caution on weak underlying migration/employment base and conversion timing; not observed FX order flow. Official: https://www.banxico.org.mx/publicaciones-y-prensa/remesas/%7BFF43A2D7-52B6-3024-8A37-2649704DE7C0%7D.pdf
+2 Dec — advance domestic light-vehicle sales Nov: -2.3% y/y; 145,573 preliminary units, subsequently revised slightly to 145,563 by 7 Dec full report (Isuzu update). Use revised 7 Dec value for current state, not two independent observations.
+4 Dec — INEGI Sep gross fixed capital formation: +1.1% m/m real SA, +7.8% y/y, after -1.7% in Aug; machinery/equipment +3.8% m/m vs construction -0.8%, residential -4.2%. El Economista reports public +3.5%, private +0.7% m/m after -2.0%, YTD public +11.6% vs private +1.5%. Better equipment/capital spending is real, but public impulse and weak construction breadth temper the interpretation; separate from hard industrial output. Official: https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/ifb/imfbcf2026_12.pdf
+Composition context: https://www.eleconomista.com.mx/empresas/inversion-fija-recobra-impulso-septiembre-crecio-1-1-mensual-gracias-gasto-publico-20261204-847369.html
+4 Dec — INEGI Sep private consumption: +0.7% m/m real SA, +2.7% y/y. Imported goods +5.9% m/m (+10.3% y/y); domestic goods/services -0.4% m/m (+0.9% y/y); domestic goods -0.5%, services -0.3% m/m. Headline improvement materially overstates domestic value-added impulse; weaker MXN may curb import-led strength. Official: https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/imcp/imcpmi2026_12.pdf
+No reliable polls for these releases were established; no surprises calculated. Release-specific named professional interpretations for these individual prints not fully established; BBVA's December house outlook is thematic and uses August expenditure vintages, not a reaction to the 4 Dec prints.
+
+CATCH-UP AFTER SAVED WINDOW
+7 Dec — INEGI/Banxico Nov consumer confidence: 43.5 vs revised 44.6, -1.1pt m/m and -0.8pt y/y (SA), third consecutive monthly fall and lowest since Dec 2022 per domestic press. Both current and prospective demand require monitoring; not actual consumption. Monex English close report says 'up' while numbers show down: resolve against official release, use -1.1. Official: https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enco/icc2026_12.pdf ; domestic context https://www.jornada.com.mx/2026/12/08/economia/021n1eco
+7 Dec — INEGI Nov autos full report: production 297,621 (-7.68% y/y), exports 256,260 (-7.53% y/y calculated vs 277,124 in 2025), domestic sales 145,563 (-2.32% y/y). YTD output -4.28%, exports -3.7%; 77.1% of YTD exports to US. Production weak despite some improvement relative to Oct -17.7% y/y; 7 Dec bulletin resolves discrepant media numbers (277,124 is prior-year exports). Sales revised slightly vs 2 Dec. Supports AI/export bifurcation, not broad auto rebound. Official: https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/rm_raiavl/rm_raiavl2026_12.pdf
+7 Dec — CONASAMI wage decision: +10.5% general, MXN348.12/day vs 315.04, ~10,588/month; northern border +5% to 462.91/day; effective 1 Jan 2027 announced, final DOF publication not verified. Close to prior 10–11% indications so not a major new nominal surprise. Reuters reports business objections; UNAM economist Willebaldo Gómez warns of increased informality risk for small firms; wage agency head Luis Munguía argues firms can absorb increases. Heath's previously recorded warning about wage spillovers and services is now directly relevant, not a fresh post-announcement statement. Demand/import channel could support households, but wage floor/shorter workweek can intensify employer costs; net CPI effect not quantified.
+Official announcement listing (full page access failed, corroborated Reuters/domestic media): https://www.gob.mx/conasami/archivo/prensa
+Reuters: https://www.reuters.com/business/world-at-work/mexico-announces-105-minimum-wage-increase-2027-2026-12-07/
+El Economista: https://www.eleconomista.com.mx/capital-humano/salario-minimo-subira-10-5-2027-sera-10-588-pesos-mes-20261207-847639.html
+7 Dec — Citi survey (see F): weaker peso targets, same rate median, growth upgrades, core near-term forecasts softer, headline higher.
+8 Dec — November IMSS jobs release: desk calendar anticipated 8 Dec while Mexico ¿cómo vamos? lists 9 Dec weekly update. Official result not retrieved; do not assume released or apply October data as new. Pending verification.
+8 Dec research retrieval — BBVA December edition (publication exact day unresolved): macro forecasts 1.9% / 2.3% GDP 2026/27 with upside bias, stronger domestic investment/AI demand, 6.25% prolonged hold, USD/MXN 19.70/19.00 if global volatility falls. It is the strongest fresh constructive growth counterweight; data cutoffs differ from this catch-up and 4 Dec releases are not assumed assimilated. Original house document names Javier Amador, David Cervantes, Iván Fernández, Arnulfo Rodríguez, Saidé Salazar and Carlos Serrano.
+https://www.bbva.com/wp-content/uploads/2026/12/SITUACION_MEXICO_DICIEMBRE_2026_VF2.pdf
+
+CENTRAL BANK TAPE — rolling
+Saved: 5 Nov vote Rodríguez/Cuadra/Mejía cut; Borja/Heath hold at 6.50%. 19 Nov minutes; 26 Nov report renewed trust in a negative output gap and limited pass-through. 29 Nov Heath direct interview (El Economista) structural cost/weak monetary transmission; 30 Nov Mejía interview (Enfoque) slack; 4 Dec Heath wage-risk reporting. No mechanical Fed rule or FX target. 1 Dec expectations survey is private sector, not Board guidance.
+Sources (saved): https://www.eleconomista.com.mx/economia/jonathan-heath-banxico-pregunta-mexico-logra-inflacion-20261129-846444.html ; https://enfoquenoticias.com.mx/noticias/la-economia-mexicana-aun-opera-con-holgura-lo-que-significa-que-tiene-espacio-para-crecer-sin-generar-presiones-inflacionarias-omar-mejia-castelazo
+CATCH-UP — 1 Dec publication, Heath interview in Expansión issue dated 1 Dec (interview apparently at/around November decision, precise interview date not independently verified): reiterates dissent, questions benefit of marginal cut and its FX/credibility signal; argues broader wage spillovers/services sensitivity. No new December rate signal and later 7 Dec Reuters reference is not another interview. Original issue page 18: https://cdn-3.expansion.mx/cc/b6/aaa3a2644ead92571c53df66ff49/expansion-1345-compressed.pdf#page=24 ; edition issue and first interview page verified; full second page access incomplete, complementary reporting in Reuters 7 Dec.
+CATCH-UP — 3 Dec Victoria Rodríguez Ceja (Governor), ABM Committee lunch, official full speech, high confidence. Key macro-relevant missed evidence: explicitly says slack persists despite positive Q2/Q3 growth; weak investment due to bilateral uncertainty; core disinflation and limited transmission justify discrete cut; prolonged hold supports convergence. Describes peso depreciation toward 19.70 as orderly and liquid, long rates impacted by external and domestic supply factors. Reaffirms data dependence, pass-through and target 3%; no new commitment to easing or defending a given level. Material correction to archive statement that no in-window verified Governor remarks existed. Official: https://www.banxico.org.mx/publicaciones-y-prensa/discursos/%7BA4A42F9B-C16D-07C5-49D9-3B3973C687A4%7D.pdf
+3 Dec Governor's Contacto Banxico awards speech: official listing/full PDF found; educational/institutional context, no material monetary-policy signal identified. https://www.banxico.org.mx/publicaciones-y-prensa/discursos/%7BAF9CC986-7880-674E-9519-581EB6A3A899%7D.pdf
+Post-window sweep 6–8 Dec roster outcome:
+Rodríguez Ceja — latest verified relevant speech 3 Dec, no new policy remarks found in post-window search.
+Mejía — latest verified 30 Nov, no new policy remarks found.
+Cuadra — no verified new remarks; prior majority vote and report context.
+Borja — no verified new remarks; 2025 Bloomberg article excluded (wrong year).
+Heath — 1 Dec publication and 4 Dec reported communication; 7 Dec Reuters recycles prior warning. No distinct post-5 Dec speaking event verified.
+Official speech and presentation indices cross-checked: https://www.banxico.org.mx/publicaciones-y-prensa/discursos/discursos-junta-gobierno-pala.html ; https://www.banxico.org.mx/publicaciones-y-prensa/presentaciones/presentaciones-junta-gobierno.html
+No evidence of change in vote or post-window decision. Searches cannot prove absence of additional communication; not exhaustive event/video archive. BBVA December report criticizes timing of November cut despite scope to adjust and sees conditional reversal if US tightening exceeds forecast. It also argues deeper Mexican markets have made narrow differentials more tolerable than historically, contrasting Heath's relative financial-depth concern. Both can coexist: improved depth through time vs still shallow compared with peers. 8 Dec Expansión feature on succession raises independence/technical-balance concerns (indexed text, full page not accessible; no verified appointment). https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda
+
+SIGNAL TENSIONS / RED TEAM
+1. Does +0.7% consumption, with national component -0.4%, weaken the domestic demand interpretation of strong GDP? How much does machinery import spending convert to domestic investment/production?
+2. Can BBVA's stronger 2027 capex/real wage scenario overcome both 47.6 business confidence and 43.5 consumer confidence; will new orders translate to output/jobs?
+3. Is the output gap negative enough to offset FX pass-through and confirmed statutory wage increase? Services ex-tourism and core goods measures post-Buen Fin are decisive.
+4. Is apparent limited pass-through today a lag from earlier appreciation rather than evidence of structural resilience?
+5. Is one-sided 2027 tightening pricing compensation for real expected hikes or risk/term/liquidity premia? Can local rates rally under stable Banxico even if peso remains weak?
+6. Will actual tariff terms improve domestic auto supply chain profitability and private capex or leave broader USMCA uncertainty unresolved?
+7. Does today's relative peso underperformance reflect weakening carry rather than new sovereign or institutional premium? Need synchronous peer rates and options prices.
+
+D. RECENT MARKET DYNAMICS — LAST 3–5 TRADING DAYS
+
+VERIFIED OFFICIAL INTERBANK CLOSES (Banxico CA18, central-bank closing observation; not retail, FIX determination or a New York market close)
+Date | USD/MXN | Pair change vs prior official close
+30 Nov | 19.6719 | —
+1 Dec | 19.6352 | -0.19%
+2 Dec | 19.5300 | -0.54%
+3 Dec | 19.7113 | +0.93%
+4 Dec | 19.8098 | +0.50%
+7 Dec | 19.8246 | +0.07%
+8 Dec | 19.8794 | +0.28%
+From 1 Dec close to 8 Dec close: +1.24% USD/MXN; from 2 Dec close: +1.79%; from 4 Dec: +0.35%. These are pair returns; exact inverse MXN returns differ slightly. Four successive weaker official closes through 8 Dec, from the 2 Dec low close. The official 8 Dec intraday observation period maximum 19.9670, minimum 19.8690; 20 not yet reached within that official window.
+Source: https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadroAnalitico&idCuadro=CA18&locale=en&sector=6&sectorDescripcion=Foreign+exchange+market
+
+PEER RELATIVE PERFORMANCE — IMF representative central-bank rates (observation dates matched; fixing hours not synchronized; different from close table)
+Currency reference expressed as local currency per USD | 1 Dec | 4 Dec | 7 Dec | 1–7 Dec pair % | 4–7 Dec pair %
+MXN | 19.6533 | 19.7427 | 19.8195 | +0.85 | +0.39
+BRL | 5.5680 | 5.6928 | 5.6700 | +1.83 | -0.40
+CLP | 1034.97 | 1026.10 | 1035.90 | +0.09 | +0.96
+PEN | 3.4620 | 3.4730 | 3.4740 | +0.35 | +0.03
+UYU | 40.914 | 41.233 | 41.139 | +0.55 | -0.23
+Interpretation: MXN lagged CLP, PEN and UYU over 1–7 Dec but outperformed BRL, whose own fiscal dynamics are relevant. Monday MXN lagged BRL/PEN/UYU during wider USD correction but was not weakest of all peers. Monex ranked MXN among worst EM performers at US open 7 Dec (first) and 8 Dec (third), clearly time-specific ranking. No comparable 8 Dec peer closes in IMF file. Do not conflate fixing and closing returns or extrapolate to significance.
+Source: https://www.imf.org/EXTERNAL/NP/FIN/DATA/rms_mth.aspx?reportType=REP
+
+RANKED CATALYSTS
+1. Fed and global USD, rates, risk appetite — high confidence dominant near-term issue (Reuters/Monex). US NFP -6k in Nov reported Friday; Reuters says hike still fully discounted; concerns about US tech equities / tighter financial conditions. Monday DXY correction did not help MXN; Tuesday US dollar rebounded.
+2. Mexican carry deterioration/relative Banxico-Fed stance — high confidence as named analyst interpretation rather than proven causal coefficient. Monex Quiroz/Maurin and Bloomberg-reported Macquarie Thierry Wizman/Gareth Berry (2 Dec) specifically identify November Banxico easing in tightening Fed cycle, alongside global/positioning factors. Macquarie's view: domestic policy was biggest contributor to recent peso decline; no decomposition verified.
+3. Domestic wage decision, weaker confidence and Citi FX forecasts — medium importance; structurally reinforce risk, but not isolated attribution for FX move. Wage outcome close to previously discussed range.
+4. Tariff talks / Board succession — potential repricing catalysts, not demonstrated causes of the daily depreciation; watch actual agreements and formal appointment.
+Sources: https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/ ; https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/ ; https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/economia/2026/12/02/debilidad-del-peso-mexicano-ante-el-dolar-se-debe-principalmente-a-decisiones-de-banxico-macquarie/ ; Monex primary reports below.
+
+RATES / CROSS-ASSET
+- Latest saved 10y Mbono ~9.23% on 3 Dec; Monex 7 Dec close chart reports 2y ~7.47%, 10y ~9.23%, 30y ~9.87% (chart-derived; no precise same-bond changes). Other 7 Dec sources differ on 10y 9.24–9.28%, likely timing/instrument; no false precision or mechanical comparisons. 2y still ~122bp above 6.25% spot policy, yield spread not pure expected hikes.
+- Monex 7 Dec UST10y ~5.00%; 8 Dec US-open note ~4.99%, 1m ~4.16%. US long yields elevated; not a full independently verified US daily curve. Monex reports renewed rate rise intraday 8 Dec.
+- 7 Dec Monex close report: Mexico IPC ~-0.8%, S&P500 ~-1.0%, Nasdaq ~-1.5%, Bovespa ~-0.8%; supports broader risk-off backdrop, not pure domestic FX shock. BBVA December outlook sees no material additional domestic risk premium in rates, attributes long-end trajectory largely to US rates. No current CDS, breakeven or TIIE swap curve; cannot split risk premium from rate expectations definitively.
+Source: https://www.monex.com.mx/portal/download/reportes/AlCierre%2020261207%20ing.pdf
+
+E. YESTERDAY / TODAY — MARKET TAPE
+
+MONDAY 7 DEC, Mexico City / Paris
+- 06:00 local / 13:00 Paris: official November consumer confidence down to 43.5 (-1.1pt). Other same-day news: full Nov auto figures (weak), statutory wage agreement +10.5%, and Citi survey. Reuters wage announcement story timestamp 14:20 UTC / 15:20 Paris. Exact market reaction to individual releases not isolated.
+- US open: Monex reports USD/MXN overnight range 19.73–19.84, peso among weakest EM currencies. Reuters/Monex cite positioning before Fed and poor carry appeal.
+- Mid-session: Monex spot 19.83, quoted -0.31% peso vs own reference. Not comparable directly with Banxico prior official close.
+- Official Banxico close 19.8246, +0.07% pair vs 4 Dec 19.8098 (weighted sample in 13:55–14:05 local; published 14:10 / 21:10 Paris). Daily official FIX determination 19.8195, distinct observation. Monex own close ~19.84 (-0.34% peso vs desk prior close); DXY -0.21%, Reuters DXY down ~0.27% at its own timestamp. Reuters close report LSEG reference 19.8221 in late session, -0.34% vs its own prior close. Different benchmarks explain divergence, not discrepancy in official calculation. Monex named authors Janneth Quiroz Zamora and Brian Rodríguez Ontiveros attribute weakness despite broad dollar decline to lower relative attractiveness / policy divergence. High confidence observed direction; medium confidence detailed attribution.
+https://www.monex.com.mx/portal/download/reportes/Apertura%20Divisas%20071226.pdf
+https://www.monex.com.mx/portal/download/reportes/AlCierre%2020261207%20ing.pdf
+https://es.marketscreener.com/noticias/peso-mexicano-anota-tercera-baja-seguida-mercados-toman-posiciones-antes-de-la-fed-ce7851d3df8af126
+https://www.banxico.org.mx/tipcamb/intMasInfAction.do?idioma=en
+
+TUESDAY 8 DEC
+- Overnight/US open: Monex (Janneth Quiroz Zamora, André Maurin Parra) overnight 19.78–19.88, USD/MXN approaches 19.90 at American open, DXY up toward 104.94, UST10y around 4.99%; peso 3rd weakest among EM at snapshot. Their explanation: investors rotate out of FX exposed to US rate increases amid lower risk appetite. Desk estimated spot support 19.83 / resistance 19.98, not a fundamental fair value or live execution signal.
+- Official 09:00 local / 16:00 Paris sale reference 19.9310; 13:55–14:05 local closing sample 19.8794, +0.28% vs Monday close, published at 14:10 local per Banxico convention. Official session observed high 19.9670 and low 19.8690. Some early-session USD strength retraced; nevertheless peso weaker vs prior close. This is today's last verified closing observation, not guaranteed final NY close/current executable quote.
+- No verified independent new IMSS Nov figure at update. No market evidence tying intraday move to fresh domestic data or specific political headline. Today's FX evidence best explained conditionally by US rate/risk positioning (named Monex), with persistent domestic carry disadvantage. Single-event attribution low confidence.
+Sources: https://www.monex.com.mx/portal/download/reportes/Apertura%20Divisas%20081226.pdf ; Banxico CA18 as above.
+MARKET STATE: 20 psychological reference is close but not a proven technical barrier. Market asymmetry is especially FOMC dots and communication plus Mexican/US CPI; spot movement alone insufficient to infer precise positioning.
+
+F. MARKET EXPECTATIONS, POSITIONING & TRADING THESIS
+
+POLICY EXPECTATIONS — distinguish economist and market measures
+Banxico current spot policy 6.25%; Fed upper bound 4.00%; simple gross annual nominal differential 225bp. If Fed 25bp hike 9 Dec, 200bp. If another 25bp in Jan (BBVA house forecast), 175bp. Three cumulative hikes from current upper bound leave 150bp. Not a tradable forward carry calculation (no tenor, hedge funding, transaction costs or basis).
+Economists: 1 Dec Banxico survey 6.25% YE26 and YE27, ~94% December hold (archive); 7 Dec Citi poll all respondents end-26 6.25%, end-27 median same; range 6.00–6.75. Citi reports 22 hold, 11 at least one cut, 6 at least one hike among 38 (counts sum 39; may overlap or reporting inconsistency; do not convert to exhaustive probability weights). Banamex/Barclays conditional 6.00% 2027, Banorte/BofA 6.75%; Deutsche Bank 6.25% in 2027, 5.50% 2028 (saved research). BBVA Dec edition maintains 6.25% throughout forecast horizon, sees potential additional cut if Board bias permits, or reversed cut if Fed hikes beyond base.
+Market-implied: 4 Dec Deutsche Bank outlook as reported in saved MACRO NOTE estimates +75bp cumulative Mexican tightening in 2027 and +160bp through 2028; two-year TIIE de Fondeo reference ~6.94%. As-of date and dealer source as in archive; not refreshed 8 Dec, not the same as Citi forecasts, not independently reconstructed forwards. Long-end yield spread includes term/risk premium. No current 17 Dec Banxico swap probability verified; economists' unanimous hold not synonymous with market probability.
+US pricing: Reuters 7 Dec reports 25bp Fed hike fully discounted plus slim ~5% probability of 50bp (as reported, not mechanically combined with earlier poll). Earlier archived 2 Dec Reuters poll 93/93 for 25bp and markets pricing three hikes by mid-2027; latest exact 2027 market path not independently reconstructed. HSBC Paul Mackel tells Reuters 7 Dec materially hawkish surprise is increasingly difficult given existing pricing. That is a counterweight to chasing MXN weakness pre-event. US CPI after FOMC can reset path.
+
+CITI 7 DEC PRIMARY SURVEY — fresh revision / 9 DEC CPI benchmark
+Indicator | Prior survey | 7 Dec median
+USD/MXN YE26 | 18.67 | 19.25 (range 17.15–20.20)
+USD/MXN YE27 | 19.00 | 19.50 (18.00–21.00)
+GDP 2026 | 1.8% | 1.9%
+GDP 2027 | 1.9% | 2.0%
+YE26 headline CPI | 3.96% | 4.01%
+YE26 core CPI | 3.86% | 3.72%
+YE27 headline CPI | 3.89% | 3.90%
+YE27 core CPI | 3.85% | 3.85%
+Nov headline CPI forecast | +0.70% m/m | +0.80% m/m, +3.89% y/y
+Nov core CPI forecast | +0.21% m/m | +0.04% m/m, +3.65% y/y
+Dec headline / core monthly expectations: +0.41% / +0.44%.
+Monex 7 Dec report confirms FX median revision, authors Janneth Quiroz Zamora / André Maurin Parra. Strong divergence between weakening FX expectations, weaker early core forecasts and unchanged policy center; no new consensus hike call. Underlying inflation debate still open.
+Sources: https://www.citigroup.com/global/insights/citi-mexico-expectations-survey-december-7-2026 ; https://www.monex.com.mx/portal/download/reportes/Encuesta%20Corredurias%20071226.pdf
+
+FX CONSENSUS — horizon/vintage discipline
+Institution | YE26 | YE27 | vintage/type
+Citi survey | 19.25 | 19.50 | 7 Dec primary (supersedes 20 Nov 18.67/19.00)
+Banxico private-sector survey | 18.93 | 19.13 | 1 Dec, earlier response window
+BBVA Research | 19.70 | 19.00 | Dec edition retrieved 8 Dec; conditional on falling global financial volatility
+MUFG | — | 18.50 | 1 Dec primary archive; Q1 2027 19.25
+Banorte | 19.00 | 19.50 | 28 Nov archive, reported
+Banamex | 20.00 | 20.80 | 27 Nov archive, reported
+Deutsche Bank | 18.80 | 20.50 | 4 Dec archive, reported
+BofA | — | 20.50 | archive, not newly refreshed
+Citi's current medians imply USD/MXN pair declines of 3.17% by YE26, 1.91% by YE27 vs 8 Dec official 19.8794. These are arithmetic distances to survey medians, not expected returns or forecast distributions. The near-term implied rebound has become smaller; wide dispersion and time variation matter far more than average point forecast. Do not treat different forecast vintages as homogeneous panel.
+Source for Banxico: https://www.banxico.org.mx/publicaciones-y-prensa/encuestas-sobre-las-expectativas-de-los-especialis/%7BB513CE17-CDAB-AF7A-F415-24AE1870D2FA%7D.pdf
+MUFG: https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/
+
+POSITIONING / FLOWS / CARRY / VALUATION
+- CFTC legacy futures-only non-commercial net +27,386 (100,895 long, 73,509 short, open interest 313,307; 8.7%), observation 1 Dec, published 4 Dec. Rebuilt net long +1,817 w/w, four weeks rising per corroborating secondary analysis; prior October trough ~10.7k from archive. Official primary corroborates gross and net; CFTC snapshot stale by one week and excludes OTC, cash portfolios, hedges. Positive net does not establish a crowded positioning regime; different categories (leveraged funds vs legacy) must not be mixed.
+Primary: https://www.cftc.gov/dea/futures/deacmelf.htm ; secondary week-on-week context https://alphascala.com/cot/mexican-peso
+- Monex cited positioning moderation after October's selloff (Reuters 7 Dec). This is an interpretation, not direct spot flow measurement.
+- Actual portfolio inflows/outflows, foreign Mbono holdings changes, hedging demand, basis, matched-tenor comparative carry and current options skew not verified. Remittance/trade receipt flows do not establish same-day conversions.
+- Valuation: saved historical real-exchange-rate estimates nearer 20 or Banamex range 19.9–20.9 are model-specific/stale, not a refreshed fair value. No demonstrated undervaluation at 19.88. BBVA and Citi recovery forecasts are conditional point forecasts, not valuation models.
+- Carry positive but gross nominal margin diminished: compare realized volatility and hedged returns, not just Banxico rate. No current independently validated vol-adjusted carry metric.
+
+TRADING DEBATE / RISK MANAGEMENT (analytical inference; not personalized financial advice)
+Strategic FX: cautious MXN, no compelling structural long case without additional catalyst. Risk-adjusted carry compressed by Fed repricing, while weak services-disinflation credibility and trade uncertainties matter. Short-side thesis is not one-way: 20 close, substantial prior depreciation, a well-discounted US hike and Citi/BBVA rebound scenarios imply event risk and possible short-covering. No user portfolio or existing MXN position assumed.
+Tactical: 9 Dec dual event increases two-way risk. Hawkish policy-path surprise or adverse underlying MX CPI can push USD/MXN higher; softer dots/communication can cause recovery even if hike delivered. Soft Mexican core alone is two-sided (policy credibility positive, easing speculation negative). Distinguish core composition, relative US rates, and risk appetite. No standalone trade sizing or entry level.
+Local rates: plausible relative-value debate about market-implied tightening unwind contingent on credible 6.25% hold and muted pass-through, potentially differentiated from FX; verify executable TIIE forward curve first. Local bond duration exposure remains sensitive to US long rates, supply/fiscal premia. No exact instrument trade or recommendation based on stale implied pricing.
+Invalidation: strategy caution on peso should be reassessed on sustained relative strength versus peers with stable US rates, credible durable tariff relief, post-Buen Fin disinflation and improving local risk-adjusted carry; if domestic costs/FX pass-through become persistent and Fed hotter, reassess hold thesis. A better-than-expected CPI print or one session below 19.8 is not enough alone to establish structural turn.
+
+G. FORWARD CATALYST MAP — NEXT FIVE TRADING DAYS
+Dates from 8 Dec as-of; Paris times CET (Mexico City UTC-6, New York UTC-5). Importance relative to MXN. Times not established omitted; scheduled reports not actual results.
+
+9 Dec | **** | Mexico November CPI / core CPI, 13:00 Paris (06:00 Mexico City) | Citi 7 Dec: headline +0.80% m/m / 3.89% y/y; core +0.04% / 3.65%. Higher services/core beyond discount reversals would challenge low-pass-through/hold assumptions; softer broad core potentially supports duration, but FX reaction ambiguous.
+9 Dec | *** | Mexico November producer prices / final October trade, calendar indicated | A fresh producer-cost acceleration would reinforce pipeline risk. No verified current poll; confirm official releases.
+9 Dec | **** | FOMC decision & SEP, 20:00 Paris (14:00 ET; press conference usually 20:30) | Reuters 7 Dec priced 25bp with slim 50bp tail. Focus on 2027 dots, language, war/energy, AI capex and labor slowdown. Relative surprise, not already priced hike alone, matters.
+8–9 Dec | *** | November IMSS affiliation — timing conflict (7 Dec desk calendar says 8; weekly Mexico ¿cómo vamos? says 9), actual not retrieved | Formal job growth, platform denominator and seasonal pattern; check official release before any assessment.
+10 Dec | **** | US November CPI, 14:30 Paris (08:30 ET) | No independently corroborated fresh Reuters poll in research; hot print -> repricing of 2027 US rates after Fed, strong USD/carry deterioration; soft -> risk of correction in dollar.
+10 Dec | ** / *** | Banxico regional economies report Q3 and INEGI regional August industry / Q3 labor productivity, domestic calendar indicates | Verify exact publication times and actual data; breadth and wage productivity channel.
+11 Dec | *** | October Mexico industrial production, 13:00 Paris per INEGI standard release calendar | Does Sep -1.4% exit weakness reverse? No verified poll; watch breadth, autos vs electronics and construction.
+11 Dec | ** | CFTC positioning, scheduled weekly publication for 8 Dec observation | Refresh net positioning separately from actual spot flows; verify release.
+14–15 Dec | **** | G20 leaders summit, Doral | Possible US-Mexico Section 232 tariff relief headline. Timing/meeting and final tariff terms not confirmed. Distinguish political announcement, binding written agreement and effective date.
+17 Dec | **** (beyond five-day window, include as anchor) | Banxico decision, 20:00 Paris (13:00 local) | Citi 7 Dec unanimous 6.25% end-year; no verified current market-implied meeting odds. Watch changed inflation projections, pace of peso adjustment, vote, duration guidance. Last scheduled Heath vote before term end 31 Dec.
+
+Calendar sources:
+INEGI official feeds/calendar: https://www.inegi.org.mx/servicios/feeds.html ; https://www.inegi.org.mx/app/saladeprensa/calendario
+Fed official: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BLS US CPI official: https://www.bls.gov/schedule/news_release/cpi.htm
+Banxico official calendar (saved): https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf
+Supplementary Mexico calendar: https://mexicocomovamos.mx/agenda-semanal/
+G20: https://www.cityofdoral.com/Elected-officials/Christi-Fraga/G20 ; external trade discussion https://www.consejomexicano.org/expediente-comexi-eua-07-12-26/
+
+CROSS-EVENT REPRICING MATRIX (conditional; signs not forecasts)
+Soft Mexican underlying CPI + less hawkish Fed: possible MXN recovery and local rates rally, especially if hike premium unwinds.
+Soft Mexican core + more hawkish Fed: divergent policy expectations could depress MXN even with front-end Mexican rates supported.
+Hot Mexican core + hawkish Fed: inflation/credibility stress, wider required risk premium, weaker MXN possible despite higher Mexican expected rates.
+Hot CPI + less hawkish Fed: potential improvement in relative rate differential but adverse domestic cost credibility; FX direction ambiguous, local curve potentially less constructive.
+Credible tariff relief: possible MXN appreciation and local risk premium compression, but announcement alone insufficient and macro transmission lagged. Failure to secure a substantive deal: adverse industrial investment/FX channel, magnitude uncertain.
+
+OPEN RESEARCH GAPS AND NEXT REFRESH
+- Official IMSS November report; complete calendar scan of 1–8 Dec if more material releases emerge (especially confidence components / financial conditions). No Reuters poll/actual supplied for omitted releases.
+- Retrieve full original wage resolution/DOF when available; monitor wage distribution and services transmission, not simply statutory rate.
+- Full roster speaker/event sweep including 6–8 Dec interviews, video/podcasts and original event schedule beyond indexed search; Heath Expansión second page and exact interview date; official succession/ratification record. The absence of fresh speech in search is not proof of silence.
+- Recheck BBVA publication precise date; acquire current individual house FX updates, not just stale targets.
+- Current 2y/5y TIIE de Fondeo forwards and actual Dec meeting probability, liquidity/term premia, sovereign CDS and real yields. Separate curve snapshot from implied path.
+- Current time-synchronized EM peers, DXY, UST curve, equities, implied vol/skew/risk reversals, matched tenor carry and live flow data. Today's CA18 close verified, later New York market level not established. No direct daily cause attributed to economic prints.
+- Post-event CPI and FOMC tomorrow; subsequent US CPI, industrial production, G20, Banxico.
+- Research source conflict examples: Monex English consumer confidence direction contradicted its own numbers; use official INEGI. Citi policy-count total mismatch unresolved, avoid derived distribution; domestic press auto export typo resolved against INEGI; use dated quote conventions for same-day FX discrepancies.
+- If user supplies Scout material, date-check/validate and integrate at relevant horizon; do not copy wholesale.
+
+METHODOLOGY FEEDBACK — MXN PILOT
+1. Archive date does NOT equal complete coverage: compare scope of Reuters rows against domestic official release calendars, even within ostensibly finalized WEEK. Track missing release coverage separately from temporal catch-up. MXN example: multiple material 1–4 Dec domestic publications, despite latest WEEK ending 5 Dec.
+2. Do an official CB speech index audit before generic news searches, including inside the saved window. This recovered a major 3 Dec Governor speech missed by the WEEK tape. Record missed but verified institutional non-policy events separately.
+3. Market tape should start with comparable official time series (CA18, not FIX), then named commentary and time-matched peer data. Distinguish source fixing hours and report timestamps. Official close supports precise comparisons without relying on search for individual market reactions.
+4. Explicit expected-vs-realized series discipline: schedule/macro, private-sector polls, market-implied derivatives, positioning and flows each have separate dates and levels; discrepancies retained transparently. Market pricing refresh cannot be inferred from an updated economist poll.
+5. Trade thesis must split FX from local rates. Weak peso and attractive local rate-premium unwind are not logically inconsistent; verify rates instruments and event outcomes before translating to trades.
+6. In future 'refresh MXN': fetch current MXN_TRADING, MACRO_NOTE, WEEK blob SHA and latest actual content; use this ledger for delta research. Maintain scenario, adjust from new evidence, prune any catch-up block that is incorporated into verified permanent research while keeping unique market intelligence, chronology and decisions. Do not overwrite or regenerate permanent notes in trading workflow. Keep one rolling file, dated markers.
+
+<<MXN_TRADING_END>>
