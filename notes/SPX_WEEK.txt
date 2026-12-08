@@ -1,3 +1,1940 @@
+<\<SPX_WEEK_BEGIN>>
+
+DATA WINDOW: 26 October 2026 to 11 November 2026
+
+AS OF: 11 November 2026 — US close
+
+STATUS: END-OF-WINDOW — CLAUDE SCOUT INTEGRATED / OWNER FINAL
+
+# **GLOBAL EQUITY — END-WEEK**
+
+## **0. PM FLASH — 20/30s READ**
+
+**REGIME:** The AI financing and ROI reassessment identified on 23 October has intensified. SPX ended the extended window almost unchanged (−0.06%), but Nasdaq Composite lost 1.88%, masking a violent correction and recovery. SPX fell 4.36% on 5 November; SOX collapsed 12.2%.
+
+**WHAT MATTERED:** Hyperscaler cash conversion deteriorated sharply despite exceptional cloud growth. Four major spenders generated $175.5bn of operating cash against $201.9bn of equipment investment. The Democratic midterm sweep introduced additional regulatory risk to AI infrastructure. Falling oil subsequently supported the recovery.
+
+**REACTION FUNCTION:** Alphabet fell 12.6% despite 103% cloud growth. CoreWeave subsequently rallied approximately 23–25% on stronger guidance and financing assurances. AI demand remains strong; its financing and ultimate profitability are increasingly questioned.
+
+**LEADERSHIP:** October's average SPX constituent gained 4.9% while the index fell 0.93%. Healthcare, dividend stocks and small caps benefited from rotation, although the 5 November liquidation temporarily overwhelmed that diversification.
+
+**HUMAN TAPE:** Tai Hui and Jesper Koll see AI concerns as more fundamental than election politics. Jefferies considers the crash reactionary rather than a fundamental reset. The persistent YE2026 strategist median remains 8,000, approximately 5.0% above spot.
+
+**PM CARRY:** Distinguish continuing AI demand from diminishing shareholder returns. Confirmation requires credible cash conversion and sustained leadership recovery. The principal warning is renewed semiconductor weakness despite strong customer demand and lower oil.
+
+## **1. MARKET / REGIME**
+
+### **MARKET STATE**
+
+**AI investment-cycle valuation reset, moving from concerns over expected returns toward scrutiny of financing capacity, with partial rotation outside concentrated technology leadership.**
+
+The previous validated window, 19–23 October, established three important conclusions:
+
+- Strong earnings were increasingly insufficient to generate positive stock reactions.
+- AI financing and ROI concerns were beginning to dominate the traditional rates-driven equity reaction function.
+- Small caps, healthcare and software offered an alternative to concentrated semiconductor leadership.
+
+The new window confirms the first two conclusions.
+
+The third remains directionally valid but requires qualification following the broad liquidation on 5 November.
+
+### **MARKET SCOREBOARD**
+
+| Asset            | 23 Oct        | 11 Nov         | Window change  |
+| ---------------- | ------------- | -------------- | -------------- |
+| SPX              | 7,623.68      | 7,619.38       | −0.06%         |
+| Nasdaq Composite | 25,955.34     | 25,466.19      | −1.88%         |
+| NDX              | 28,957.53     | Not supplied   | —              |
+| US 10Y           | \~4.99%       | 4.87%\*        | \~−12bp\*      |
+| US 2Y            | —             | 4.736%\*\*     | —              |
+| WTI              | $101.30\*\*\* | $87.01\*\*\*\* | −14.1%\*\*\*\* |
+
+\* 6 November observation, not 11 November close.
+
+\*\* 10 November; US Treasury cash market closed on 11 November.
+
+\*\*\* 26 October starting observation.
+
+\*\*\*\* Through 9 November.
+
+The nearly flat SPX performance is a poor description of the underlying market.
+
+7,2 k7,4 k7,5 k7,6 k7,8 k23 Oct26 Oct27 Oct28 Oct29 Oct30 Oct2 Nov3 Nov4 Nov5 Nov6 Nov9 Nov10 Nov11 Nov
+
+| Session | SPX    | Nasdaq Composite | Principal development       |
+| ------- | ------ | ---------------- | --------------------------- |
+| 26 Oct  | +0.70% | +0.82%           | Anthropic IPO filing        |
+| 27 Oct  | +0.60% | +1.18%           | Pre-earnings recovery       |
+| 28 Oct  | +0.28% | +0.27%           | FOMC hold                   |
+| 29 Oct  | −0.30% | −1.38%           | Alphabet earnings shock     |
+| 30 Oct  | −1.82% | −2.86%           | Hyperscaler capex / Intel   |
+| 2 Nov   | −0.51% | −1.07%           | Pre-election caution        |
+| 3 Nov   | +0.36% | +0.83%           | Election day                |
+| 4 Nov   | +1.58% | +1.44%           | Post-election relief        |
+| 5 Nov   | −4.36% | −5.52%           | AI liquidation              |
+| 6 Nov   | +0.31% | +1.09%           | Strong payrolls             |
+| 9 Nov   | +2.35% | +2.74%           | Oil relief / equity rebound |
+| 10 Nov  | −0.38% | −0.74%           | CPI / hawkish Fed repricing |
+| 11 Nov  | +1.31% | +1.60%           | CoreWeave earnings relief   |
+
+Sources: Scout-verified session closes from [S23] and [S24].
+
+### **DRAWDOWN AND RECOVERY**
+
+- SPX's 5 November close was approximately 5.95% below its 6 October record.
+- SPX fell 5.04% from its 28 October local closing high to 5 November.
+- Nasdaq Composite fell approximately 8.4% from its estimated 28 October closing level to 5 November.
+- SPX recovered 3.61% from 5 November to 11 November.
+
+The realized sequence matters more than the net return.
+
+The market went through alternating episodes of:
+
+1. AI demand optimism.
+2. Hyperscaler financing and capex disappointment.
+3. Political relief.
+4. Concentrated technology liquidation.
+5. Reassessment of whether AI demand had fundamentally deteriorated.
+6. Recovery following renewed evidence of infrastructure demand.
+
+### **THE KEY CROSS-WEEK TRANSITION**
+
+The previous week asked whether investors would continue rewarding rapidly growing AI businesses when incremental capex and financing requirements increased.
+
+The hyperscaler earnings cycle answered that question.
+
+The emerging market distinction is between three separate economic considerations:
+
+| Dimension              | Evidence                                               |
+| ---------------------- | ------------------------------------------------------ |
+| AI demand              | Remains exceptionally strong                           |
+| Cash conversion        | Deteriorating for several major spenders               |
+| Financing availability | Still present, but increasingly important to valuation |
+
+The market is not primarily questioning whether AI infrastructure is being purchased.
+
+It is increasingly questioning whether:
+
+- the economics are attractive to the ultimate capital provider;
+- future AI revenues justify current investment;
+- shareholders will retain sufficient economic returns after financing costs, depreciation and potential dilution.
+
+### **VOLATILITY / STRESS**
+
+VIX:
+
+- 16.91 on 28 October.
+- Approximately 28 on 5 November, inferred from the subsequent reported decline.
+- 25.58 on 6 November.
+- 19.91 on 9 November.
+
+The rapid volatility normalization supports the interpretation that part of the 5 November decline was an acute liquidation episode.
+
+However, no qualifying positioning or derivatives-specialist evidence was admitted by the Scout. Forced selling, systematic deleveraging and short-gamma effects cannot be asserted as established causes.
+
+### **REGIME VERDICT**
+
+The prior AI ROI reassessment has **strengthened materially**.
+
+It has not yet become a confirmed aggregate earnings recession or an AI capex contraction.
+
+The 11 November rebound demonstrates that the market is still willing to reprice AI infrastructure positively when demand and financing evidence are sufficiently persuasive.
+
+It does not establish that the longer-term return-on-investment problem has been resolved.
+
+## **2. WHAT DROVE THE MARKET**
+
+### **#1 — HYPERSCALER CASH-FLOW DETERIORATION AND AI FINANCING SUSTAINABILITY**
+
+This was the dominant driver across the entire window.
+
+The previous week established the issue through Meta's negative free cash flow and increased financing flexibility.
+
+The latest earnings from Alphabet, Microsoft and Amazon broadened it to the hyperscaler complex.
+
+### **THE FOUR HYPERSCALERS — CAPITAL SPENDING VERSUS OPERATING CASH GENERATION**
+
+According to the cash-flow comparison used in the Scout's data-specialist source [S24]\:
+
+| Combined quarterly metric          | Q3 2026  | Change                       |
+| ---------------------------------- | -------- | ---------------------------- |
+| Operating cash flow                | $175.5bn | +10.4% YoY                   |
+| Property and equipment expenditure | $201.9bn | +107.6% YoY                  |
+| Cash remaining after expenditure   | −$26.4bn | vs +$61.7bn one year earlier |
+
+The combined deterioration amounts to approximately **$88bn of quarterly cash flow after equipment expenditure**, compared with one year earlier.
+
+Cash after equipment investment — quarterly, $bn
+
+Q3 2025
+
++61.7
+
+Q3 2026
+
+-26.4
+
+Source: Scout [S24]. Simplified operating cash flow less property-and-equipment expenditure.
+
+Company-level figures from the same comparison:
+
+| Company   | Cash after equipment expenditure |
+| --------- | -------------------------------- |
+| Microsoft | +$18.6bn                         |
+| Meta      | −$1.2bn                          |
+| Alphabet  | −$9.1bn                          |
+| Amazon    | −$34.8bn                         |
+| Combined  | Approximately −$26.4bn           |
+
+The individual numbers are rounded.
+
+Definition warning: the prior validated Meta note reported negative $2.12bn of company-defined FCF, including finance-lease principal payments. The current cross-company comparison uses a different cash-expenditure measure. These figures should not be treated as directly interchangeable.
+
+### **WHY THIS MATTERS**
+
+Operating cash flow is still growing.
+
+The problem is that capital expenditure is growing substantially faster.
+
+The relevant equity valuation question is therefore moving from:
+
+**How rapidly are AI revenues growing?**
+
+to:
+
+**How much additional capital must be invested to generate each additional dollar of sustainable economic profit?**
+
+This introduces three potential constraints:
+
+- The availability and cost of incremental funding.
+- The timing of depreciation and other infrastructure-related costs.
+- The ability to monetize AI services sufficiently to preserve attractive returns on invested capital.
+
+### **ALPHABET — THE DECISIVE HYPERSCALER TEST**
+
+Alphabet reported:
+
+- Revenue of $127.6bn, +25% YoY.
+- Google Cloud revenue of $30.71bn, +103%.
+- Search revenue growth of 12%, versus 17% in the preceding quarter.
+- Quarterly equipment expenditure of approximately $51.4bn.
+- Negative cash flow after expenditure of approximately $9.1bn.
+- $12.4bn of new share issuance, according to the Scout's cash-flow evidence.
+- Maintained spending guidance implying another $63–73bn of investment during Q4.
+
+The stock fell **12.64% on 29 October**, its largest daily decline since listing.
+
+The result also contained a genuine revenue and EPS miss, as well as a material negative swing in other income. Consequently, it would be incorrect to attribute the entire stock decline to AI financing.
+
+Nevertheless, the failure of 103% cloud growth to protect the valuation is consistent with the earlier Meta signal.
+
+### **AMAZON — EXCEPTIONAL AWS GROWTH, NEGATIVE CASH CONVERSION**
+
+Amazon reported:
+
+- Revenue +12% to $201.9bn.
+- AWS revenue +39.3% to $46bn.
+- Operating income +61% to $28.1bn.
+- Record operating margin of 13.9%.
+- EPS of $1.89 versus $1.96 expected.
+- Trailing 12-month FCF of −$42.4bn, versus +$14.8bn one year earlier.
+
+Management indicated that AWS could grow above 40% during 2027–2028.
+
+Yet the reported stock reaction was negative.
+
+This is strong evidence that the equity market increasingly distinguishes accounting earnings growth from cash available to shareholders after infrastructure investment.
+
+### **MICROSOFT — THE IMPORTANT COUNTEREXAMPLE**
+
+Microsoft delivered:
+
+- Revenue and EPS beats.
+- Azure growth of 48%.
+- Positive cash flow after equipment investment in the Scout's comparable sample.
+
+The stock initially gained 4% after hours, although it closed slightly lower during the following session.
+
+On 4 November, Microsoft subsequently rallied 6.68% to a record high.
+
+Microsoft's relative resilience is consistent with better cash conversion. However, the election and broader market recovery also influenced its reaction.
+
+### **HUMAN INTERPRETATION**
+
+The data-specialist analysis [S24] emphasized the distinction between operating performance and the cash remaining after investment.
+
+Alphabet's post-results target cuts offer supporting evidence:
+
+- Susquehanna: $460 → $400, Positive rating retained.
+- Barclays: $425 → $405, Overweight retained.
+- Moffett Nathanson: $345 target reported.
+
+These are house-level actions from a secondary relay [S21]. The Scout did not retrieve enough of the individual analysts' original notes to establish their precise reasoning.
+
+### **OWNER PM SYNTHESIS**
+
+The most important distinction is between:
+
+**AI infrastructure demand remaining strong**
+
+and
+
+**AI infrastructure investment being sufficiently profitable for the companies and investors financing it.**
+
+Both can move in opposite directions.
+
+The current market is increasingly assigning a lower valuation to rising AI demand when the associated capital requirements grow faster than cash generation.
+
+This represents a continuation and intensification of the previous week's regime.
+
+### **#2 — DEMOCRATIC MIDTERM SWEEP: REGULATORY RISK AMPLIFIED THE AI SELLOFF**
+
+Democrats won control of both the House and Senate in the 3 November midterm elections.
+
+The subsequent market reaction occurred in two sharply different stages.
+
+### **4 NOVEMBER — RELIEF AND ROTATION**
+
+| Asset            | Session move |
+| ---------------- | ------------ |
+| Dow Jones        | +3.03%       |
+| SPX              | +1.58%       |
+| Nasdaq Composite | +1.44%       |
+| Microsoft        | +6.68%       |
+| Nvidia           | −3.17%       |
+
+Apple and Microsoft reached record highs, while Nvidia and Micron weakened.
+
+The headline market interpreted divided government partly as a constraint on fiscal expansion and policy uncertainty.
+
+However, the divergence within technology demonstrated that not all consequences of the election were viewed positively.
+
+### **5 NOVEMBER — AI CONCENTRATION CRASH**
+
+| Asset / stock    | Session move |
+| ---------------- | ------------ |
+| NDX              | −6.4%        |
+| SOX              | −12.2%       |
+| Nasdaq Composite | −5.52%       |
+| SPX              | −4.36%       |
+| Dow Jones        | −3.44%       |
+| Russell 2000     | −4.45%       |
+| Nvidia           | −9.26%       |
+| AMD              | −17.3%       |
+| Micron           | −17.5%       |
+| Broadcom         | −10.4%       |
+| Tesla            | −10.8%       |
+
+Reuters-attributed reporting estimated approximately $3tn of market capitalization was erased from the S&P 500.
+
+The selloff was transmitted internationally:
+
+- KOSPI fell approximately 8% early on 6 November.
+- Trading was temporarily suspended.
+- Samsung Electronics and SK Hynix came under significant pressure.
+
+### **MARKET TRANSMISSION**
+
+The election reinforced existing uncertainty in three areas:
+
+1. Potential additional regulation of AI infrastructure.
+2. Possible restrictions or delays affecting data-center construction.
+3. Higher uncertainty around the timing of future AI investment commitments.
+
+These were market concerns, not confirmed changes in enacted policy.
+
+The concurrent hyperscaler cash-flow deterioration and semiconductor earnings disappointments mean that the political catalyst cannot be isolated as the sole cause of the selloff.
+
+### **HUMAN INTERPRETATION**
+
+**Jake Dollarhide — Longbow Asset Management — 3–4 November**
+
+Expected a Democratic Congress to increase regulatory pressure on AI and potentially slow the sector's exceptional growth.
+
+**Tapas Strickland — moomoo ANZ — 3–4 November**
+
+Highlighted the risk that political changes could slow data-center infrastructure rollout in important US states.
+
+**Nick Ferres — Vantage Point Asset Management — 3–4 November**
+
+Argued that the sweep itself was broadly expected, but the magnitude introduced greater regulatory and political tail risks.
+
+**Tai Hui — JPMorgan Asset Management — 3–4 November**
+
+Distinguished the election outcome from the deeper AI repricing. His interpretation emphasized the AI story over politics as the fundamental source of market weakness.
+
+**Jesper Koll — Monex — 3–4 November**
+
+Similarly argued that the deterioration in AI momentum extended beyond the election outcome.
+
+### **OWNER PM SYNTHESIS**
+
+The election is best understood as an **accelerant of an existing AI investment-cycle reassessment**.
+
+The financial vulnerability was established before 3 November.
+
+Alphabet's record decline occurred on 29 October. Intel's collapse occurred on 30 October. Meta's FCF concerns were already visible in the previous week.
+
+The election increased the probability investors assigned to slower infrastructure deployment and more uncertain project economics.
+
+It did not create the underlying cash-flow problem.
+
+### **#3 — FALLING OIL AND REAFFIRMATION OF AI DEMAND SUPPORTED THE RECOVERY DESPITE HAWKISH FED REPRICING**
+
+Two opposing macro forces operated during the window.
+
+### **FED — INCREASINGLY RESTRICTIVE FRONT-END EXPECTATIONS**
+
+28 October FOMC:
+
+- Target range unchanged at 3.75–4.00%.
+- Vote: 10–2.
+- Lisa Cook and Beth Hammack dissented in favor of a 25bp increase.
+- The statement emphasized strong economic activity, robust capital investment and continuing inflation pressure.
+
+Source: Federal Reserve statement [S1], full-read primary evidence in the Scout.
+
+The immediate broader equity reaction was contained:
+
+- SPX +0.28%.
+- Nasdaq Composite +0.27%.
+- VIX 16.91.
+
+The decision was therefore not the principal origin of the subsequent equity correction.
+
+6 November payrolls:
+
+- Nonfarm payrolls +165k versus +65k expected.
+- September revised to +60k from +29k.
+- Unemployment fell from 4.2% to 4.1%.
+- December hike probability rose to approximately 78%, from 70%, as reported.
+
+The Nasdaq eventually rose 1.09%, while the Dow declined.
+
+10 November CPI:
+
+- Headline CPI +0.4% MoM versus +0.3% expected.
+- Third consecutive monthly increase of at least 0.4%, according to the Scout.
+- Fed Governor Waller advocated a December increase and indicated that a larger step could become appropriate if inflation worsened.
+- December tightening of at least 25bp became fully priced.
+- Probability of 50bp reached approximately 11.8%.
+- US 2Y yield increased 18.9bp to 4.736%.
+
+SPX fell 0.38%, Nasdaq 0.74%, and Nvidia 5.47%.
+
+The front-end repricing remains a genuine valuation constraint, but it does not explain the magnitude of the 5 November AI liquidation.
+
+### **OIL — MATERIAL OFFSET**
+
+WTI:
+
+- 26 October: $101.30.
+- 30 October: $104.12.
+- 6 November: $90.43.
+- 9 November: $87.01.
+
+A decline of approximately 16.4% from 30 October to 9 November.
+
+The reported driver was increasing optimism around de-escalation of the Iran conflict.
+
+This potentially improves:
+
+- household purchasing power;
+- corporate input costs;
+- forward inflation expectations;
+- medium-term monetary policy flexibility.
+
+The timing of the 9 November equity recovery was consistent with this oil relief, although the session also featured a broader unwinding of the previous liquidation.
+
+### **COREWEAVE — DEMAND VALIDATION**
+
+The 10 November earnings release provided the most important positive AI-specific evidence since the drawdown.
+
+CoreWeave:
+
+- Revenue +168% YoY.
+- Raised full-year revenue guidance above consensus.
+- Backlog reached $132.5bn.
+- Management described overwhelming demand and substantial customer-backed financing.
+
+The stock rallied approximately 23–25% on 11 November.
+
+### **OWNER PM SYNTHESIS**
+
+The recovery had two complementary components:
+
+1. Macro relief from lower oil.
+2. Evidence that AI infrastructure demand and financing commitments had not collapsed.
+
+The significant unresolved issue is that strong demand from CoreWeave does not establish attractive aggregate economic returns for the entire AI investment chain.
+
+The same demand supporting CoreWeave's revenues may correspond to substantial capital expenditure and contractual commitments elsewhere in the ecosystem.
+
+## **3. REACTION FUNCTION / SURPRISES**
+
+### **MATTERED**
+
+**A. Cash conversion after AI investment**
+
+Alphabet and Amazon demonstrated that exceptional cloud growth does not necessarily protect equity valuations when investment expenditure outpaces cash generation.
+
+**B. Forward guidance versus elevated expectations**
+
+Intel and Qualcomm were heavily punished despite positive elements in reported earnings.
+
+The marginal investor is increasingly focused on the next quarter and future returns rather than the historical growth rate.
+
+**C. AI infrastructure regulatory exposure**
+
+Nvidia and Micron weakened on 4 November despite a strong broad-market rally.
+
+The observation supports a distinct AI infrastructure risk premium.
+
+**D. Credible demand and financing evidence**
+
+CoreWeave's beat-and-raise generated a substantial positive response on 11 November.
+
+A credible positive fundamental surprise can still reverse AI-sector pessimism.
+
+**E. Oil de-escalation**
+
+The decline in WTI coincided with the 9 November rebound and helped offset an increasingly restrictive monetary policy outlook.
+
+### **IGNORED / SECONDARY**
+
+**A. The FOMC hold itself**
+
+Despite two hawkish dissents, the 28 October session experienced mild gains and relatively low volatility.
+
+The larger equity declines were subsequently tied more directly to company earnings and AI financing concerns.
+
+**B. Strong payrolls as a bearish rates catalyst**
+
+The payroll surprise increased December hike expectations, but did not produce another broad liquidation on 6 November.
+
+The Nasdaq recovered while the Dow weakened.
+
+The important message is that the market can temporarily absorb adverse rates news when the preceding equity selloff has already been substantial.
+
+**C. Nvidia-specific governance risk during the broad rebound**
+
+On 9 November:
+
+- SPX +2.35%.
+- Russell 2000 +3.15%.
+- Nvidia −4.27%.
+
+The rest of the market recovered despite continuing Nvidia-specific concerns.
+
+This is evidence that the market can increasingly separate Nvidia's individual risk from the entire corporate earnings outlook.
+
+### **COUNTER-INTUITIVE**
+
+**1. Alphabet's cloud business more than doubled, yet the stock suffered a record decline.**
+
+Cloud growth of 103% was insufficient to overcome the combined revenue/EPS disappointment, cash-flow deterioration and investment intensity.
+
+**2. Intel's revenue increased 21%, but its stock fell 28.6%.**
+
+Forward demand concerns overwhelmed historical growth.
+
+**3. The 5 November AI liquidation occurred after an election-relief rally.**
+
+The same political outcome was initially associated with gridlock relief and subsequently with increased concerns about AI infrastructure regulation.
+
+**4. Apple warned about unprecedented memory-cost pressure while memory producers collapsed.**
+
+The input-cost signal and stock-market reaction point in opposite directions.
+
+Strong memory scarcity economics remain possible even while investors reduce exposure to the sector.
+
+This is more consistent with valuation and future-demand concerns than with evidence of a sudden collapse in current memory demand.
+
+**5. CoreWeave rallied approximately 25% while raising the lower bound of its capex guidance.**
+
+This is the most important challenge to a simplistic thesis that higher capex is automatically negative for equities.
+
+Investors rewarded CoreWeave because the revenue guidance, backlog and financing evidence were viewed positively alongside increased investment.
+
+### **CURRENT REACTION FUNCTION**
+
+The market is not mechanically penalizing investment expenditure.
+
+It is penalizing investment whose economic returns or financing structure are insufficiently convincing relative to expectations.
+
+| Fundamental news      | Conditional reaction function                                  |
+| --------------------- | -------------------------------------------------------------- |
+| Strong AI demand      | Positive if it supports economic returns                       |
+| Higher capex          | Negative if unsupported by cash generation or credible funding |
+| Lower yields          | Insufficient when driven by deterioration in risk appetite     |
+| Higher yields         | Absorbable when earnings and financing remain credible         |
+| Political uncertainty | Particularly important for capital-intensive infrastructure    |
+| Large earnings beat   | Increasingly dependent on forward guidance and cash conversion |
+
+**Testable implication:** Future positive AI earnings reactions should be more durable where companies demonstrate credible monetization, financing and cash generation rather than revenue growth alone.
+
+## **4. SECTOR / FACTOR LEADERSHIP**
+
+### **TECHNOLOGY / SEMICONDUCTORS — PRIMARY NEGATIVE LEADERSHIP**
+
+**Move**
+
+- SOX −7.2% on 30 October.
+- SOX −12.2% on 5 November.
+- Nvidia −9.26%, AMD −17.3% and Micron −17.5% on 5 November.
+- NDX −6.4% during the same session.
+
+Technology was down 8.0% on 5 November, versus SPX −4.36%.
+
+**Catalyst**
+
+The sector suffered from overlapping concerns:
+
+- hyperscaler cash-flow deterioration;
+- future AI spending sustainability;
+- potential regulatory restrictions;
+- weaker-than-expected semiconductor guidance;
+- company-specific concerns at Nvidia.
+
+Intel's guidance provided an additional signal of weakening PC-related demand, distinct from the AI infrastructure theme.
+
+**Persistence**
+
+The weakness was already established before the election.
+
+Both the 30 October and 5 November semiconductor selloffs are consistent with the continuation of the previous week's valuation reset.
+
+CoreWeave's 11 November recovery provided the first significant subsequent positive investment-cycle signal, but a sustained improvement in SOX relative performance is not yet demonstrated.
+
+**Human interpretation**
+
+Tai Hui and Jesper Koll see the AI repricing as more fundamental than the election result.
+
+Jefferies' 6 November desk commentary instead characterized the acute selloff as reactionary rather than a fundamental reset.
+
+**PM read-through**
+
+Semiconductor leadership remains fragile, but the evidence does not establish a broad collapse in underlying AI hardware demand.
+
+The key distinction is between a correction in scarcity-driven valuation and an actual deterioration in future orders.
+
+### **CONCENTRATION — THE 5 NOVEMBER SELLOFF**
+
+The Scout's concentration analysis [S24] provides substantial additional information.
+
+- The 49 largest SPX constituents represented approximately 63% of index capitalization.
+- They accounted for 239.4 of the 334.9 points lost by SPX on 5 November.
+- Approximately 71.5% of the index's decline therefore came from those 49 constituents.
+
+Sector performance:
+
+Technology
+
+-8.00%
+
+Industrials
+
+-4.12%
+
+Consumer Discretionary
+
+-3.83%
+
+Consumer Staples
+
+-0.75%
+
+Utilities
+
+-0.71%
+
+Communication Services
+
+-0.59%
+
+Selected S&P 500 sectors, 5 November 2026. Scout [S24].
+
+Communication Services' relatively modest decline is particularly notable given Alphabet's earlier earnings shock.
+
+Technology and some of the largest individual constituents remained the principal locus of stress.
+
+However, Russell 2000 fell 4.45%, demonstrating that the episode was not exclusively confined to mega-cap technology.
+
+### **EQUAL-WEIGHT / SMALL CAPS — IMPORTANT BUT IMPERFECT BROADENING**
+
+October provided unusually strong cross-sectional divergence.
+
+| October metric          | Return  |
+| ----------------------- | ------- |
+| Average SPX constituent | +4.90%  |
+| SPX                     | −0.93%  |
+| Difference              | +5.83pp |
+| SCHD dividend ETF       | +9.99%  |
+
+The 5.83pp gap was reported as the widest since April 2009.
+
+For the week ending 30 October:
+
+| Index            | Return |
+| ---------------- | ------ |
+| Russell 2000     | +1.29% |
+| SPX Equal Weight | +0.80% |
+| SPX              | −0.57% |
+| Nasdaq Composite | −2.00% |
+
+Additionally, 321 of 500 constituents rose during that week.
+
+This reinforces the broadening identified in the previous validated week.
+
+The 9 November rebound also showed relative strength in small caps:
+
+- Russell 2000 +3.15%.
+- SPX +2.35%.
+
+**Important qualification**
+
+Russell's 4.45% decline on 5 November demonstrates that alternative equity leadership does not eliminate exposure to sudden broad-market liquidation.
+
+The Scout did not verify full-week equal-weight performance for 2–6 November.
+
+**PM read-through**
+
+Broadening remains an important positive offset to AI valuation compression, but it is not sufficiently persistent to establish a new, fully independent leadership regime.
+
+### **HEALTHCARE / DEFENSIVES — RELATIVE RESILIENCE**
+
+Healthcare reached record levels on 29–30 October, extending the strength identified during the preceding week.
+
+During the 5 November selloff:
+
+- Consumer Staples −0.75%.
+- Utilities −0.71%.
+
+Versus SPX −4.36%.
+
+These sectors therefore provided substantial relative protection during the acute AI-driven liquidation.
+
+The evidence supports defensive rotation and lower sensitivity to AI financing concerns.
+
+No qualifying fresh independent sector-specialist commentary was supplied.
+
+**PM read-through:** Healthcare's sustained relative strength is more informative than a one-day defensive rally. It is an alternative leadership pocket to monitor when testing whether US equity weakness remains concentrated in the investment-intensive AI complex.
+
+### **SOFTWARE — BROADENING THESIS REQUIRES GREATER SELECTIVITY**
+
+The previous week saw strong software outperformance.
+
+The current earnings cycle weakened the case for indiscriminate software exposure:
+
+- ServiceNow approximately −27% following results.
+- Reddit approximately −29.2% following results.
+
+These reactions show that the repricing of demanding earnings expectations extends beyond AI hardware suppliers.
+
+The distinction within software is likely to depend on:
+
+- monetization credibility;
+- revenue recurrence;
+- margin conversion;
+- incremental AI operating costs;
+- valuation relative to achievable growth.
+
+There is insufficient verified sector-level return data to establish whether software as a whole retained its previous week's leadership.
+
+**PM read-through:** The technology rotation should not be treated as a simple hardware-to-software trade.
+
+Company-level economics remain important.
+
+### **INDUSTRIALS / POWER INFRASTRUCTURE — DIFFERENTIATED SIGNAL**
+
+Industrials fell 4.12% during the 5 November stress session.
+
+However, Vertiv rallied approximately 16.5% following its earnings release during the reporting week.
+
+The 9 November rebound also included strong performance in aerospace, defense and metals-related industry groups, according to the Scout's data-specialist sources.
+
+The Vertiv reaction is particularly relevant:
+
+- The market punished several AI infrastructure businesses for capital intensity or insufficient guidance.
+- It simultaneously rewarded a supplier of power and cooling equipment.
+
+**PM read-through**
+
+The AI infrastructure ecosystem contains distinct economics.
+
+Equipment suppliers that convert infrastructure demand into current operating earnings may trade differently from companies responsible for financing the infrastructure itself.
+
+The evidence is not sufficient to generalize this distinction to all industrial or power-infrastructure companies.
+
+### **ENERGY / OIL — LEADERSHIP THREATENED BY GEOPOLITICAL RELIEF**
+
+Energy was a relative winner in the preceding window, supported by oil above $110 for Brent.
+
+The latest window saw a substantial oil reversal.
+
+WTI fell from $104.12 on 30 October to $87.01 on 9 November.
+
+Lower oil changes the relative macro attractiveness of:
+
+- Energy producers.
+- Consumer-oriented businesses.
+- Fuel-intensive sectors.
+- Inflation-sensitive assets.
+
+However, a verified Energy sector return for the entire new window was not supplied.
+
+**PM read-through**
+
+The earlier Energy leadership thesis should no longer be carried forward mechanically.
+
+The change in the oil backdrop is clearly established, but the precise extent of the equity-sector rotation remains unverified.
+
+### **ASIA — AI SUPPLY-CHAIN TRANSMISSION**
+
+The 5 November US semiconductor liquidation transmitted directly to Asian markets.
+
+KOSPI experienced an approximately 8% early decline on 6 November, with pressure on Samsung Electronics and SK Hynix.
+
+Kazunori Tatebe of Daiwa Asset Management had argued that Japanese AI-related equities could be relatively more resilient because valuations had already fallen while profitability remained solid.
+
+That view offers a potentially important valuation-based regional differentiation.
+
+However:
+
+- No complete Japanese equity performance series was admitted.
+- European and China/Hong Kong equity leadership remain insufficiently covered.
+- Regional conclusions should be limited to the documented transmission of AI supply-chain stress.
+
+### **LEADERSHIP CHANGE**
+
+**Underlying broadening and rotation, interrupted by a concentrated but temporarily broad AI-led liquidation.**
+
+The strongest durable evidence is the relative October performance of the average stock, healthcare, small caps and dividend-oriented companies.
+
+The key unresolved question is whether alternative leadership can persist without requiring a sharp decline in yields or another technology liquidation.
+
+## **5. KEY STOCK MOVES / SURPRISES**
+
+### **ALPHABET — −12.64% ON 29 OCTOBER**
+
+**Catalyst**
+
+| Q3 2026 metric                   | Result             |
+| -------------------------------- | ------------------ |
+| Revenue                          | $127.6bn, +25% YoY |
+| Search growth                    | +12%               |
+| Previous-quarter Search growth   | +17%               |
+| Google Cloud revenue             | $30.71bn           |
+| Google Cloud growth              | +103%              |
+| EPS                              | $2.12              |
+| Equipment expenditure            | \~$51.4bn          |
+| Cash after equipment expenditure | −$9.1bn            |
+
+Alphabet missed both revenue and EPS expectations according to the Scout.
+
+Other income also swung from a $12.8bn gain to an $8.2bn loss.
+
+**Reaction vs expectation**
+
+- Worst daily decline since its 2004 listing.
+- Closing price $283.82.
+- Weekly stock decline approximately 12.6%.
+
+The market assigned greater significance to the combined cash-flow, spending and earnings-quality concerns than to exceptional cloud growth.
+
+**Human read-through**
+
+Verified secondary-relay target actions:
+
+| House             | Previous target | New target |
+| ----------------- | --------------- | ---------- |
+| Susquehanna       | $460            | $400       |
+| Barclays          | $425            | $405       |
+| Moffett Nathanson | —               | $345       |
+
+The reported aggregate analyst target was approximately $410.
+
+The underlying sell-side notes were not directly available, limiting attribution of the cuts to particular assumptions.
+
+**PM signal**
+
+Alphabet is now one of the cleanest illustrations of the divergence between AI demand growth and shareholder-return expectations.
+
+But the reported revenue and EPS misses prevent treating the reaction as a pure experiment on AI spending alone.
+
+### **MICROSOFT — +4% AFTER HOURS, −0.16% NEXT SESSION, +6.68% ON 4 NOVEMBER**
+
+**Catalyst**
+
+| Fiscal Q1 2027 metric | Actual   | Consensus |
+| --------------------- | -------- | --------- |
+| Revenue               | $92.28bn | $90.69bn  |
+| EPS                   | $4.89    | $4.73     |
+| Azure growth          | +48%     | —         |
+| Azure revenue         | $33.17bn | —         |
+
+Microsoft disclosed Azure revenue in dollars for the first time, according to the Scout.
+
+Management also reported 50% sequential growth in Copilot users.
+
+Cash after equipment expenditure remained positive at approximately $18.6bn in the comparable sample.
+
+**Reaction vs expectation**
+
+A strong beat initially generated a positive after-hours reaction, which largely disappeared during the next session.
+
+The subsequent 6.68% rally to a record high on 4 November was materially stronger.
+
+**Human read-through**
+
+Management's operating evidence supports sustained cloud demand and Copilot adoption. No sufficiently detailed independent post-results analyst interpretation was admitted.
+
+**PM signal**
+
+Microsoft offers a valuable comparison with Alphabet and Amazon.
+
+Investors appear more willing to assign a premium to AI growth when operating performance is accompanied by positive cash generation.
+
+However, its strong 4 November performance also coincided with the broader election-relief rally.
+
+### **AMAZON — NEGATIVE REACTION DESPITE ACCELERATING AWS GROWTH**
+
+**Catalyst**
+
+| Q3 2026 metric   | Result                  |
+| ---------------- | ----------------------- |
+| Revenue          | $201.9bn                |
+| Revenue growth   | +12%                    |
+| AWS revenue      | $46bn                   |
+| AWS growth       | +39.3%                  |
+| Operating income | $28.1bn, +61%           |
+| Operating margin | 13.9%                   |
+| EPS              | $1.89 vs $1.96 expected |
+| Trailing 12m FCF | −$42.4bn                |
+
+Quarterly capex was reported at $75.9bn in the transcript carrier, versus $77.3bn using the property-and-equipment line in the cash-flow comparison.
+
+The difference is retained because the two sources use different expenditure measures.
+
+**Reaction vs expectation**
+
+The Scout reported:
+
+- −4.25% during regular trading.
+- −6.11% after hours following the earnings release.
+
+The two moves relate to different trading periods and should not be added mechanically or described as a verified single close-to-close return.
+
+Management's indication that AWS growth could exceed 40% in 2027–2028 did not prevent the negative reaction.
+
+**PM signal**
+
+Amazon demonstrates the increasingly important gap between reported operating profitability and cash remaining after AI-related expansion.
+
+A record operating margin is insufficient by itself to establish attractive incremental returns on invested capital.
+
+### **INTEL — −28.58% ON 30 OCTOBER**
+
+**Catalyst**
+
+- Q3 revenue $16.5bn, +21%.
+- Q4 revenue guidance $15–16bn.
+- CFO David Zinsner indicated that weakness in the PC market could persist through at least the first half of the following year.
+
+**Reaction vs expectation**
+
+Intel suffered its largest reported daily decline since at least March 1980.
+
+SOX fell 7.2% on the same day.
+
+No verified numerical guidance-consensus comparison was supplied.
+
+**Human read-through**
+
+The CFO's commentary directly establishes the company's forward PC-demand concern.
+
+No qualifying independent post-results analyst view was admitted.
+
+**PM signal**
+
+Intel introduces a second semiconductor risk alongside the AI financing debate: traditional demand weakness.
+
+It would be incorrect to interpret Intel's decline solely as evidence of deteriorating hyperscaler AI orders.
+
+### **NVIDIA — −9.26% ON 5 NOVEMBER; CONTINUED RELATIVE FRAGILITY**
+
+| Date   | Reported move / level     |
+| ------ | ------------------------- |
+| 29 Oct | −0.8%, $213.66            |
+| 30 Oct | −4.2%, approximately $205 |
+| 4 Nov  | −3.17%, $200.13           |
+| 5 Nov  | −9.26%, $181.60           |
+| 6 Nov  | $186.64                   |
+| 9 Nov  | −4.27%, $178.67           |
+| 10 Nov | −5.47%                    |
+| 11 Nov | +2.87%                    |
+
+**Catalyst**
+
+Nvidia faced negative developments on three fronts:
+
+1. Deterioration in AI infrastructure investor sentiment.
+2. Concerns about possible restrictions on future data-center deployment.
+3. Company-specific governance and national-security-related reporting concerning its CEO.
+
+The original 29 October report was disputed by Nvidia.
+
+A subsequent shareholder litigation filing and independent board investigation were reported during the window. The board indicated that it had no reason at that stage to believe company secrets had been compromised.
+
+The Scout partly recovered this chronology retrospectively. No event occurring after 11 November is incorporated into the analytical state.
+
+**Reaction vs expectation**
+
+The initial reaction to the company-specific report was relatively muted.
+
+The subsequent broader semiconductor liquidation generated considerably larger losses.
+
+The most informative divergence occurred on 9 November:
+
+- Nvidia −4.27%.
+- SPX +2.35%.
+- Russell +3.15%.
+
+This suggests that the stock acquired additional idiosyncratic risk beyond the common AI factor.
+
+**Human read-through**
+
+No qualifying named independent Nvidia analyst or PM interpretation was admitted.
+
+**PM signal**
+
+Nvidia's relative performance is no longer a completely clean indicator of AI investment demand.
+
+The governance-related uncertainty must be separated from:
+
+- the semiconductor cycle;
+- AI customer financing;
+- demand for accelerated compute.
+
+Peer semiconductor performance becomes an especially important confirmation variable.
+
+### **APPLE — MARGIN WARNING FOLLOWED BY RECORD HIGH**
+
+**Catalyst**
+
+| Fiscal Q4 2026 metric            | Result   |
+| -------------------------------- | -------- |
+| Revenue                          | $114.5bn |
+| Revenue growth                   | +12%     |
+| EPS                              | $2.10    |
+| iPhone revenue                   | $57.6bn  |
+| December-quarter margin guidance | 45–46%   |
+| Margin consensus                 | 46.3%    |
+
+Management identified memory costs and the Siri AI investment ramp as contributors to the margin pressure.
+
+CEO John Ternus described memory pricing as unprecedented.
+
+**Reaction vs expectation**
+
+- Approximately −4% in premarket trading.
+- −1.90% at the 3 November close.
+- Options-implied move approximately ±4%, according to the press.
+- Subsequently gained approximately 5.5% on 4 November, reaching a record high.
+
+The negative earnings reaction was therefore substantially reversed during the election-relief session.
+
+**Human read-through**
+
+Apple management directly established that memory costs had become a significant margin variable.
+
+No independent analyst commentary on the revised margin outlook was admitted.
+
+**PM signal**
+
+Apple provides evidence of the distributional consequences of AI-related supply constraints:
+
+- higher memory prices can support semiconductor producer revenues;
+- the same higher prices increase input costs for hardware customers;
+- stock valuations may nevertheless move in the opposite direction.
+
+The large subsequent Apple rebound illustrates that a company-specific margin warning can be temporarily overwhelmed by broader market catalysts.
+
+### **COREWEAVE — +23–25% ON 11 NOVEMBER**
+
+**Catalyst**
+
+| Q3 / FY2026 metric           | Result       |
+| ---------------------------- | ------------ |
+| Q3 revenue                   | $3.661bn     |
+| Revenue growth               | +168% YoY    |
+| FY2026 revenue guidance      | $13.0–13.3bn |
+| LSEG consensus               | $12.86bn     |
+| Revenue backlog              | $132.5bn     |
+| FY2026 capex guidance        | $37–39bn     |
+| Quarterly net loss           | $709m        |
+| Year-end active power target | Above 1.85GW |
+
+Adjusted operating income guidance increased approximately 26% at the midpoint.
+
+The company also raised the lower bound of capital expenditure guidance.
+
+**Human read-through**
+
+CEO Michael Intrator described demand as overwhelming and approximately ten times available capacity.
+
+He highlighted:
+
+- customer-contract-backed financing;
+- approximately $9bn of expected customer deposits and prepayments.
+
+These are company management statements, not independent analyst validation of the financing economics.
+
+**Reaction vs expectation**
+
+The stock rallied approximately 23–25% following the better-than-expected earnings and guidance.
+
+This followed losses of approximately 9.7% on 30 October and approximately 10% on 5 November.
+
+**PM signal**
+
+CoreWeave is the strongest positive counterexample to the hypothesis that investors are rejecting AI infrastructure investment altogether.
+
+Its performance indicates that attractive demand surprises and credible near-term financing evidence can outweigh higher capital expenditure.
+
+Nevertheless, four issues remain unresolved:
+
+- Backlog is contracted demand, not realized revenue.
+- Deposits improve financing availability but do not necessarily establish attractive lifetime project returns.
+- Quarterly losses remain substantial.
+- Higher capex still increases the economic hurdle for future profitability.
+
+CoreWeave's earnings validate the **demand and deployment** side of the AI cycle more clearly than the **ultimate return-on-capital** side.
+
+### **QUALCOMM — −9.49% ON 5 NOVEMBER**
+
+**Catalyst**
+
+Reported EPS was approximately 0.5% above expectations, but the overall report was characterized as weak by the Scout's sources.
+
+**Reaction vs expectation**
+
+The stock fell sharply despite its modest EPS beat.
+
+**PM signal**
+
+A further example of the increasingly asymmetric semiconductor earnings reaction function.
+
+The source material does not establish sufficient detailed guidance or analyst evidence for a stronger Qualcomm-specific conclusion.
+
+### **ADDITIONAL HIGH-INFORMATION EARNINGS REACTIONS**
+
+| Company    | Reported move | Analytical significance                 |
+| ---------- | ------------- | --------------------------------------- |
+| Reddit     | −29.2%        | Demanding expectations                  |
+| ServiceNow | −27.0%        | Software not immune to repricing        |
+| Vertiv     | +16.5%        | Infrastructure supplier demand rewarded |
+
+These observations reinforce the importance of company-specific economics and expectations rather than a uniform AI-versus-non-AI distinction.
+
+## **6. EARNINGS / REVISIONS**
+
+### **REVISION TREND**
+
+The current evidence does not establish a broad negative earnings-revision cycle for the S&P 500.
+
+Operating growth remains exceptionally strong in several major index constituents:
+
+| Company / business | YoY revenue growth |
+| ------------------ | ------------------ |
+| CoreWeave          | +168%              |
+| Google Cloud       | +103%              |
+| Microsoft Azure    | +48%               |
+| Amazon AWS         | +39.3%             |
+| Alphabet           | +25%               |
+| Intel              | +21%               |
+| Microsoft          | +19%               |
+| Amazon             | +12%               |
+| Apple              | +12%               |
+
+The table includes both corporate and individual business-segment revenue growth and is not an aggregate earnings-revision measure.
+
+The key change is not a widespread collapse in current revenue growth.
+
+It is increasing concern about the relationship between:
+
+- revenue;
+- margins;
+- investment requirements;
+- depreciation;
+- funding;
+- shareholder cash returns.
+
+No fresh FactSet or LSEG aggregate EPS-revision series was supplied for the full data window.
+
+The previous conclusion of supportive aggregate earnings remains the working assumption, but the current aggregate revision trajectory has not been independently refreshed.
+
+### **GUIDANCE**
+
+**Positive**
+
+- CoreWeave raised revenue and adjusted operating income guidance.
+- Amazon indicated that AWS growth could exceed 40% in 2027–2028.
+- Microsoft reported continued strong Azure growth and Copilot adoption.
+
+**Negative / mixed**
+
+- Intel's Q4 guidance and management commentary highlighted PC weakness.
+- Apple guided to gross margins below consensus.
+- Alphabet maintained an exceptionally demanding capital-expenditure trajectory.
+- Amazon's negative trailing cash generation remains a concern despite exceptional operating-income growth.
+
+The distinction is between companies guiding to stronger revenues and companies demonstrating that the incremental revenues will translate into sufficient cash returns.
+
+### **REACTION ASYMMETRY**
+
+The Scout's earnings-reaction analysis [S24] covered 180 SPX companies reporting during the week ending 30 October, representing approximately 36.6% of index weight.
+
+| Earnings reaction      | Companies |
+| ---------------------- | --------- |
+| Positive               | 100       |
+| Negative               | 80        |
+| Gains of at least 10%  | 11        |
+| Losses of at least 10% | 15        |
+| Median stock reaction  | +0.99%    |
+
+A separate study of 1,476 earnings reports found that 47.3% of companies beating forecasts nevertheless closed lower during the following session.
+
+The study's full historical sample period was not supplied, so that statistic should not be interpreted as a precise measure of the current quarter alone.
+
+### **WHAT THIS TELLS US**
+
+Earnings beats remain capable of producing substantial positive stock reactions.
+
+However, the number of large negative reactions and several prominent failures of positive operating news demonstrate a more demanding valuation environment.
+
+The negative tail is particularly important:
+
+- Intel −28.6%.
+- Reddit −29.2%.
+- ServiceNow −27%.
+- Alphabet −12.6%.
+
+Against those:
+
+- Vertiv +16.5%.
+- CoreWeave approximately +23–25% on 11 November.
+
+The evidence is better described as **increasing earnings-reaction dispersion and downside asymmetry among some highly valued stocks**, not a universal rejection of earnings beats.
+
+### **THE MAIN CHANGE FROM THE PREVIOUS WEEK**
+
+On 23 October, the primary question was whether strong earnings could continue supporting the technology leadership.
+
+The latest earnings cycle provides a differentiated answer:
+
+- Yes, where growth is accompanied by credible monetization or funding.
+- Less clearly, where growth requires accelerating capital investment and declining cash conversion.
+- No, where the reported beat is accompanied by disappointing forward guidance.
+
+### **WHAT IS NOW PRICED**
+
+The market appears to be pricing strong continuing AI demand but with less confidence in the ultimate financial returns.
+
+This creates a distinction between four different earnings hurdles:
+
+1. Revenue exceeding expectations.
+2. Guidance establishing durable forward demand.
+3. Margins and earnings demonstrating profitable monetization.
+4. Cash generation or financing evidence showing that the investment cycle can be sustained.
+
+Increasingly, passing the first two tests is insufficient for the highest-capex parts of the market.
+
+### **OWNER PM SYNTHESIS**
+
+The aggregate earnings backdrop remains more constructive than equity leadership and financing sentiment.
+
+That divergence is the central feature of this market regime.
+
+A genuine negative earnings-revision cycle among AI suppliers would represent a much more serious development than the valuation reset currently observed.
+
+## **7. HUMAN VOICES / CONSENSUS / DISSENT**
+
+### **7A. CURRENT / TACTICAL HUMAN TAPE**
+
+The current Scout captured 14 named independent professionals and one unnamed institutional desk.
+
+Eleven of the 14 independent named voices came from one Reuters collection event around the midterm elections.
+
+This is a material sample-concentration limitation. Distinct institutional opinions are available, but the sample is disproportionately focused on election-related market interpretation.
+
+### **AI REGULATION / INVESTMENT CYCLE**
+
+**Jake Dollarhide — Longbow Asset Management — 3–4 November**
+
+Horizon: Tactical / emerging policy environment.
+
+Expects greater Democratic scrutiny of AI and potentially slower sector growth under additional regulation.
+
+Key argument: the existing permissive regulatory environment may become less supportive of rapid infrastructure expansion.
+
+**Tapas Strickland — moomoo ANZ — 3–4 November**
+
+Horizon: Tactical / medium-term infrastructure development.
+
+Highlights concerns that political changes in major data-center states could delay or restrict infrastructure deployment.
+
+His interpretation concerns prospective policy risk, not confirmed project cancellations.
+
+**Nick Ferres — Vantage Point Asset Management — 3–4 November**
+
+Horizon: Tactical.
+
+Argues that the Democratic sweep was widely anticipated but its magnitude matters.
+
+Highlights possible AI and crypto regulation, debt-ceiling risk and broader political uncertainty.
+
+According to his cited market evidence, Goldman Sachs' Broad AI basket had already fallen approximately 15% in October and 24% from its peak.
+
+This supports the view that AI weakness predated the election.
+
+**Tai Hui — JPMorgan Asset Management — 3–4 November**
+
+Horizon: Tactical / medium-term fiscal outlook.
+
+Sees potential benefits from divided government through reduced fiscal expansion, although debt-ceiling risks remain.
+
+More importantly, he identifies the AI investment story itself as a larger driver of technology weakness than the election.
+
+**Jesper Koll — Monex — 3–4 November**
+
+Horizon: Tactical / medium term.
+
+Argues that negative AI momentum cannot be explained solely by politics.
+
+The market's underlying concerns about the AI investment cycle would have remained relevant under a different election outcome.
+
+### **ELECTION RISK — OVERREACTION VERSUS STRUCTURAL CHANGE**
+
+**Ed Yardeni — Yardeni Research — 2 November**
+
+Horizon: Pre-election / tactical.
+
+Warned that a Democratic sweep could deliver a substantial negative surprise to markets.
+
+Although divided government is often perceived positively, extreme political division could complicate responses to fiscal or economic crises.
+
+His concerns included potential bond-market pressure over deficits.
+
+The initial 4 November rally challenged this warning; the subsequent 5 November liquidation made the overall outcome more ambiguous.
+
+**Michael Arone — State Street Investment Management — 3–4 November**
+
+Horizon: Tactical.
+
+Identifies investor overreaction to the Democratic sweep as a principal risk.
+
+This is an important counterpoint to interpretations treating the election as a fundamental deterioration in the US corporate outlook.
+
+**Mark Malek — Siebert Financial — 3–4 November**
+
+Horizon: Tactical.
+
+Argues that much of the election outcome had already been priced in.
+
+Viewed overnight volatility as limited relative to historical election-related episodes.
+
+**Christopher Hodge — Natixis — 3–4 November**
+
+Horizon: Near-term macro / geopolitical policy.
+
+Sees limited direct economic consequences from the election itself.
+
+Highlights potential changes in the administration's political and geopolitical incentives.
+
+**Andrew Lilley — Barrenjoey — 3–4 November**
+
+Horizon: Rates / fiscal policy.
+
+Argues that the Democratic sweep removed an important fiscal-expansion tail risk associated with proposed direct payments under a Republican sweep.
+
+His view supports the interpretation that divided government could reduce certain risks to Treasury valuations.
+
+### **POSITIONING / MARKET RESILIENCE**
+
+**Charu Chanana — Saxo — 3–4 November**
+
+Horizon: Tactical.
+
+Interprets the initial rebound as evidence that investors remain willing to buy declines.
+
+Reduced expectations for fiscal stimulus and potentially lower yields could support valuation.
+
+The subsequent 5 November liquidation demonstrates that this behavior is not unconditional.
+
+**Jefferies — unnamed institutional desk — 6 November**
+
+Horizon: Tactical.
+
+Characterized the AI selloff as reactionary rather than a fundamental reset.
+
+This is the most direct constructive interpretation of the 5 November episode in the admitted professional tape.
+
+It receives some subsequent support from CoreWeave's earnings reaction, but remains unconfirmed at the broader sector level.
+
+**Max Kettner — HSBC — 26 October**
+
+Horizon: Tactical.
+
+Highlighted the unusually fast pace at which market developments require strategists to update their views.
+
+This is useful evidence of increasing uncertainty, but does not constitute a directional SPX forecast or a verified target revision.
+
+### **REGIONAL EQUITIES**
+
+**Kazunori Tatebe — Daiwa Asset Management — 3–4 November**
+
+Horizon: Tactical / sector-relative.
+
+Expressed concern about potential delays to US data-center infrastructure projects.
+
+His interpretation of Japanese AI equities was relatively more constructive because of solid profitability and previously compressed valuations.
+
+This suggests a potentially useful regional distinction between AI demand exposure and AI valuation risk.
+
+### **MACRO / FED**
+
+**Anshul Sharma — Savvy Wealth — 6 November**
+
+Horizon: Near-term macro.
+
+Emphasized both the strong October payrolls surprise and the importance of upward revisions.
+
+The overall employment evidence is consistent with a resilient US economy and reduced urgency to ease monetary policy.
+
+This challenges the view that the AI-led equity decline was primarily signaling an immediate aggregate growth contraction.
+
+### **PRODUCER / OFFICIAL VOICES — SEPARATE EVIDENCE**
+
+The following statements inform the operating and macro evidence but are not independent investment-professional interpretations.
+
+| Person             | Institution     | Date      | Main evidence                             |
+| ------------------ | --------------- | --------- | ----------------------------------------- |
+| Satya Nadella      | Microsoft       | 28 Oct    | Strong Azure / Copilot adoption           |
+| David Zinsner      | Intel           | 29–30 Oct | PC weakness extending into 2027           |
+| John Ternus        | Apple           | 2 Nov     | Severe memory-cost inflation              |
+| Kevan Parekh       | Apple           | 2 Nov     | Margin pressure                           |
+| Michael Intrator   | CoreWeave       | 10–11 Nov | Strong demand and customer-backed funding |
+| Christopher Waller | Federal Reserve | 10 Nov    | December tightening warranted             |
+| Lisa Cook          | Federal Reserve | 28 Oct    | Dissented in favor of a hike              |
+| Beth Hammack       | Federal Reserve | 28 Oct    | Dissented in favor of a hike              |
+
+### **TACTICAL DOMINANT CLUSTER**
+
+The most consistently supported interpretation is that AI infrastructure concerns are more fundamental than the election outcome.
+
+There is recurring concern about:
+
+- regulatory uncertainty;
+- financing sustainability;
+- elevated valuations;
+- exceptionally demanding future growth expectations.
+
+The direct professional evidence is strongest for political and regulatory concerns.
+
+The argument concerning hyperscaler cash conversion is supported more strongly by financial data and company disclosures than by independent named PM or analyst commentary.
+
+Consequently, a broad, independent professional consensus on AI financing should not yet be claimed.
+
+### **TACTICAL DISSENT**
+
+Three distinct interpretations emerge.
+
+**Structural concern — Hui / Koll / Ferres**
+
+AI investment-cycle concerns preceded the election and cannot be resolved solely through political developments.
+
+**Policy-risk concern — Dollarhide / Strickland / Tatebe**
+
+Changes in the political environment could alter the timing or economics of data-center deployment.
+
+**Market-overreaction interpretation — Arone / Malek / Jefferies**
+
+Much of the election outcome was priced, and the magnitude of the selloff may have exceeded the underlying fundamental deterioration.
+
+### **TACTICAL CHANGE**
+
+The market progressed from pre-election concern, through relief, into severe AI liquidation, then into a demand-led recovery.
+
+The subsequent CoreWeave result lends some support to the more constructive interpretation of underlying AI demand.
+
+However, the Scout did not identify explicit, comparable changes in individual professional views after the recovery.
+
+No positioning specialist or qualifying independent post-CoreWeave analyst opinion was admitted.
+
+### **7B. MEDIUM-TERM SPX STRATEGIST CONSENSUS**
+
+### **PERSISTENT BASELINE**
+
+The canonical Owner baseline is the validated 19–23 October SPX_WEEK from GitHub.
+
+The Scout operated on a cold-start assumption and therefore supplied a provisional consensus baseline.
+
+That provisional baseline does **not** replace the existing Owner sample.
+
+Instead, the new Bloomberg survey evidence is integrated as a separate corroborating observation.
+
+### **ACTIVE PUBLIC YE2026 TARGET SAMPLE**
+
+| Strategist / House              | View date    | Horizon | Target | Core thesis                            | Key assumptions           | Main risk         | Source quality           |
+| ------------------------------- | ------------ | ------- | ------ | -------------------------------------- | ------------------------- | ----------------- | ------------------------ |
+| Savita Subramanian / BofA       | 14 Sep       | YE26    | 7,400  | Earnings strong, valuation constrained | 2026 EPS $365             | Rates / credit    | Reuters + secondary      |
+| Canaccord                       | Listed 6 Oct | YE26    | 7,500  | n/a                                    | n/a                       | n/a               | Reuters target           |
+| BNP Paribas                     | Listed 6 Oct | YE26    | 7,500  | n/a                                    | n/a                       | n/a               | Reuters target           |
+| Ohsung Kwon / Wells Fargo       | 14 Sep       | YE26    | 7,700  | Lower sustainable multiple             | 2027 EPS $425             | Correction risk   | Reuters                  |
+| Julian Emanuel / Evercore       | Aug          | YE26    | 7,750  | AI-led bull market                     | n/a                       | Stagflation       | Secondary                |
+| Seaport                         | Listed 6 Oct | YE26    | 7,800  | n/a                                    | n/a                       | n/a               | Reuters target           |
+| Ed Yardeni / Yardeni            | 16 Sep       | YE26    | 7,900  | Multiple constrained by yields         | 2027 EPS $425             | Long yields       | Secondary                |
+| Lori Calvasina / RBC            | Sep          | YE26\*  | 7,900  | Two-speed economy                      | Non-AI earnings weaker    | n/a               | Reuters, horizon partial |
+| Stifel                          | Listed 6 Oct | YE26    | 7,900  | n/a                                    | n/a                       | n/a               | Reuters target           |
+| Venu Krishna / Barclays         | Sep          | YE26    | 7,950  | Earnings support                       | EPS $365                  | Rates / inflation | Reuters                  |
+| Dubravko Lakos-Bujas / JPMorgan | Aug          | YE26    | 8,000  | AI monetization                        | 2027 EPS $420             | AI persistence    | Secondary                |
+| Ben Snider / Goldman Sachs      | Sep          | YE26    | 8,000  | Profit-led gains                       | 2027 EPS $415             | Rates / energy    | Reuters + thesis         |
+| Mike Wilson / Morgan Stanley    | May          | YE26    | 8,000  | Earnings recovery                      | Older EPS vintage         | Fed tightening    | Primary + secondary      |
+| Binky Chadha / Deutsche Bank    | Dec 2025     | YE26    | 8,000  | Earnings broadening                    | Earlier rates assumptions | Stale assumptions | Reuters                  |
+| Société Générale                | Listed 6 Oct | YE26    | 8,000  | n/a                                    | n/a                       | n/a               | Reuters target           |
+| Jefferies                       | By Sep       | YE26    | 8,000  | Earnings underestimated                | EPS $373                  | AI / rates        | Reuters + secondary      |
+| Scott Chronert / Citi           | Jun          | YE26    | 8,100  | Capex supercycle                       | 2027 EPS \~$400           | AI durability     | Reuters                  |
+| UBS Global Research             | Jul          | YE26    | 8,100  | Technology earnings                    | 2026 EPS growth above 28% | AI expectations   | Reuters + secondary      |
+| UBS Global Wealth Management    | Aug          | YE26    | 8,100  | US equity earnings                     | 2027 EPS $400             | n/a               | Secondary                |
+| John Stoltzfus / Oppenheimer    | Dec 2025     | YE26    | 8,100  | Economic resilience                    | n/a                       | n/a               | Reuters, older view      |
+| HSBC                            | Listed 6 Oct | YE26    | 8,100  | n/a                                    | n/a                       | n/a               | Reuters target           |
+
+\* RBC's precise target horizon remains partially unresolved. Excluding this entry does not change the sample median.
+
+### **AGGREGATE — PERSISTENT PUBLIC SAMPLE**
+
+Median YE2026 target
+
+# **8,000**
+
++5.0% versus SPX
+
+Mean YE2026 target
+
+# **7,895**
+
+21 retained public targets
+
+Bear tail
+
+# **7,400**
+
+−2.9% versus SPX
+
+Bull tail
+
+# **8,100**
+
++6.3% versus SPX
+
+**Target horizon:** YE2026.
+
+**Public point-target sample:** 21 retained entries, including the partially qualified RBC horizon.
+
+**Target range:** 7,400–8,100.
+
+**Median:** 8,000.
+
+**Mean:** 7,895.
+
+**Central cluster:** 8,000–8,100, representing 11 of 21 retained observations.
+
+Distribution:
+
+7,400
+
+1
+
+7,500
+
+2
+
+7,700
+
+1
+
+7,750
+
+1
+
+7,800
+
+1
+
+7,900
+
+3
+
+7,950
+
+1
+
+8,000
+
+6
+
+8,100
+
+5
+
+### **NEW EVIDENCE — BLOOMBERG STRATEGIST SURVEY**
+
+The Scout retrieved a 26 October report of a Bloomberg survey covering 19 strategists.
+
+| Metric                 | September survey | October survey             |
+| ---------------------- | ---------------- | -------------------------- |
+| Mean YE2026 SPX target | 7,976            | 7,967                      |
+| Change                 | —                | −9 points                  |
+| Reported revisions     | —                | One increase, one decrease |
+
+The 7,967 survey average represents approximately 4.56% upside relative to the 11 November SPX close.
+
+The survey's individual target observations were not disclosed in the material available to the Scout.
+
+Therefore:
+
+- No individual revisions can be incorporated.
+- It cannot be merged with the Owner's sample without risking duplication.
+- The survey mean should not be described as a median.
+- The formal survey and Owner-maintained public sample remain separate.
+
+### **WHAT THE NEW SURVEY ADDS**
+
+The external survey provides useful confirmation that publicly visible year-end targets had moved very little through late October despite:
+
+- elevated Treasury yields;
+- geopolitical uncertainty;
+- deteriorating AI sentiment.
+
+However, its publication preceded the most important subsequent events:
+
+- Alphabet's 29 October decline.
+- The 5 November concentration crash.
+- The 10 November CPI surprise.
+
+It therefore cannot be treated as a fully refreshed post-selloff strategist consensus.
+
+### **DOMINANT MEDIUM-TERM THESIS**
+
+The retained strategist sample remains centered on:
+
+**Strong corporate earnings carrying the index despite constraints on valuation multiples.**
+
+The new uncertainty is whether the high-capex AI investment cycle can continue delivering sufficient earnings and cash conversion to support that thesis.
+
+### **MAIN DISAGREEMENT**
+
+There are now two important valuation debates rather than one.
+
+**Traditional macro debate**
+
+What earnings multiple is sustainable with Treasury yields around 5% and potential additional Fed tightening?
+
+**AI-specific debate**
+
+How much of expected AI revenue growth will translate into economic profits and cash available to shareholders after infrastructure investment?
+
+The second question has become considerably more prominent than in September.
+
+### **CHANGES THIS WINDOW**
+
+Verified individual YE2026 target changes: none located.
+
+Verified external survey change: mean 7,976 → 7,967.
+
+The Owner-maintained median remains 8,000.
+
+The absence of identified individual changes is not proof that no revisions occurred.
+
+### **DISTINCT NON-YE2026 HORIZONS**
+
+Retained from the prior validated sample:
+
+| House               | Target | Horizon   |
+| ------------------- | ------ | --------- |
+| Goldman Sachs       | 8,700  | 12 months |
+| Morgan Stanley      | 8,300  | Mid-2027  |
+| BofA                | 7,800  | 12 months |
+| Yardeni Research    | 8,400  | Mid-2027  |
+| UBS GWM             | 8,400  | Mid-2027  |
+| Barclays            | 8,800  | YE2027    |
+| UBS Global Research | 8,900  | 2027      |
+| Jefferies           | 9,000  | YE2027    |
+
+These are retained historical forecasts with their original horizons. They are not updated into new rolling 12-month forecasts.
+
+### **TACTICAL VS MEDIUM TERM**
+
+**Tactical AI financing caution / medium-term earnings constructiveness.**
+
+The market's tactical assessment of AI investment economics has changed substantially faster than the visible strategist target cluster.
+
+This divergence could mean that strategists genuinely view the correction as temporary.
+
+It could also reflect stale public targets that have not yet incorporated the latest earnings, regulatory developments and financing concerns.
+
+A refreshed post-5-November strategist sample would be valuable before placing greater weight on the approximately 8,000 consensus cluster.
+
+## **8. RED TEAM**
+
+### **1. THE AI FINANCING RESET MAY BE PRIMARILY AN EXPECTATION AND POSITIONING CORRECTION**
+
+The strongest challenge to the structural interpretation is CoreWeave's approximately 25% rally.
+
+Substantial contracted demand, higher revenue guidance and customer-backed financing suggest that AI infrastructure deployment remains robust.
+
+Jefferies' interpretation of the selloff as reactionary also supports this alternative.
+
+**What would invalidate the more cautious view?**
+
+A sustained recovery in semiconductor leadership, accompanied by stable financing terms and continued strong order growth, without requiring lower yields.
+
+### **2. NEGATIVE FREE CASH FLOW MAY REFLECT A TEMPORARY INVESTMENT PEAK RATHER THAN POOR PROJECT ECONOMICS**
+
+Rapidly expanding businesses can rationally invest more than their current operating cash flow.
+
+The combined negative $26.4bn does not establish that the hyperscalers' new projects are value-destructive.
+
+Long-lived infrastructure investments may generate returns over several years.
+
+**What would invalidate the concern?**
+
+Evidence that incremental AI revenue and operating cash generation begin catching up with investment, while management demonstrates satisfactory utilization, pricing and project returns.
+
+The relevant test is future cash conversion, not the current sign of FCF in isolation.
+
+### **3. THE ELECTION EFFECT MAY BE SMALLER THAN THE MARKET FEARS**
+
+The Democratic sweep introduced expectations of additional regulatory constraints.
+
+But the current evidence does not establish enacted policies, canceled data-center projects or materially lower infrastructure orders resulting from the election.
+
+Some professionals also expect divided government to reduce fiscal-expansion risk.
+
+**What would invalidate the election-related concern?**
+
+Continued project approvals and deployment without significant regulatory delays, accompanied by stable infrastructure guidance and lower perceived fiscal risk.
+
+### **4. BROADENING MAY BE MORE FRAGILE THAN OCTOBER'S PERFORMANCE SUGGESTS**
+
+Small caps, healthcare and dividend stocks outperformed during October.
+
+Nevertheless, the Russell fell 4.45% on 5 November.
+
+Alternative leadership could therefore partly reflect relative rotation inside an increasingly fragile overall market rather than a durable improvement in broad earnings expectations.
+
+**What would invalidate the constructive broadening thesis?**
+
+Recurrent weakness in small caps, healthcare and other non-AI segments, combined with deteriorating aggregate earnings revisions.
+
+### **5. PROFESSIONAL AND STRATEGIST EVIDENCE MAY BE TOO STALE OR CONCENTRATED**
+
+Eleven of the 14 independent named professionals came from a single election-related Reuters roundup.
+
+The latest formal target survey predates the 5 November liquidation.
+
+There is limited independent sector-analyst evidence on CoreWeave, Apple and Nvidia.
+
+The current professional evidence therefore does not adequately capture the entire evolution of market opinion between the selloff and recovery.
+
+**What would materially challenge the Owner interpretation?**
+
+New, independently sourced analyst or PM evidence demonstrating that the selloff was driven predominantly by forced deleveraging or temporary expectation saturation rather than a meaningful deterioration in expected AI investment returns.
+
+## **9. PM CARRY / NEXT WEEK**
+
+### **BASE CASE**
+
+The US equity market is undergoing a repricing of the economics of AI investment, not yet a confirmed contraction in the AI spending cycle.
+
+The distinction between demand, funding availability and ultimate investment returns is now central.
+
+Aggregate earnings remain a potential source of support.
+
+October's broadening provides a partial offset to weaker concentrated technology leadership.
+
+However, the risk of renewed negative earnings reactions remains elevated whenever AI revenue growth is accompanied by disappointing cash conversion or higher financing needs.
+
+### **CONFIRMATION**
+
+The current interpretation strengthens if:
+
+1\. AI orders and contracted demand remain strong while cash-conversion concerns continue to dominate stock-level dispersion.
+
+2\. Semiconductor leadership remains dependent on credible guidance and financing evidence rather than lower rates alone.
+
+3\. Healthcare, small caps and other non-AI exposures retain relative strength outside acute liquidation sessions.
+
+4\. Aggregate earnings revisions remain resilient despite pressure on AI-related valuation multiples.
+
+### **WARNING**
+
+The most important negative signal would be a renewed sequence of:
+
+- strong company revenue growth;
+- supportive AI demand evidence;
+- lower oil or stable yields;
+- continued semiconductor underperformance.
+
+That would suggest that the valuation and expected-return hurdle remains binding despite otherwise favorable developments.
+
+A second warning would be renewed deterioration in broad equity participation, eliminating the principal offset to weaker AI leadership.
+
+### **REGIME BREAK**
+
+**Negative regime break — from valuation reset to actual spending downturn**
+
+The regime becomes materially more bearish if:
+
+- AI infrastructure contracts are canceled, delayed or reduced.
+- Hyperscalers cut expenditure because of financing constraints or lower expected returns.
+- Semiconductor suppliers lower revenue and earnings forecasts.
+- Funding spreads widen alongside reduced availability of project finance.
+
+This would represent an actual deterioration in future AI demand and supplier earnings, rather than a repricing of capital-intensive growth.
+
+**Positive regime break — AI monetization catches up**
+
+A more constructive regime would require:
+
+- increasingly credible revenue monetization;
+- better cash conversion;
+- stable or improving financing economics;
+- sustainable semiconductor relative performance;
+- continued participation outside mega-cap technology.
+
+A short-lived relief rally alone is insufficient.
+
+### **MAIN ASYMMETRY**
+
+The most informative future result is not necessarily another AI revenue beat.
+
+It is a result that helps establish whether:
+
+**AI investment growth can be sustained without a continuing deterioration in the expected economic returns of the entities financing it.**
+
+CoreWeave presents the most important current tension.
+
+Its revenue, backlog and customer-funding evidence are strongly constructive for near-term infrastructure demand.
+
+But its higher capital requirements and continuing losses leave the underlying profitability question unresolved.
+
+### **WATCH — AS OF 11 NOVEMBER**
+
+**1. AI INFRASTRUCTURE FINANCING**
+
+Monitor marginal borrowing costs, access to financing, customer prepayments, equity issuance and refinancing conditions.
+
+The distinction between physical demand and financially sustainable demand must remain explicit.
+
+**2. HYPERSCALER CASH CONVERSION**
+
+Monitor whether operating cash growth begins narrowing the gap with capital expenditure.
+
+The current four-company comparison shows a quarterly cash shortfall after equipment investment of approximately $26.4bn.
+
+**3. NVIDIA / SOX / BROAD AI BASKET**
+
+Monitor whether Nvidia-specific concerns remain contained or continue transmitting through other semiconductor companies.
+
+Relative performance across the peer group is more informative than Nvidia alone.
+
+**4. FED / OIL**
+
+December tightening of at least 25bp was fully priced as of 10 November, with some risk of a larger increase.
+
+Further oil declines could improve the inflation outlook and reduce the need for restrictive policy over the medium term.
+
+The immediate front-end policy outlook remains hawkish.
+
+**5. BREADTH / LEADERSHIP**
+
+Monitor small caps, healthcare, equal-weight SPX and the relative performance of cash-generative companies.
+
+The critical test is whether broadening persists without another sharp decline in concentrated AI stocks.
+
+### **OWNER DECISION FRAMEWORK**
+
+| Evidence                                     | Interpretation                                  |
+| -------------------------------------------- | ----------------------------------------------- |
+| Strong orders, weak FCF, weak AI stocks      | AI valuation / return-on-capital reset persists |
+| Strong orders, improving FCF, recovering SOX | AI investment economics revalidated             |
+| Weaker orders, capex reductions, EPS cuts    | Actual AI demand-cycle deterioration            |
+| Stable AI demand, broadening participation   | Healthier and less concentrated equity regime   |
+| Weakening AI and non-AI earnings together    | Broader equity fundamental risk                 |
+
+### **FINAL WINDOW VERDICT**
+
+**Previous regime:** AI financing and ROI concerns were emerging as independent equity-market drivers.
+
+**Current regime:** Those concerns have intensified following strong hyperscaler revenue growth accompanied by substantial cash-flow deterioration, and were amplified by election-related infrastructure regulation fears.
+
+**Positive offset:** Alternative market leadership and continuing strong AI infrastructure demand.
+
+**Unresolved question:** Whether the investment cycle can translate exceptional demand growth into attractive returns for shareholders and the ultimate providers of capital.
+
+### **EVIDENCE QUALITY / OWNER INTEGRATION AUDIT**
+
+- All 13 US sessions covered by the supplied Scout.
+- Canonical 19–23 October Owner state successfully retrieved from GitHub.
+- The existing 21-entry strategist sample was retained rather than replaced by the Scout's cold-start baseline.
+- Company earnings evidence is drawn principally from secondary carriers and data-specialist analysis, not independently retrieved SEC filings.
+- The FOMC statement was directly read by the Scout.
+- The Scout's approximate 11% Nasdaq correction estimate was not retained: the supplied daily returns and closes indicate approximately 8.4% from the 28 October local closing high to 5 November.
+- Amazon's different capex measures and Meta's different FCF definitions are explicitly distinguished.
+- No precise full-window NDX, sector-index or Treasury closing returns were invented.
+- No unsupported flow, options positioning or forced-liquidation narrative was introduced.
+- Retrospective reporting concerning Nvidia was restricted to events occurring within the data window.
+- No post-11-November developments or strategist views were incorporated.
+- Source-reading and verification statuses are those reported in the supplied Scout; the Owner did not duplicate its broad research process.
+
+### **PRINCIPAL SOURCE REFERENCES**
+
+| ID  | Source                                                                                                                                                                                               | Evidence                                                |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| S1  | [Federal Reserve, 28 October](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm?utm_source=chatgpt.com)                                                                  | FOMC hold, dissents, statement                          |
+| S2  | [Reuters via Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/analysts-react-us-midterm-election-025738421.html?utm_source=chatgpt.com)                                              | Midterm professional reactions                          |
+| S3  | [Yardeni commentary, 2 November](https://finance.yahoo.com/markets/stocks/articles/ed-yardenis-midterms-prediction-democratic-173022387.html?utm_source=chatgpt.com)                                 | Pre-election risk                                       |
+| S4  | [Yahoo Finance, 4 November](https://finance.yahoo.com/markets/live/stock-market-today-dow-rallies-1500-points-sp-500-nasdaq-midterm-elections-democrats-sweep-201207340.html?utm_source=chatgpt.com) | Election relief rally                                   |
+| S5  | [Investing.com via Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/oversold-ai-chip-stocks-nasdaq-144740381.html?utm_source=chatgpt.com)                                            | Jefferies selloff interpretation                        |
+| S6  | [Reuters, 6 November](https://finance.yahoo.com/economy/policy/articles/strong-october-jobs-report-sends-134858909.html?utm_source=chatgpt.com)                                                      | Payrolls and rates reaction                             |
+| S7  | [Reuters, 10 November](https://finance.yahoo.com/markets/stocks/articles/p-500-dow-futures-climb-102635174.html?utm_source=chatgpt.com)                                                              | CPI, Waller, Fed pricing                                |
+| S8  | [Yahoo Finance, 11 November](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-futures-131247889.html?utm_source=chatgpt.com)                                              | CoreWeave-led recovery                                  |
+| S9  | [Quartz, 3 November](https://qz.com/apple-stock-memory-costs-holiday-margin-forecast-110326?utm_source=chatgpt.com)                                                                                  | Apple margin guidance                                   |
+| S10 | [Quartz, 11 November](https://qz.com/coreweave-stock-jumps-earnings-beat-ai-fears-111126?utm_source=chatgpt.com)                                                                                     | CoreWeave earnings and financing                        |
+| S11 | [Bloomberg survey via Investing.com](https://finance.yahoo.com/markets/stocks/articles/survey-reveals-wall-street-consensus-123346540.html?utm_source=chatgpt.com)                                   | 19-strategist survey                                    |
+| S12 | [SiliconANGLE, 28 October](https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/?utm_source=chatgpt.com)                              | Microsoft results                                       |
+| S13 | [Amazon earnings transcript carrier](https://www.investing.com/news/transcripts/earnings-call-transcript-amazon-q3-2026-misses-eps-as-shares-fall-after-hours-93CH-4985489?utm_source=chatgpt.com)   | Amazon operating results                                |
+| S14 | [Stock Titan, 28 October](https://www.stocktitan.net/articles/alphabet-q3-2026-earnings-google-cloud-doubles-search-slows?utm_source=chatgpt.com)                                                    | Alphabet earnings                                       |
+| S15 | [Gulf Business, 6 November](https://gulfbusiness.com/en/2026/world/global-ai-stock-selloff-wipes-trillions-off-wall-street-as-nasdaq-plunges-5-5/?utm_source=chatgpt.com)                            | AI liquidation / Asian transmission                     |
+| S16 | [NPR, 26 October](https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records?utm_source=chatgpt.com)                                                                          | Anthropic IPO filing                                    |
+| S17 | [Goldman Sachs Research, 28 May](https://www.goldmansachs.com/insights/articles/s-and-p-500-forecast-to-climb-as-earnings-growth-powers-stocks-higher?utm_source=chatgpt.com)                        | Earlier Goldman target context                          |
+| S18 | Quartz retrospective Nvidia chronology                                                                                                                                                               | In-window developments only                             |
+| S19 | [CryptoTimes, 10 November](https://cryptotimes.io/2026/11/10/nvidia-stock-nvda-falls-4-27-as-ceo-jensen-huang-is-sued-over-chinese-spy-affair/?utm_source=chatgpt.com)                               | Nvidia litigation / investigation reporting             |
+| S20 | [Vanderbilt Report, 30 October](https://vanderbiltreport.com/week-in-review-october-26-30-2026/?utm_source=chatgpt.com)                                                                              | Weekly macro / market context                           |
+| S21 | [American Banking News, 31 October](https://www.americanbankingnews.com/2026/10/31/alphabet-nasdaqgoogl-stock-price-target-cut-by-susquehanna.html?utm_source=chatgpt.com)                           | Alphabet target-cut relay                               |
+| S22 | [CoinDCX, 30 October](https://coindcx.com/blog/us-stock/amazon-q3-2026-earnings-results?utm_source=chatgpt.com)                                                                                      | Supplementary Amazon earnings                           |
+| S23 | StockMarketWatch daily digests                                                                                                                                                                       | Session prices and catalysts; automated source          |
+| S24 | [Portfolio Terminal, week ending 30 October](https://portfolio-terminal.com/blog/stock-market-week-in-review-october-30-2026/?utm_source=chatgpt.com) and daily close pages                          | Earnings, cash flow, breadth and concentration analysis |
+
+## **10. NEXT SCOUT**
+
+Find independent post-earnings analyst and institutional PM evidence, dated 26 October–11 November, that reconciles CoreWeave's exceptionally strong demand and customer-backed financing with deteriorating hyperscaler cash conversion, specifically determining whether professionals view the AI selloff as temporary financing and valuation repricing or the beginning of a genuine deterioration in expected returns on AI capital investment.
+
+<\<SPX_WEEK_END>>
+
+
 <<SPX_WEEK_BEGIN>>
 
 DATA WINDOW: 19 October 2026 to 23 October 2026\
