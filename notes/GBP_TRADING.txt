@@ -1,0 +1,160 @@
+<<GBP_TRADING_BEGIN>>
+
+GBP — MACRO TRADING DESK v1.0
+Status: INITIALIZED — provisional live assessment; material research gaps explicitly retained.
+Initialized / last analytical update: 9 December 2026, 07:26 Paris (06:26 UTC). No evidence after this cutoff intentionally used.
+Latest verified GBP market observation: ECB reference 8 December, concertation around 14:10 CET; GBP/USD provider-labelled daily close 8 December 1.2995 (not official close); Reuters 9 December Asia global market tape. No verified current executable GBP quote.
+Windows: structural 3–6 months; impulse 18 October–9 December; market 2–8 December; forward 9–16 December plus 17 December MPC.
+PM FLASH
+Investment-led resilience contrasts with weak recruitment and discretionary household demand. Energy inflation and expectations drift justify insurance tightening but realized domestic propagation remains limited. New REC and BRC data reinforce the risk of over-extrapolating the December hike. DMP confirms expectations rise without accelerating expected wages. Base case inherited: 17 December +25bp to 4.25%, then restrictive plateau; 4.50% credible alternative. Reuters 7 December reports December plus two hikes by July 2027 (4.75%); 8 December describes three by end-2027, not necessarily a change in timing. Divergence: 50bp relative to base, 25bp relative to hawkish alternative. Not reconstructed SONIA pricing. Sterling at ~1.30 vs USD, relatively stable against EUR. Fed forward guidance tonight dominates immediate GBP/USD risk. Local front-end receiving is a conditional research hypothesis, not executable recommendation; separate fiscal/term-premium risk at long end.
+
+A. RESEARCH BASELINE & COVERAGE
+GitHub main retrieved 9 Dec:
+- notes/GBP_MACRO_NOTE.txt, blob 6c197e8ed12d0a45e668954513186507d0c81b5e; latest marked note as of 4 Dec, impulse 1–28 Nov with selective update through 4 Dec. Retrieved latest structural executive sections; not every historical appendage re-read.
+- notes/GBP_WEEK.txt, blob 3dc7fbe9bc41558423b6586bb14944fddddb3a91; latest frozen window 29 Nov–5 Dec; preceding 22–28 Nov, 15–21 Nov, 1–14 Nov, 18–31 Oct. Extracted latest synthesis, scoreboard, release evidence, D and H, preceding syntheses. Latest six publications/eight RIC lines are not complete calendar coverage.
+- notes/GBP_TRADING.txt: file-specific 404, other files accessible, initialization.
+- notes/BRL_TRADING.txt 17d75533de14e91b0eaf75e3d750d3c8dfe1abea; notes/MXN_TRADING.txt 6c75ce954d40f579d7c831f8d25061bf1d924cd5; methodological references only.
+- No changes to permanent research.
+Coverage ledger (search 9 Dec; observation dates independently tracked):
+Macro official hard releases through 4 Dec archive survey data; DMP primary 4 Dec (within window; already in MACRO NOTE but not separate WEEK block), BRC footfall 4 Dec supplementary; REC, Lloyds 7 Dec; BRC retail and Worldpanel 8 Dec. ONS GDP/labor/CPI scheduled next week/Friday. Partial calendar audit; not exhaustive.
+CB: latest official monetary speech Breeden 1 Dec, latest policy decision 5 Nov; official events/news/speech index reviewed; Bailey 7 Dec financial-market infrastructure speech, no new Bank Rate signal. Breeden/Ramsden 7 Dec listed, remarks not established. All nine names considered; individual independent search completion not established; no fresh stance assigned. Financial stability report November supplementary primary evidence; exact release date not recorded here, no new dated MPC event asserted. 
+Fiscal/politics/trade: archive October budget and sovereign credibility narrative retained; Reuters 7 Dec strategist fiscal concern, homebuilding report. No comprehensive post-cutoff fiscal/trade search or new fiscal decision established.
+FX: 2–8 Dec same vendor-labelled closes; official ECB 8 Dec reference; BoE 16:00 references through 7 Dec via secondary table. 9 Dec pre-Europe global context only. Peer relative EUR vs USD covered, wider G10 synchronized comparison incomplete.
+Rates: 8 Dec secondary fitted UK curve snapshot; direct SONIA strip not accessible; comparative yield changes and global rates series incomplete.
+Professional: Reuters named voices 7–8 Dec; macro survey producer views 7–8 Dec; no complete live bank FX forecasts survey.
+Economist forecasts: latest archive 1–4 Dec; dated Reuters Ebury 8 Dec, Monex 7 Dec. KPMG 7 Dec growth forecasts secondary.
+Market-implied: Reuters 7/8 Dec reported path, not independently priced; no new meeting probability or full term structure.
+Positioning: futures-only CFTC republisher dated 1 Dec, released 4 Dec; primary rows not retrieved. Flows/options not established.
+Carry/valuation: qualitative; no current synchronized forwards, real-rate spreads or fair-value model.
+Catalysts: BoE and Fed official calendars, ONS release calendar GDP/CPI, secondary calendar labor; exact survey times/consensus not all established.
+
+B. MACRO SCENARIO — 3–6 MONTHS
+Inherited scenario (not replaced by generic UK macro): robust business-facing capex, technology and defence, weak household cash flow, low-hire stagnation, imported inflation with potential expectations-driven persistence.
+Growth: Q3 GDP +0.7% q/q, services +0.9%, fixed investment +1.7%, household consumption +0.6%, construction -0.7%, business investment +0.4%. BoE November growth 1.6% 2026/1.3% 2027, household consumption 1.2%/0.5%, real post-tax labor income -0.1%/-0.6%. Macro note estimates AI contribution ~0.3pp in 2026. November PMIs support near-term expansion but composition matters; not broad excess demand.
+Labor: October provisional PAYE -34k, September +20k revised, vacancies 690k, ILO unemployment 4.6% with rotation caveat. Regular AWE 3.5%, private regular 3.1%. Q3 productivity +2.5% y/y on new headline method vs earlier RTI flash ~0.7%; genuine productivity shift vs reduced hours/measurement remains unresolved. Weak hiring is not generalized layoffs. REC reinforces marginal weakness.
+Inflation: October CPI 3.6% vs 3.5%, core 2.8%, services 3.7%, food 0.9%, input PPI 10.8% vs 8.3%; core factory output PPI 2.9%. Energy cap January reported £2,166 (+26%, partly offset by £100 payment); BoE November peak 4.9% Q2 2027 conditional; OECD ~4.5% in saved note. Lower wholesale energy may mitigate peak but not remove January household squeeze. Citi/YouGov 4.3% one-year/4.2% longer-term expectations per archive; survey not market inflation compensation. DMP firms' CPI 3.5% one-year, 2.9% three-year (3m averages), expected wages 3.4%. No established wage-price spiral. Grocery survey rise 8 Dec merits monitoring but not official CPI.
+Policy: November unanimous direction, 8 votes +25bp vs Mann +50bp. Bank Rate 4%. Base December +25bp followed by plateau; 4.50% credible if expectations/pay persist; 4.75% or higher needs materially stronger persistence, less slack or higher neutral rate than baseline. Dovish case: weak hard data and wage/CPI downside shift December timing or end cycle at 4.25%. No invented probabilities. Monetary tightening cannot resolve supply shock directly; credibility channel, demand restraint and refinancing transmission matter.
+Financial conditions: rising mortgage quotes around 6% and refinancing pipeline; marginal new buyers face more severe squeeze than legacy borrowers. November FSR projects ~7m of ~9m owner-occupier mortgages refinancing June 2026–Dec 2029, ~6.5m payment increases. Banking resilience is not absence of cash-flow restraint.
+Fiscal/sovereign: October budget and supply/credibility risk inherited; long-end yield includes term/risk premium. No new fiscal package verified. External: current-account deficit and reliance on capital inflows increase global risk sensitivity; no actual updated flow data. Political/trade risk via energy and UK/EU relations; no fresh quantified policy shock verified.
+Scenario breakers: actual acceleration in private wages/unit labor costs, broader services prices, persistent expectations deterioration and renewed oil/gas shock invalidate plateau; broad output/hiring contraction, sustained disinflation and lower energy challenge December/February tightening. Improvement in labor and productivity without price acceleration supports growth but not necessarily further hikes. Fiscal event can weaken GBP and raise long yields concurrently.
+
+C. MACRO IMPULSE — ROLLING 4–6 WEEKS
+State transition: late Oct tentative stabilization and hawkish minority → early Nov Q3 resilience plus unanimous hike direction → mid-Nov labor/housing deterioration and imported CPI rise → late Nov flash slowdown and moderation in survey prices → early Dec final PMI upside revisions reverse aggregate slowdown → 7–8 Dec additional weak hiring and spending. No full structural reversal; growth breadth downgraded relative to final-PMI enthusiasm.
+Scoreboard: aggregate growth + (investment); household demand -; labor -; underlying price momentum improving but headline/expectations adverse; policy restriction -; financial conditions -; fiscal risk elevated/unchanged pending fresh evidence; external vulnerability unchanged; political risk uncertain.
+Compressed permanent WEEK release tape:
+18–31 Oct: October flash composite 53.1; ILO 4.7%, PAYE +13k provisional; vacancies 691k. September ex-fuel retail -0.7% m/m, GfK -24, Nationwide +0.5% y/y, CPI 3.5%, core 2.8%, services 3.7%. Greene 20 Oct challenged slack protection; RTI median 4.4% vs private AWE 3.0% not same measure.
+1–14 Nov: Q3 GDP 0.7% q/q, September GDP +0.2% m/m, October manufacturing/services PMIs 52.8. Construction 43.6, housebuilding 35.1, Lloyds -0.6% m/m and -1.2% y/y then-reported; RICS price balance -36, agreed sales -24, rent expectations +41. BoE 5 Nov hike to 4.0%.
+15–21 Nov: CBI orders -12 vs -32; output +9, forward +1; October real retail +0.7% m/m, ex-fuel +0.9%, September revised weaker; Rightmove -1.8% m/m; October payroll -34k provisional; inflation/producer shock as above. Bailey 18 Nov conditional, no predetermined path.
+22–28 Nov: CBI retail +9 vs -10, supplier-order expectations -43, distribution -14; flash composite 52.3, services 52.0, manufacturing output 54.2; survey job losses and softer selling prices; final revisions supersede flash as November activity estimate. Bailey/Lombardelli conditional, Mann/Pill/Greene pre-emption, Dhingra needs stronger propagation evidence.
+29 Nov–5 Dec: Nationwide -0.2% m/m (October revised -0.1%), 0.0% y/y, third monthly decline. BoE October Money & Credit contextual 30 Nov: approvals 54.4k vs 53.7k; new mortgage effective rate 4.70% vs 4.63%; mortgage borrowing £4bn. New quotes near 6% not same instrument. Manufacturing final 53.0 vs flash/poll 52.7, October 52.8; output 54.0. Services final 53.3 vs flash/poll 52.0, October 52.8; composite final 53.4 vs flash/poll 52.3, October 52.9. Investment and tech orders, job losses in services; producer Williamson's conditional Q4 GDP mapping ~0.6%, not hard release. Rob Wood (Pantheon) favors insurance; Thomas Pugh (RSM) emphasizes margin pressure; manufacturing output price balance 58.4 (-1.3) vs input-price decline 0.5 point, not measured profit margin. Construction 43.0, housing 33.6, new orders 39.7; all-sector 52.5 overlaps PMIs; official reserves $214.858bn, headline fall valuation-led, no intervention per archive. Final PMI Prior/Poll are flash, not prior month. Sources/limitations retained in frozen archive.
+CATCH-UP — WITHIN ARCHIVE WINDOW:
+4 Dec DMP (official, responses 6–20 Nov, n=2,017): realized own-price inflation 3.9%, expected 3.8%, unchanged; CPI expectation one-year 3.5% (+0.2pp), three-year 2.9% (+0.1pp); wages realized 3.9%, expected 3.4%, unchanged; realized employment -0.6% (-0.2pp), expected +0.1% (-0.1pp), all 3-month averages. Already selectively in MACRO NOTE, missing distinct WEEK block: not all new. Implication: expectations drift independent of pay acceleration; supports insurance, challenges serial tightening. Next survey 4–18 Dec, not current results.
+https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026
+4 Dec BRC/Sensormatic footfall -4.0% y/y vs -4.7%; eighth consecutive decline, shopping centers -4.9% vs -4.1%. Producer Helen Dickinson cites targeted shopping trips and weather on Black Friday. Direction slightly better but level weak; not sales volume.
+https://brc.org.uk/news-and-events/news/corporate-affairs/2026/ungated/weak-black-friday-dampens-november-footfall/
+November FSR (official report vintage, exact publication date not established here): ~7m owner-occupier mortgage refinancing through end-2029 from June 2026; ~6.5m projected payment increases; resilient system despite thinner household financial headroom. Structural evidence, not fresh MPC decision. 
+https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026
+CATCH-UP — AFTER ARCHIVE CUTOFF:
+7 Dec REC/KPMG Report on Jobs November, official producer text: permanent placements and temp billings both fall second month; temp decline strongest in over a year; permanent decline slows vs October, vacancies decline faster, candidate availability grows, starting salaries weakest increase since May. ~400 recruitment agencies. REC Maxine Bligh stresses employment regulation/costs; not independent macro consensus. New evidence of recruitment slack and lower new-hire wage pressure, not actual AWE/pay round. KPMG growth forecast 1.5% 2026, 1.3% 2027 per Guardian 7 Dec; independent house, not a consensus revision.
+https://www.rec.uk.com/our-view/news/press-releases/report-jobs-hiring-activity-falls-again-november-while-pay-trends-weaken
+https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy
+7 Dec Lloyds HPI November: +0.2% m/m, -0.6% q/q, -0.7% y/y, £297,055; first monthly rise since June per mortgages director Andrew Asaam (producer). Moderates housing downside but negative medium-term trend, separate index from Nationwide. October annual revision not independently reconciled; do not infer precise revision.
+https://www.lloydsbank.com/media-centre/house-price-index.html
+7 Dec Reuters homebuilding: report highlights renewed setbacks amid higher rates and industry difficulties; official government count 478,500 net additional homes in England 9 July 2024–22 Nov 2026 per Reuters; no independent government series audit. Corroborates supply and affordability conflict, not a new construction PMI.
+https://www.reuters.com/world/uk/uk-homebuilding-set-back-again-rates-rise-firms-struggle-2026-12-07/
+8 Dec BRC/KPMG Retail Sales Monitor, 1–28 Nov: total nominal sales +0.6% y/y vs 1.1% three-month average and 1.4% 12-month average; food +2.6%, non-food -1.1%, store non-food -2.6%, online +0.8%. Separate secondary reported like-for-like +0.2% vs +1.1% prior and +1.3% expected (not same total series; no direct Reuters poll). Helen Dickinson stresses essentials vs discretionary; KPMG Linda Ellett highlights rate/energy anxiety; IGD Sarah Bradbury points to confidence and January energy cap. Weak nominal growth with inflation is consistent with weak real demand but no precise volume deflation possible. Challenges extrapolation of October ONS retail rebound and CBI +9. 
+https://brc.org.uk/news-and-events/news/corporate-affairs/2026/ungated/black-friday-fizzles-as-festive-spending-falters/
+https://tradingeconomics.com/united-kingdom/brc-retail-sales-monitor-yoy
+8 Dec Worldpanel/Numerator grocery inflation 3.2% in four weeks to 29 Nov, Reuters; different basket/method from ONS food CPI, cannot substitute. Potential early food-cost transmission, not proven broad inflation.
+https://www.reuters.com/world/uk/uk-grocery-price-inflation-hits-32-ahead-christmas-says-worldpanel-2026-12-08/
+CB TAPE AND AUDIT
+Official November decision and MPR: https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026 ; https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026
+5 Nov announcement (meeting ended 4 Nov): 8 voted +25bp, Mann +50bp. 17 Dec next. 
+1 Dec Breeden official speech: further increase possible not assured; weaker indirect transmission, no material second rounds, some slack and uncertainty, activity/labor stronger than anticipated, buffers eroding, expectations risk; actual behavior and pay evidence. Archive Q&A thresholds unverified.
+https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference
+2 Dec Mann reported hawkish, no primary full text; 3 Dec Greene headline relays hawkish, unknown event/full context. Keep provisional broad direction only; no new exact vote. 30 Nov Roberts-Sklar official money-market operations, non-voter, no new rate signal.
+7 Dec Bailey official tokenisation speech: financial infrastructure, RTGS, sandbox and adoption; not monetary guidance.
+https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg
+Official event calendar lists Breeden and Ramsden at same 7 Dec event; no separate prepared texts or Q&A established. Breeden 9 Dec parliamentary evidence on regulatory sandboxes scheduled 11:00 Paris; not assumed monetary-policy speech.
+Member ledger (archive stance / new outcome):
+Bailey — conditional hikes, energy and underlying inflation; new 7 Dec non-policy text.
+Breeden — conditional insurance, primary 1 Dec; 7 Dec listed only, 9 Dec scheduled.
+Ramsden — forward vote unresolved; 7 Dec listed only, no verified policy remark.
+Lombardelli — conditional tightening, concern services disinflation stall; no post-window verified new remark in combined search.
+Pill — pre-emption and credibility, no verified new remark.
+Mann — strong pre-emption, 50bp preference November; 2 Dec reporting-only, no verified new remark.
+Greene — pre-emption, questions restriction; 3 Dec reporting-only, no verified new remark.
+Dhingra — stronger reinforcing wage-price evidence needed, no verified new remark.
+Taylor — insurance rather than extended cycle, no verified new remark.
+Official roster, news, speeches and event pages reviewed; combined targeted search does not meet full member-by-member independent sweep or event-linked Q&A completion. Do not equate no result with silence.
+https://www.bankofengland.co.uk/about/people/monetary-policy-committee
+https://www.bankofengland.co.uk/events/upcoming-events
+https://www.bankofengland.co.uk/news/latest-and-upcoming
+https://www.bankofengland.co.uk/sitemap/speeches
+Signal tensions / Red Team: Can productivity-driven capex sustain services demand when housing and consumer weakness intensify? Are firms absorbing costs temporarily, with eventual pay/price response? Is expectations drift enough to outweigh weak recruitment? Is energy relief durable? Would 4.75% imply more restriction than needed or offset higher neutral/risk? Does fiscal risk negate relative-rate support? Resolve with GDP composition, pay, CPI services, Agents, expectations and SONIA curve.
+
+D. RECENT MARKET DYNAMICS — 3–5 SESSIONS
+Same provider-labelled GBP/USD daily market close series (Pound Sterling Live, not BoE fix or centralized close):
+Dec 2 1.3013; Dec 3 1.2971; Dec 4 1.2988; Dec 7 1.2998; Dec 8 1.2995. 2→8 change -0.14%; 4→8 +0.05%; essentially stabilization around 1.30. 4 Dec intraday low 1.2919 (Reuters 1.29184); not a close. 1 Dec close 1.3017; BoE references separate: 2 Dec 1.3026, 3 Dec 1.2978, 4 Dec 1.3000, 7 Dec 1.2994, 8 Dec not yet available in table. November BoE reference series -2.72% month-end/month-end. Do not mix conventions.
+https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPUSD-exchange-rate/history/2026
+Official ECB 8 Dec EUR/USD 1.0846, EUR/GBP 0.83490 (GBP/EUR 1.19775); cross-derived GBP/USD 1.29908. Reference concertation ~14:10 CET; not live. Reuters 7 Dec EUR/GBP 0.8360 and 8 Dec 0.8349, timestamp differences; Reuters observes cross largely sideways over a month. GBP/USD weakness mostly global USD, not broad sterling selloff. Wider synchronized G10 performance not established.
+https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+UK fitted government curve secondary provider 8 Dec: 2Y 4.77%, 10Y 5.13%, reported 10s2s +37bp (rounded values imply 36bp). 10Y reported -13bp week; secondary snapshot not independently benchmark-verified. YCharts 7 Dec 2Y 4.66%, 10Y 5.13% snippets but opened pages blocked; not mixed to infer a one-day move. Need consistent BoE zero/par and SONIA curves. No precise synchronized gilt/UST/Bund attribution.
+https://bondscovery.com/yield-curve/gbp-government
+https://bondscovery.com/yield-curve/uk-gilts/10y
+Ranked catalysts:
+1. Fed path and USD — high confidence qualitative; 7 Dec Monex Nick Rees sees back-to-back hikes as GBP downside risk and fiscal vulnerability later in 2027. Reuters 8 Dec dollar near 21-month high; risk-sensitive GBP.
+2. BoE repricing relative to peers — medium/high; Convera Antonio Ruggiero 8 Dec highlights persistent UK hawkish pricing as peers repriced less tightening with energy relief, risk if MPC fails to validate. Ebury Enrique Díaz-Alvarez expects December and possible early-2027 follow-up but doubts full curve due labor fragility. Not a consensus poll.
+3. Risk/technology equity volatility — medium; Reuters 8 Dec stocks recovered as tech selling paused, sentiment fragile. 9 Dec Asian global risk-off. No exact GBP beta decomposition.
+4. Domestic weak consumer/recruitment evidence — plausible future rates implication; no verified isolated release FX moves. Fiscal/energy risk relevant but no new shock attribution.
+https://www.reuters.com/world/uk/sterling-steadies-after-trough-markets-focus-fed-meeting-2026-12-07/
+https://www.reuters.com/markets/europe/sterling-mixed-investors-assess-boe-rate-outlook-2026-12-08/
+
+E. YESTERDAY / TODAY — MARKET TAPE
+8 Dec: Reuters 10:33 UTC (11:33 Paris) GBP/USD 1.2990 (-0.05%), EUR/GBP 0.8349 (-0.15% EUR), dollar close to 21-month high; not daily close. BRC and grocery price releases as above; no isolated market reactions verified. Official ECB cross ~1.2991. Provider close 1.2995. No fresh monetary decision. 
+9 Dec pre-Europe 07:26 Paris: Reuters Asia report 01:40 UTC dollar at/near 21-month peak; RBNZ hike, China PPI moderation; Reuters global 02:27 UTC S&P futures -0.6%, Nasdaq futures -1.1%, broadly steady UST yields, Fed +25bp widely expected despite jobs disappointment. No new executable GBP print verified, no UK session close. Today BoE regulatory-sandbox evidence 11:00 Paris, Fed 20:00/20:30; outcomes pending. Do not use any later timestamp.
+https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/
+https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/
+
+F. MARKET EXPECTATIONS, POSITIONING & TRADING THESIS
+Policy: official Bank Rate 4%, November vote unanimous direction, not unanimous path. November BoE Market Participants Survey median 4.25% February (older vintage), 3.5% two/three years ahead. Archived week reported Dec odds ~80–90% across dates, not current. Reuters 7 Dec markets price December + two by July; 8 Dec three by end-2027. 4.75% implied cumulative arithmetic, 50bp above baseline 4.25%; no raw OIS available. Saved macro note ~4.9% forward curve older vintage; not same horizon/instrument. Do not label difference a verified repricing. Morgan Stanley, Bloomberg Economics, Pantheon, BNP Paribas moved December call per frozen archive; Oxford Economics earlier February, Ebury 8 Dec now December + possible follow-up; timing of any house revision unverified. Economist calls separate from pricing.
+FX consensus (archive Section H, not fresh aggregate): end-2027 Investec 1.34 (2 Dec), MUFG 1.353 (1 Dec), ING 1.37 (12 Nov); 3-house range, no formal poll. MUFG Q1/Q2 1.317/1.325 down from 1.341/1.349 in November despite adding Dec hike. ING Q1 1.36; Investec early-2027 1.29. UOB 4 Dec downside 1.2905 on 1–3 week horizon; Sabadell Glen Chapman EUR/GBP 0.820–0.825 near term, 0.85–0.86 end-2027. Monex Nick Rees 7 Dec sees sub-1.29 risk in 2027 from fiscal concerns, not a precise target now. Ebury 8 Dec doubts full tightening path. No new dated bank target sweep completed. These views imply delayed recovery contingent on USD normalization, not valuation.
+https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/
+https://www.investec.com/en_gb/focus/economy/global-economic-overview-december-2026.html
+https://think.ing.com/articles/g10-fx-outlook-2027
+Positioning: AlphaScala CFTC futures-only replica 1 Dec, released 4 Dec: legacy non-commercial -36,015 contracts (+598 weekly; +23,806 in four weeks), -12.8% OI of 281,929; TFF leveraged funds +20,693 (-6,215 weekly). Different classifications, not contradiction. October 13 legacy -106,964 (republisher). Short position substantially reduced from October; short squeeze possible but not demonstrably crowded. No actual current spot flows/options/custody data. Original CFTC not retrieved; secondary corroboration only.
+https://alphascala.com/cot/british-pound
+https://kranmal.github.io/Vibe_Portfolio_Projects/cot-dashboard/markets/british-pound/
+Carry: UK policy 4%; nominal differential qualitatively supports GBP vs lower-rate peers but depends on current foreign policy and actual forwards. No verified matched live forward/vol-adjusted carry or real-rate differential. No fair value model. 1.30 vs historical average is not proof of cheapness.
+Strategic FX 1–3m (Owner inference): cautious GBP relative to EUR if UK delivers less tightening than market expects, but ECB also has a tightening path and political risks; relative repricing, not absolute rate direction, is decisive. GBP/USD downside risk from USD and UK fiscal premium; dollar correction could lift cable even if domestic outlook weak. Neutral/conditional rather than unconditional short GBP; tactical downside of 1.2918/1.29 is a watch level from observed trough and strategist, not forecast. Bull GBP scenario: Fed less hawkish, UK wages/CPI upside and UK rates reprice higher relative to peers. Bear scenario: weak UK labor/CPI and hawkish Fed. No position assumption.
+Local rates: strongest macro-pricing debate is conditional front-end receiving/less tightening than implied, ideally assess meeting-dated SONIA or forward swaps after live verification; risk is expectations persistence and further energy shock. Long-end duration not identical thesis: gilt supply, fiscal premium and global duration may dominate. A front-end rally with stubborn long-end yields could steepen curve; no executable spread levels/trade sizing proposed. No current tradable quotes. Invalidation: broader domestic price/wage acceleration, GDP resilience extending to households, MPC majority endorsing multiple hikes, sustained higher energy; for FX, peer central banks repricing more dovishly can counteract BoE underdelivery.
+Trading assessment is research, not personalized advice. No invented consensus or prices.
+
+G. FORWARD CATALYST MAP — Paris time
+9 Dec 11:00 Breeden/Mills House of Lords evidence on regulatory sandboxes (official calendar; low policy relevance); 20:00 FOMC and 20:30 press conference, high: +25bp widely expected, projections/guidance key. RBNZ already occurred. Fed hawkish path supports USD, dovish guidance permits cable recovery.
+11 Dec 08:00 ONS October monthly GDP/industrial, manufacturing, trade (confirmed GDP time, others calendar/Reuters); GDP prior +0.2% m/m; secondary calendar indicates +0.1% forecast, not verified poll. Growth composition/households key.
+11 Dec BoE Agents' Summary and Inflation Attitudes Survey (official date; exact time not verified): pay awards and inflation expectations decisive; no fabricated consensus. Victoria Cleland FX speech publication 11:00 Paris, operational topic. CFTC next positioning report 21:30 Paris per secondary schedule (8 Dec positions).
+14 Dec Monday: no material confirmed UK release located; calendar sweep incomplete.
+15 Dec 08:00 UK labor report (secondary schedule, official date not independently opened): prior unemployment 4.6%, regular AWE 3.5%, payroll -34k provisional; fresh poll absent. Weak hiring plus wage deceleration challenges 2027 path; wage upside despite weak payroll strengthens insurance debate.
+16 Dec 08:00 ONS CPI November confirmed; prior headline 3.6%, core 2.8%, services 3.7%; poll not established. Producer prices/house prices same-day calendar, precise timing not fully verified. Services/core and pass-through matter more than headline energy alone.
+Beyond five sessions: 17 Dec 13:00 BoE decision (official calendar); prior 4%, Reuters expected +25bp; vote and 2027 language dominate. ECB meeting expected same day per market calendar, exact schedule not independently confirmed here; EUR/GBP depends on relative signals. 18 Dec ONS retail November scheduled; time not independently checked.
+https://www.federalreserve.gov/newsevents/2026-December.htm
+https://www.ons.gov.uk/releasecalendar?keywords=gdp+monthly+estimate&release-type=type-upcoming
+https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026
+https://www.bankofengland.co.uk/events/upcoming-events
+https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+https://www.financecalendar.com/united-kingdom/
+Conditional matrix: Fed hawkish/UK soft → cable downside, UK-US front-end differential narrows; Fed less hawkish/UK firm → cable upside, receiving thesis weakened; both hawkish → relative surprise determines cable, risk premium may hurt GBP; both dovish → global risk and relative magnitude dominate, domestic rates rally possible. BoE hike with plateau guidance could weaken GBP and rally short sterling rates despite hike; hike with serial guidance opposite. No guaranteed reaction.
+
+OPEN RESEARCH GAPS
+1. Direct dated SONIA meeting forwards, six/twelve month strip, options and synchronized UST/Bund/gilt series; essential before actionable rates thesis.
+2. Live GBP and broad cross-market snapshots at Europe open, official GBP BoE 8 Dec reference; wider peer performance.
+3. Individual post-cutoff searches for all nine MPC members and event-linked 7 Dec Q&A; primary texts of 2/3 Dec Mann/Greene still unresolved. Official audit partially complete.
+4. Full ONS/BoE/BRC calendar completeness audit for 29 Nov–9 Dec, further named independent economist responses to REC/BRC, updated UK fiscal/trade and OBR monitoring. FSR exact release date not established; no new dated event asserted. BRC shop-price data already referenced in macro note, separate release not independently reopened.
+5. Official CFTC row retrieval, actual flows, forward carry and valuation; positioning secondary only.
+6. Fresh Reuters/Bloomberg GDP/labor/CPI surveys, economist forecast vintages and ECB/Fed market comparison. Forward times/consensus as disclosed.
+Completion gate: provisional, major identified publications integrated; GDP/labor/CPI/MPC pending; full calendar and individual CB sweep not certified. Do not describe research as exhaustive. 
+METHODOLOGY FEEDBACK
+DMP omission from WEEK despite MACRO NOTE coverage proves need for independent ledger and overlap tags. BRC total and like-for-like sales distinct; nominal survey not ONS real volumes. PMI final revisions vs flash differ from monthly growth. BoE tokenisation event not automatically monetary policy. Distinguish fixing/provider close/intraday; yield curves from different vendors not chained. Positioning classifications diverge legitimately. Preserve structural baseline rather than overwrite due to single new survey. Next refresh should prioritize market-implied curve and complete member/event audit; retain unique catch-up until incorporated into permanent archives.
+
+<<GBP_TRADING_END>>
