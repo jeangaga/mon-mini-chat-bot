@@ -1,0 +1,155 @@
+<<NOK_TRADING_BEGIN>>
+
+NOK — MACRO TRADING DESK
+Status: INITIALIZATION v1.0 — provisional rolling analytical state
+Initialized / last analytical update: 9 December 2026, Paris morning, pre-FOMC and pre-Norwegian CPI
+Latest verified market observation: ECB reference FX 8 Dec; BlueGamma NOK rates 8 Dec; official generic government yields 7 Dec (publication lag).
+Structural horizon: 3–6 months; macro impulse 1 Nov–9 Dec, with September/October policy anchors; market tape 2–8 Dec; 9 Dec forward session.
+Limitations: no separate NOK_MACRO_NOTE at specified path; no meeting-dated OIS, executable forwards or current actual speculative positioning. Calendar and member sweep targeted, not exhaustive.
+
+PM FLASH
+Restrictive monetary plateau, weak mainland GDP and investment, partial core disinflation. The marginal case for another hike weakens more than the case for immediate cuts strengthens. New completeness research recovers 27 Nov retail and NAV labour, October credit, 2 Dec balance of payments; 7 Dec manufacturing confirms stagnant industrial trend. Household demand and registered labour remain more resilient than GDP/LFS suggest. Strong gas export prices underpin external income despite weak petroleum supplier activity.
+EUR/NOK 10.6955 on 8 Dec ECB reference, versus 10.7440 on 7 Dec and 10.3120 on 30 Oct. NOK strengthened 0.45% versus EUR on Tuesday, outperforming SEK, but is still below the late-Oct peak. Oil rebound and improved global equities are consistent with the move, not verified precise attribution. NOWA curve 1M 4.52%, 6M 4.58%, 1Y 4.59%, 2Y 4.37%: little near-term tightening embedded in period-average overnight rates, with some eventual normalization. No meeting-specific probability inferred.
+Immediate gates: Fed tonight, Norwegian CPI and Regional Network 10 Dec, Norges Bank MPR 17 Dec. Strategic conditional NOK resilience vs EUR with limited spot-target upside; tactical neutral into clustered catalysts. More differentiated rates debate is whether the curve can price earlier easing without abandoning the 4.50% plateau. No actionable trade without current execution, risk and pricing checks.
+
+A. RESEARCH BASELINE & COVERAGE
+Repository jeangaga/mon-mini-chat-bot, main branch.
+- notes/NOK_WEEK.txt blob df974eeb05179b0cacb48fd554266c2f555ee971, 596811 characters. 17 marked blocks reverse chronological. Latest 29 Nov–5 Dec; preceding 22–28 Nov, 1–14 Nov, 18–31 Oct, 4–17 Oct, 27 Sep–3 Oct, 20–26 Sep. Missing standalone 15–21 Nov block; do not treat as zero releases. Latest weekly macro actual 3 Dec housing, central bank tape through 5 Dec, FX through 4 Dec, selected economist sources. Structural reconstruction from these and earlier policy blocks.
+- notes/NOK_MACRO_NOTE.txt: file-specific 404, no structural note accessible. No baseline SHA. Do not claim prior structural consensus.
+- notes/NOK_TRADING.txt: file-specific 404 before initialization.
+- notes/MXN_TRADING.txt blob 6c75ce954d40f579d7c831f8d25061d924cd5: methodology only.
+No modifications to permanent files. New evidence marked within-window vs after-cutoff; preserve for next refresh until archives incorporate it.
+
+Independent coverage ledger:
+Domestic macro: saved CPI 10 Nov, LFS 25 Nov, GDP 26 Nov, housing 3 Dec. Completeness sweep recovers retail/NAV 27 Nov, October C2 credit (official updated late Nov; exact date not established in opened excerpt), 2 Dec Q3 current account, 7 Dec industrial production and turnover (official release), 7 Dec reserves publication identified but not quantified. Official SSB calendar/archive consulted; other 15–21 Nov activity, trade and investment releases not exhaustively audited. New official material observations through 7 Dec. 9 Dec no fresh Norwegian observation verified at morning cutoff.
+Central bank: November decision primary reopened, policy speech list, news/publications and calendar inspected, five members queried individually through 9 Dec. No new verified rate-relevant remarks after 5 Dec; November payment speech listed, not treated as rate guidance. Archived 30 Nov FX operations and 3 Dec IMF item not new MPC guidance. No new MPR until 17 Dec.
+Fiscal/trade: Q3 external accounts verified 2 Dec, prior archive energy exposure and fiscal buffers. No new material political/fiscal policy event verified; targeted search insufficient to certify comprehensive coverage.
+Market: ECB EUR/NOK, EUR/SEK, EUR/USD through 8 Dec (common reference convention). Official generic rates through 7 Dec; BlueGamma NOWA and 6M NIBOR par swaps dated 8 Dec. Brent settlement and global markets Reuters 8 Dec, after ECB fixing; cross-asset direction only, not synchronized attribution. No current Oslo equity index close, intraday 9 Dec quotes or verified full global yield series.
+Expectations: latest archived 3 Dec BNP revision and 1 Dec LBBW/MUFG; BNP primary HTML reopened. NOWA curve adds actual OIS evidence but no meeting-specific pricing. ING November interpretation is dated; not current derivatives pricing.
+Positioning: Crédit Agricole model reported 2–3 Dec, not actual holdings; no actual fresh speculative positions or FX options skew. Search results for equity ticker NOK rejected (Nokia, not krone). Official external portfolio transaction data quarterly, not current speculative flows.
+Carry/valuation: current gross policy differential vs ECB 200bp; no forward execution or REER fair-value model verified. Forward calendar: Fed 9 Dec, CPI/Regional Network 10 Dec, building stats 11 Dec, balance sheet 15 Dec, MPR 17 Dec, Governor 18 Dec. Dates Paris time where available.
+
+B. MACRO SCENARIO — 3–6 MONTHS
+Base case: 4.50% plateau for now, gradual normalization once domestic wage-sensitive prices and inflation expectations moderate. This is Owner inference, not a forecast of the exact first cut. No scenario probabilities.
+Growth: Q3 mainland +0.1% q/q vs Reuters +0.4%, NB +0.3%; Q2 revised to ~+0.1%. Household consumption +1.6% q/q against mainland investment -1.8%, petroleum investment -8.0%; construction weak; mainland private activity approximately flat. Q3 employment +0.2%. Upward historical GDP levels do not mechanically imply higher output gap. New retail data supports household resilience and manufacturing flattening argues against a broad cyclical rebound. High external nominal income is distinct from real growth.
+Labour: October monthly LFS unemployment 4.6% from 5.0%, employment -16k, participation lower; trend unemployment 4.7%, preliminary register jobs -6k. NAV November 2.0% fully unemployed SA and 2.6% gross SA, vacancies stable: competing measures indicate gradual cooling rather than a verified collapse. Participation effect means the LFS drop is not a clean bullish labour signal.
+Inflation: October headline 3.6% from 3.4%, below poll 3.7%; core CPI-ATE 2.7% from 3.0%; domestic labour-intensive services around 4%, weighted median 3.5% (archive). Preliminary hourly wage growth 3.6% y/y in Q1–Q3 and mainland productivity +0.6% limit unit-cost relief. Export profitability and coordinated wage bargaining transmit energy income to domestic cost pressures; service prices adjust asymmetrically and expectations remain above pre-pandemic levels, per October Governor analysis. Stronger NOK helps imported disinflation, not necessarily domestic services.
+Policy: May hike to 4.25%, September hike to 4.50%, unanimous 4 Nov decision announced 5 Nov and effective 6 Nov held 4.50%; guidance allows further hike if inflation outlook warrants. September projection has rates near 4.5% for a period then declining, inflation approaching 2% in 2029. November no new forecasts. Weak GDP/housing weakens marginal tightening case, but sticky inflation and stable registered labour delay easing.
+Financial conditions: mortgage-sensitive housing and transactions weaken; November +1.3% y/y, +0.1% SA m/m, below 0.3% MPR projection, sales -6% y/y, selling times 55 days. Oslo weakness versus Bergen/Tromsø; high national turnover and positive adjusted prices prevent systemic housing stress claim. C2 +4.9% y/y, household +4.5%, corporates +6.1%; no generalized credit contraction. Credit stock growth not a clean new borrowing impulse.
+External/fiscal: Q3 current account NOK325bn, natural gas prices dominant, trade surplus NOK307bn; external net assets NOK22,127bn, fiscal/sovereign buffer. Higher oil and gas benefit external terms of trade and potentially wages, but global risk-off and foreign monetary tightening can outweigh. GPFG saves abroad, so external surplus not equivalent to spot NOK buying. No fresh fiscal stance quantified.
+Alternatives: (1) sticky CPI/wage inflation with resilient labour and energy keeps hike risk alive; stronger NOK only if relative rate gain outweighs risk-off. (2) broad domestic slowdown and sustained core/services disinflation move cuts earlier; front-end rally and NOK carry erosion. (3) energy supply shock boosts exporter income while global risk aversion and higher global yields weaken NOK; net FX response ambiguous.
+Invalidation: core/services upside plus higher NB projections invalidates terminal assumption; falling vacancies, rising NAV gross joblessness and sustained investment/consumption contraction undermine plateau; sustained energy normalization and weakening relative rates challenge NOK thesis.
+
+C. MACRO IMPULSE — ROLLING 4–6 WEEKS
+State transition: September tightening and October wage-persistence rationale -> November restrictive hold with core improvement -> late-Nov GDP weakness and investment deterioration -> early-Dec housing/industrial stagnation, strong external income. No established easing pivot.
+Scoreboard: growth negative; consumption modest positive; labour mixed; headline inflation adverse, core improving, services adverse; monetary constraint restrictive; financial conditions adverse but credit functioning; external supportive; fiscal buffer supportive (no new quantified fiscal impulse); political risk unquantified.
+Compressed archive tape:
+4 Nov October housing: 1.9% y/y, cooling.
+5 Nov NB decision: 4.50%, unanimous; no fresh forecast; stronger NOK than assumed offsets imported pressure, not an unconditional terminal call.
+6 Nov September manufacturing: soft/flat trend in archive; latest SSB October release shows September flat m/m in current vintage.
+10 Nov October CPI 3.6% y/y vs 3.7% poll, core 2.7% from 3.0%, lower imported inflation but sticky services. Headline electricity base effects. Core matches NB projection; not proof of durable convergence.
+25 Nov October LFS 4.6% vs 5.0%; participation and employment lower, trend 4.7%.
+26 Nov Q3 GDP: mainland +0.1% q/q vs +0.4% Reuters/+0.3% NB; Q2 revised ~0.1%. Total GDP -0.3%, mainland investment -1.8%, petroleum investment -8.0%, consumption +1.6%. DNB Carnegie Kelly Ke-Shu Chen retains September 2027 first cut; Monex Barry van der Laan strengthens December hold case; SpareBank 1 Kyrre M. Knudsen emphasizes cooling as disinflationary. These named views are archived 26–27 Nov, not new today.
+3 Dec housing November: annual +1.3% from +1.9%; adjusted +0.1% vs NB +0.3%, sales -6% y/y, 55 days to sell. Hov/Holm (Handelsbanken) see stagnation and delayed rate relief; Lauridsen (Eiendom Norge) sees functional resale market, but sell-before-buy sequencing. Local stress not national crash.
+
+CATCH-UP — WITHIN ARCHIVE WINDOW:
+27 Nov SSB October retail volume +0.5% m/m, +0.7% over three months. Corroborates consumption; no independent FX reaction established.
+https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-noe-opp-i-oktober
+27 Nov NAV November labour: fully unemployed -200 SA, rate 2.0% unchanged; gross -300 SA, rate 2.6% unchanged; 59,100 fully unemployed NSA, 32,000 advertised vacancies (1,900/day SA). Director Hege Nilssen emphasizes resilience and stable demand. Offsets LFS weakness, without proving reacceleration.
+https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/nyheter/litt-faerre-arbeidsledige-i-november
+October credit: latest official table late Nov, exact release day not independently established; C2 4.9% y/y unchanged; households 4.5%, corporates 6.1% from 5.9%, municipalities 4.0% from 4.4%. No dated new event assigned until publication date confirmed. No new credit crunch.
+https://www.ssb.no/en/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator
+2 Dec SSB Q3 international accounts: current account NOK325bn, 29% of mainland GDP for quarter; trade surplus NOK307bn, +37% q/q; export value +13% q/q. Gas price gains dominant. Net IIP NOK22,127bn, down NOK708bn because of FX and equity valuations, not a collapse in external balance. Financial account net lending NOK354bn, foreign portfolio investment NOK368bn, debt purchases NOK327bn (quarterly data; not spot flow evidence). Strong income supports fundamentals, but capital recycling abroad tempers direct FX impact.
+https://www.ssb.no/en/utenriksokonomi/utenriksregnskap/statistikk/utenriksregnskap/articles/strongest-current-account-surplus-since-2022
+
+CATCH-UP — AFTER ARCHIVE CUTOFF:
+7 Dec SSB manufacturing October: +0.3% m/m; flat Aug–Oct vs prior three months; refinery/chemicals/pharma +3.6% m/m, fabricated metals +3.0%, nonferrous -6.3%, food -1.2%. Three-month shipbuilding/platforms -4.7%, chemical raw materials -5.5%; petroleum suppliers -0.9%, ex-suppliers +0.2%. Total PII -0.8% m/m and -1.4% three months; extraction/services weak, electricity -4.0% three months. Manufacturing and all-industry aggregates are not interchangeable. No named market reaction verified; Owner: weak trend, not new contraction signal; petroleum suppliers corroborate Q3 investment risk.
+https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning/artikler/svak-vekst-i-industriproduksjonen
+7 Dec manufacturing turnover: official SSB release says turnover +0.4% Aug–Oct vs prior three months; monthly decline in headline article. Nominal measure, not volume growth; no further quantified inference.
+https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning/artikler/endringer-i-industriomsetningen
+
+CENTRAL BANK TAPE
+Primary 5 Nov decision reopened, meeting 4 Nov; effective 6 Nov. All five members voted hold. Capacity utilization slightly below normal, persistent inflation, elevated costs and stronger-than-assumed NOK. No new forecasts; official willingness to raise if warranted. Governor statement 5 Nov, 10:30 press conference, historical anchor only.
+https://www.norges-bank.no/en/topics/monetary-policy/Monetary-policy-meetings/2026/november-2026/
+September MPR: https://www.norges-bank.no/en/news-events/publications/Monetary-Policy-Report/2026/mpr-32026/web-report-mpr-32026
+October 8 Governor lecture: services-price asymmetry, underestimated wage transmission of export profitability, stalled inflation-expectations convergence. October 19 BIS publication delivered 26 Jun, not new Oct event.
+Official filtered speech listing (latest Nov 5, payment systems and decision) and calendar inspected. Old speech URL inaccessible; alternate filtered archive worked but crawl freshness limited. News/publications pages consulted. Member-targeted Norwegian searches after 28 Nov: Ida Wolden Bache — no new verified policy remarks, old quotes only; Pål Longva — no new verified remarks; Øystein Børsum — no new verified remarks; Hilde C. Bjørnland — no new verified remarks; Steinar Holden — no new verified remarks. No inference from silence. Earlier media characterization of Bjørnland more hawkish and Holden more dovish is not current member stance. No new decision after Nov; 17 Dec MPR and 18 Dec Governor speech scheduled.
+https://www.norges-bank.no/en/news-events/news/?selectedFacets%5BType%5D=11532
+https://www.norges-bank.no/en/news-events/calendar/?tab=calendar
+30 Nov FX operation confirmed from original: government FX purchases NOK300m/day offset by FX sales NOK124m/day for dividend/interest funding = net FX purchases/NOK sales NOK176m daily through 11 Dec inclusive. No scheduled transactions after 11 Dec in December. November archive had opposite net direction. Mechanical, not intervention; executed volumes/price impact not proven.
+https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-11-30-fx/
+3 Dec IMF publication notice (archive): IMF supports current restrictive stance, OECD favors longer restriction; external opinions not MPC guidance. IMF full December report not reopened successfully; no extra unverified forecasts. 
+Signal tensions: growth vs consumption; LFS vs NAV; headline vs core/services; gas prices vs domestic industrial volumes; policy level vs future repricing.
+Red Team: Are GDP revisions altering potential output? Is consumption rebound temporary? Does wage bargaining preserve >3% domestic inflation? Are gas gains saved rather than spent? Can NOK strengthen if rate advantage narrows? Is housing weak enough to trigger earlier cuts without labour deterioration?
+
+D. RECENT MARKET DYNAMICS — 3–5 TRADING DAYS
+ECB reference rates, not live/executable or New York closes. EUR/NOK, EUR/SEK, EUR/USD:
+1 Dec 10.6863 / 11.1960 / 1.0907
+2 Dec 10.6840 / 11.2280 / 1.0856
+3 Dec 10.6770 / 11.2225 / 1.0827
+4 Dec 10.7485 / 11.2360 / 1.0801
+7 Dec 10.7440 / 11.2140 / 1.0865
+8 Dec 10.6955 / 11.2315 / 1.0846
+Prior: 27 Nov EUR/NOK 10.6850; 30 Oct 10.3120; 3 Nov 10.3185.
+8 vs 7 Dec NOK +0.45% vs EUR (inverse return), +0.61% vs SEK (SEK per NOK ratio), ~+0.28% vs USD (derived synchronized ECB cross). USD/NOK ~9.8612 on 8 Dec and ~9.8886 on 7 Dec. 8 vs 1 Dec NOK ~-0.09% vs EUR; ~+0.23% vs SEK; ~-0.64% vs USD. 8 vs 30 Oct NOK ~-3.59% vs EUR. Thus Tuesday recovery, not a renewed sustained uptrend. 8 vs 4 Dec NOK +0.50% vs EUR.
+https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-nok.en.html
+https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-sek.en.html
+https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html
+Rates: official generic bond yields, 16:00 Oslo close, data published following business day after 09:00; 7 Dec latest available.
+Date / 3m / 12m / 3y / 5y / 10y (%):
+6 Nov 4.710 / 4.777 / 4.596 / 4.416 / 4.295
+30 Nov 4.723 / 4.733 / 4.396 / 4.216 / 4.117
+1 Dec 4.728 / 4.748 / 4.459 / 4.283 / 4.185
+4 Dec 4.698 / 4.717 / 4.470 / 4.292 / 4.196
+7 Dec 4.692 / 4.724 / 4.477 / 4.305 / 4.195
+From 6 Nov, 3y -11.9bp, 10y -10bp; from 30 Nov, 3y +8.1bp, 10y +7.8bp. Recent rebound after prior rally; inverted 3m–10y curve (about -49.7bp). Not pure policy expectations.
+https://www.norges-bank.no/en/topics/statistics/norwegian-government-securities/generiske-statsrenter/
+BlueGamma 6M NIBOR swaps 8 Dec 15:36 London (16:36 Paris): 1y 5.01, 2y 4.82, 5y 4.46, 10y 4.24. 7 Dec 5.02/4.85/4.50/4.29; 6 Nov 5.12/5.01/4.67/4.42. One-day -1/-3/-4/-5bp; monthly -11/-19/-21/-18bp. Credit/liquidity and swap spread components.
+NOWA OIS 8 Dec / 1 Dec / 6 Nov: 1m 4.52/4.52/4.50, 3m 4.54/4.54/4.57, 6m 4.58/4.57/4.62, 1y 4.59/4.58/4.66, 2y 4.37/4.38/4.54. No 9 Dec live reading.
+https://www.bluegamma.io/nok-swap-rates
+Ranked candidate catalysts: (1) global risk/oil recovery 8 Dec: Reuters Brent +1% to $90.75 settlement, equities higher led by tech, USD firm ahead of Fed. Consistent with NOK beating SEK and EUR; medium directional confidence, low exact attribution because settlement after fixing and no contemporaneous named NOK commentary. (2) relative policy/carry and event positioning: 4.50% policy plateau, Fed/December CPI ahead, falling NIBOR swaps 8 Dec despite NOK strength; no evidence of local hawkish repricing driving move. (3) 7 Dec manufacturing: small rebound but flat trend, low confidence as driver. No matched timestamp event study.
+https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/
+https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/
+Professional background: 2 Dec Pound Sterling Live (updated 3 Dec) reports Crédit Agricole sees volatility reduction as key for carry and its positioning model flags NOK oversold; not actual flows or 8 Dec attribution. ING Francesco Pesole 17 Nov linked earlier NOK softness to oil and global rates. No verified 8 Dec named NOK-specific explanation.
+https://www.poundsterlinglive.com/news/23982-pound-to-krone-christmas-comeback-oil-stocks
+https://www.fxstreet.com/news/norwegian-krone-downside-risks-as-oil-falls-and-norges-bank-turns-cautious-ing-202611171207
+
+E. YESTERDAY / TODAY — MARKET TAPE
+8 Dec: ECB EUR/NOK 10.6955, USD/NOK derived 9.8612, NOK/SEK ~1.0501. Local NIBOR swaps declined 1–5bp from 7 Dec, NOWA near unchanged week-on-week. Oil settlement $90.75, +1%; global equities recovered and dollar firm in Reuters report. No new verified domestic policy intervention; no fresh top-tier domestic macro result located. No synchronized attribution.
+9 Dec Paris morning: no verified fresh ECB fixing, streaming NOK quote or official domestic macro update. Do not recycle Tuesday as Wednesday data. Fed decision and SEP 20:00 Paris, press conference 20:30, Reuters 8 Dec broadly expected +25bp; future US path and dollar/risk response matter more than anticipated move itself. Norwegian CPI and Regional Network tomorrow. Pre-event assessment only.
+
+F. MARKET EXPECTATIONS, POSITIONING & TRADING THESIS
+Institutional guidance: 4.50% restrictive plateau, conditional further hike, September forecast easing later. Economist forecasts: DNB Carnegie September 2027 first cut per archive; Monex December hold; OECD and IMF external views support restriction. ING 12 Nov says markets then not fully discounting cuts before 2028; dated historical strategist observation. No fresh formal economist poll.
+Actual pricing: NOWA OIS curve above, 1y average-like par rate 4.59%, just 9bp above policy; 2y 4.37% below policy, down 17bp from 6 Nov. These are par rates for accrued overnight exposure; term premia and discounting matter. A simplified equal-weight approximation to year-two average is 2x4.37-4.59=4.15%, not a tradable forward nor policy target; do not infer exact next meeting hike odds. Near term plateau and some later easing suggested; market not blindly extrapolating more hikes. Compare 1y 4.66 and 2y 4.54 on 6 Nov: easing repricing mostly beyond immediate horizon. NIBOR is separate.
+FX consensus (archive plus verification): Nordea 13 Nov 3m 10.50, summer 2027 10.25; BNP WM Dec pack 3m 10.60 maintained, 12m 10.80 from 10.60; Danske 19 Nov 3m 10.80, 12m 11.30; Monex 26 Nov 1m 10.40; direct end-2027 range LBBW 10.70, ING 10.75, SEB 10.85, Swedbank 11.00. MUFG 1 Dec derived EUR/USD x USD/NOK cross about 10.60/10.70/10.80/10.90 Q1–Q4 2027, not direct forecasts. Three-month 10.50–10.80 implies about -1.83% to +0.98% EUR/NOK price moves from 10.6955, excluding carry. Small public sample, not broad survey. BNP HTML independently confirms December targets, rationale high carry near-term then energy normalization and dovish repricing. Its GDP +0.3% q/q conflicts with archived official mainland +0.1%; retain official/archive vintage pending reconciliation, do not import BNP GDP figure.
+https://wealthmanagement.bnpparibas.com/en/insights/market-strategy/currencies-focus-december-2026.html
+https://think.ing.com/articles/g10-fx-outlook-2027
+Positioning/flows: Crédit Agricole G10 FX PIX 3.0 model oversold NOK (reported 2–3 Dec); model estimate not confirmed position data. Quarterly outward portfolio transactions above, government net NOK sales through 11 Dec. No verified current actual speculative positions, OTC risk reversals, volatility, custodian daily flows. Equity ticker NOK search contamination explicitly rejected.
+Carry: NB 4.50% minus ECB deposit 2.50%=+200bp gross, not tradable forward carry. Simple 3m accrual ~0.50% before funding/transaction costs, basis and actual forwards. CPI-ATE vs nominal policy difference 1.8pp is backward-looking, not ex ante real rate. EUR/NOK down vs year ago but up since Oct 30, no validated REER valuation model. Forecast targets not fair value. Actual vol-adjusted carry unavailable.
+https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html
+Strategic FX: conditional moderate NOK resilience vs EUR on plateau, terms of trade and stable risk; weak conviction in sustained spot appreciation given narrow bank targets and future normalization. Separate NOK vs SEK trade has stronger domestic NOK carry but Swedish growth may be firmer; current synchronized peer rates/SEK OIS needed before ranking. USD/NOK especially exposed to Fed/dollar and liquidity. No known user position assumed.
+Tactical: neutral ahead of FOMC and domestic data. Benign Fed plus sticky Norwegian CPI/stronger Network could strengthen NOK; dovish domestic data with hawkish Fed could produce downside. Oil/risk can dominate. A move below 10.68 is merely near early-Dec reference levels, not validated technical breakout; late-Oct 10.31 is historical anchor.
+Local rates: plateau broadly compatible with front OIS. 1–2y duration has conditional appeal if domestic cooling accelerates and inflation permits earlier easing, but 2y already rallied 17bp over month, and no strong claim of mispricing. Separate front-end and long-end: 10y influenced by global term premium and energy shocks; curve shape already inverted. No automatic bullish FX from receiving rates. Consider future 1y1y NOWA pricing and meeting-dated forward before actionable assessment. Not a recommendation/order.
+Trading debate: terminal rate vs timing of cuts; risk premium vs pure rate expectation; oil-supported currency vs domestic investment weakness; mean reversion vs further energy normalization. Invalidation conditions as in B. No probabilities invented.
+
+G. FORWARD CATALYST MAP — NEXT 1–5 TRADING DAYS AND KEY EXTENSION
+9 Dec 20:00 CET FOMC decision/SEP; 20:30 press conference. Reuters widely expects +25bp; exact probability not verified. Upside dot/path shock USD stronger, NOK risk-off; less hawkish path supports carry/risk. Official calendar https://www.federalreserve.gov/newsevents/2026-December.htm
+10 Dec 08:00 CET (normal SSB CPI publication time; date verified, clock not independently rechecked) November CPI/CPI-ATE, prior 3.6/2.7% y/y. No validated Reuters consensus or forecast deviation yet. Core/services matters more than energy headline. https://www.ssb.no/en/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/
+10 Dec 10:00 CET Regional Network 4/2026; confirmed central bank calendar. Output, employment, capacity constraints, wages and prices; weaker expected growth corroborates GDP, pricing intentions determine reaction. Exact comparable prior and consensus not independently verified.
+11 Dec November building statistics, date confirmed, time not independently verified; housing construction transmission. Through 11 Dec mechanical net NOK sales; suspension thereafter, ceteris paribus removes scheduled headwind, impact uncertain.
+15 Dec 10:00 CET NB monthly balance sheet, lower impact unless unusual liquidity/flows.
+17 Dec 10:00 CET Norges Bank decision and MPR, beyond five trading days but key event. Base case hold 4.50%, not a fresh poll. Focus new path, inflation forecast, output gap, wage assumptions and exchange rate. 18 Dec Governor speech confirmed, time not available in calendar excerpt. 17 Dec ECB decision also relevant but schedule not independently confirmed here.
+https://www.norges-bank.no/en/news-events/calendar/?tab=calendar
+https://www.ssb.no/en/kommende-publiseringer
+Conditional matrix: soft core + soft Network -> local front-end lower, EUR/NOK higher absent supportive global risk; sticky core + resilient Network -> hike tail firmer, NOK support; sticky core + weak Network -> stagflation, FX ambiguous, high policy uncertainty; soft core + resilient Network -> benign disinflation and improved growth, potentially supportive NOK if carry remains. Fed hawkish surprise amplifies NOK downside risk and global duration selloff; less hawkish outcome cushions domestic dovish shock. Do not assume one-day deterministic correlations.
+
+OPEN RESEARCH GAPS
+High priority: post-FOMC actual and rate path, November CPI consensus/prior projection detail, Regional Network prior and forecast, 17 Dec MPR; fresh meeting-dated NOWA and relative ECB/SEK curve; latest 9 Dec executable FX and actual forward points; named NOK-specific market attribution; actual positioning and OTC vol/skew. Medium: 15–21 Nov archive gap and complete SSB/NAV release sweep incl trade, petroleum investment, fiscal news; current Oslo equities and synchronized global yields; credit exact publication date; reconcile BNP GDP mismatch with official current vintage; full December IMF report; independent named-voice manufacturing analysis. No claim of comprehensive absence of events.
+METHODOLOGY FEEDBACK
+1. Latest frozen window only one housing release; within-window audit added NAV, retail, balance of payments and credit evidence. Macro cutoff alone materially understates completeness.
+2. Missing structural file does not prevent initialization; reconstruct from multiple frozen blocks, label as new inference, not prior MACRO NOTE.
+3. Official rate publication lag matters; use 7 Dec generic close rather than claiming 8 Dec official data. NOWA vs NIBOR vs government yield distinct. Actual OIS improves debate but par rates do not reveal meeting odds.
+4. Distinguish SSB manufacturing from aggregate extraction-inclusive production; current account from immediate FX flow; financial account valuation from transactions. Avoid equity ticker NOK confusion in options searches.
+5. Official old speech URL failed; alternate filtered list and roster searches provided partial coverage, not proof of silence. BNP target valid, GDP discrepancy flagged. Maintain gaps for subsequent refresh, not fabricated precision.
+
+<<NOK_TRADING_END>>
