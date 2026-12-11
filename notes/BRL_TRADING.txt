@@ -1,10 +1,10 @@
 <<BRL_TRADING_BEGIN>>
 
 BRL — MACRO TRADING DESK
-Status: PILOT v0.1 — first analytical draft approved for testing; live catch-up partial
+Status: PILOT v0.2 — incremental refresh; live catch-up targeted, not exhaustive
 State initialized: 7 December 2026
-Research baseline references checked: 8 December 2026
-Last analytical update: 8 December 2026 (latest verified market session 7 December)
+Research baseline references checked: 11 December 2026
+Last analytical update: 11 December 2026, 09:36 Paris / 05:36 Brasilia (latest market close 10 December)
 
 A. RESEARCH BASELINE & COVERAGE
 
@@ -17,21 +17,20 @@ GitHub blob: 4d37a95bdee06f0230e810368ae58479292a7b4a
 
 WEEK NOTES
 File: notes/BRL_WEEK.txt
-Latest saved data window: 22–28 November 2026
-GitHub blob: b5a403003b863462221c9d2f77f569c10cd10a4e
+Latest saved data window: 29 November–5 December 2026
+GitHub blob: 48ddf76df50594fbeddadd9012db2ebc5dad6fb9
 
 CENTRAL BANK RESEARCH
 Primary detailed source: notes/BRL_WEEK.txt — section D. CENTRAL BANK TAPE in each relevant finalized block.
-Latest saved central-bank tape window: 22–28 November 2026 (policy remarks on 23 November; FX liquidity operations on 25 November). Coverage is not exhaustive; the tape discloses source and search limitations.
+Latest saved central-bank tape window: 29 November–5 December 2026 (Galipolo remarks 1 December, as described in WEEK synthesis). Coverage is not exhaustive; the tape discloses source and search limitations.
 Supplementary source: notes/BRL_MACRO_NOTE.txt — monetary policy assessment includes selected early-December Galípolo remarks; public tape update through 5 December 2026.
 Read the embedded WEEK central-bank tape first; consult any additional separate feed or supplied Scout material if available. A separate central-bank file is not required.
 
 CATCH-UP & MARKET COVERAGE
-Last macro catch-up: 8 December 2026 — selected material 7 December releases (Focus and IGP-DI) and fiscal announcement. Full release sweep not yet complete.
-Last central-bank catch-up: Partial coverage via MACRO NOTE through 5 December; no full post-cutoff speaker sweep yet.
-Last market intelligence update: 8 December 2026 — through 7 December close; 8 December session and retail release not established.
-Initial macro gap assessment: Review material developments from 29 November 2026 to the present, accounting for developments selectively incorporated in the latest MACRO NOTE. Do not equate its as-of date with exhaustive release coverage.
-Initial central-bank gap assessment: Review communications and policy developments from 29 November 2026 to the present, accounting for selected updates already integrated in the MACRO NOTE.
+Last macro catch-up: 11 December, targeted releases through 10 December; 11 December IPCA and IBC-Br scheduled, not released at 05:36 Brasilia. Full release sweep not certified.
+Last central-bank catch-up: 9 December Copom decision and 10 December economist reactions. No exhaustive speaker sweep certified.
+Last market intelligence update: 10 December close; overnight fiscal legislative news through early 11 December.
+Reconciliation: MACRO NOTE unchanged; WEEK updated to 5 December. Retain 7 December onwards catch-up; incorporate new WEEK synthesis without duplicate release blocks. Official BCB statement primary page not opened; decision and wording cross-checked via multiple sources.
 
 B. MACRO SCENARIO — 3–6 MONTHS
 
@@ -47,7 +46,7 @@ Structural assessment (saved MACRO NOTE, 5 December):
 - BRL: High carry and conditional medium-term recovery potential.
 
 Central-bank reaction function:
-- Saved base case: Selic at 13.75% through at least mid-2027.
+- Base case retained: Selic at 13.75% through at least mid-2027; 9 December unanimous hold confirms plateau, not future guidance. Latest policy-horizon projection 3.6% (Q2 2028) vs 3.5%; 2027 projection 5.1% vs 4.7%. Positive output-gap reference removed from risk balance; no proof that slack is already negative. Fed +25bp narrows nominal policy-rate spread to 9.625pp using US target midpoint.
 - Tolerate first-round supply shocks; respond to persistent second-round effects and deteriorating expectations.
 - Weakening growth alone is insufficient to justify cuts.
 - FX depreciation matters through inflation transmission, not a mechanical exchange-rate target.
@@ -62,16 +61,16 @@ Structural tension: High rates support carry but worsen sovereign debt-service d
 
 C. MACRO IMPULSE — ROLLING 4–6 WEEKS
 
-Window: 1 November–8 December 2026 (new live evidence through 7 December; today's releases not established).
+Window: 1 November–11 December 2026 (realized evidence through 10 December, overnight fiscal developments through 11 December).
 State transition: interrupted easing cycle → confirmed domestic contraction → emerging cyclical disinflation → increasing stagflation risk.
 
 MACRO SCOREBOARD
-- Growth: ↓ — Q3 GDP contraction; weak November PMIs.
+- Growth: ↓ — Q3 GDP contraction, weak November PMIs, October retail stagnation and services contraction.
 - Labor: ~ — Record-low unemployment but sharply weaker marginal formal hiring.
 - Inflation: ~ — Softer realized cores; rising inflation expectations and upstream pressure.
 - Financial conditions: ↓ — Credit stress and elevated sovereign premium.
 - Fiscal credibility: ~ — Adjustment measures, material execution risk.
-- Policy outlook: ~ — Prolonged restrictive hold; no convincing easing signal.
+- Policy outlook: ~ — second unanimous hold; weaker growth offsets higher forecast inflation. No immediate easing signal.
 
 MAJOR RELEASE AND POLICY TAPE
 - **** 4 Nov: Copom interrupts sequential easing at 13.75%; raises 2027 inflation projection to 4.7%.
@@ -85,6 +84,11 @@ MAJOR RELEASE AND POLICY TAPE
 - **** 7 Dec [CATCH-UP]: Focus survey reinforces stagflation concerns.
 - *** 7 Dec [CATCH-UP]: November IGP-DI accelerates.
 - **** 7 Dec [CATCH-UP]: Government presents second fiscal adjustment package.
+- *** 8 Dec [CATCH-UP]: Retail +0.1% m/m vs 0.0% Reuters poll; +1.7% y/y vs +1.5%. Seven of eight categories fell; supermarkets +1.1%.
+- **** 9 Dec [CATCH-UP]: Copom unanimous hold 13.75%; 2027 IPCA forecast 5.1% vs 4.7%, Q2 2028 3.6% vs 3.5%.
+- **** 9 Dec [CATCH-UP]: Fed unanimous +25bp to 4.00–4.25%; Reuters reports two further 2027 hikes indicated.
+- **** 10 Dec [CATCH-UP]: Services -0.3% m/m vs +0.1% Reuters poll; -1.3% y/y vs -0.6%.
+- **** 10–11 Dec [CATCH-UP]: Fiscal legislative progress accompanied by dilution of original measures; final promulgation/sanction and implementation not verified.
 
 NEW MACRO CATCH-UP — 7 DECEMBER
 Focus survey published 7 December (reference date 4 December):
@@ -103,6 +107,24 @@ November IGP-DI: +1.70% m/m, from +1.15%. Producer prices (IPA) accelerated to 2
 Sources: https://portalibre.fgv.br/press-releases/igp-di-de-novembro-de-2026
 https://portalibre.fgv.br/system/files/divulgacao/noticias/mat-complementar/2026-12/IGP-DI_FGV_press_release_Nov26.pdf
 
+NEW WEEK INTEGRATION — 29 NOV–5 DEC
+Inventory adjustment magnified Q3 contraction (~-0.5pp); domestic absorption also weakened. November trade surplus USD7.664bn; sequential trade quantum fell. IPC-Fipe 0.50% from 0.44%, food/personal expenses dominate; PMI price pressures accelerated. Services new orders weakened despite headline rebound; factory job cuts outweighed services hiring. Galipolo 1 Dec emphasized weaker demand reduces supply shock propagation, while remaining restrictive. Source: notes/BRL_WEEK.txt, latest A/B synthesis.
+ 
+8–10 DEC [CATCH-UP] — ACTIVITY AND POLICY
+Retail: +0.1% m/m, +1.7% y/y, Reuters polls 0.0% and +1.5%. Cristiano Santos (IBGE) describes stagnation since March. Seven of eight categories down, supermarket +1.1%; headline beat masks weak breadth.
+https://economia.uol.com.br/noticias/reuters/2026/12/08/vendas-no-varejo-do-brasil-avancam-01-em-outubro-diz-ibge.htm
+https://istoe.com.br/vendas-caem-sete-oito-setores-comercio-ibge-outubro-2026
+Services: -0.3% m/m and -1.3% y/y vs +0.1%/-0.6% Reuters polls. Four months without growth. Information/communication -1.2%, professional/admin -1.1%, household services -1.7%; transport +1.5%, other +1.7%. IBGE Rodrigo Lobo identifies betting prohibition's adverse advertising effects; XP Alexandre Maluf sees contraction rather than deceleration. Weakness is not entirely cyclical but extends beyond the regulatory shock.
+https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/
+https://economia.uol.com.br/noticias/reuters/2026/12/10/taxas-dos-dis-tem-quedas-leves-com-decisoes-sobre-juros-e-pacote-fiscal-no-foco.htm
+Copom 9 Dec: second unanimous hold at 13.75%, effective 10 Dec; no next-meeting directional commitment. More explicit cyclical slowdown, removal of positive output-gap reference from risk balance, core disinflation acknowledged but higher headline/expectations. Forecast 2027 5.1% vs 4.7%, Q2 2028 3.6% vs 3.5%; FX assumption 5.70 vs 5.20. Both easing and hiking hurdles high. Direct BCB page not opened; corroborated by published statement reproduction and Bloomberg/Exame/Agencia Brasil.
+https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida
+https://www.bloomberglinea.com.br/mercados/bc-sugere-selic-estavel-a-frente-com-atividade-fraca-e-ipca-alto-segundo-economistas/
+https://exame.com/economia/bc-mantem-cautela-e-nao-da-pistas-sobre-quando-voltara-a-cortar-os-juros/
+Fed 9 Dec: unanimous 25bp hike, range 4.00–4.25%, resilient US demand and elevated inflation. Reuters reports at least two more 2027 increases indicated; not commitments. 
+https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/
+
 SIGNAL TENSION
 - Weak activity and softer cyclical prices versus persistent labor costs and de-anchored inflation expectations.
 - Attractive carry versus elevated fiscal and external risk.
@@ -113,25 +135,29 @@ RED TEAM
 - Can disinflation survive lagged FX pass-through and new supply-side cost pressures?
 - Can fiscal policy improve sufficiently to reduce the sovereign risk premium?
 
-D. RECENT MARKET DYNAMICS — LAST 3–5 TRADING DAYS
+D. RECENT MARKET DYNAMICS — 7–10 DECEMBER
 
-USD/BRL SELECTED REFERENCE POINTS (not a complete daily series)
-27 Nov: 5.516 (saved MACRO NOTE)
-4 Dec: 5.7084 (saved MACRO NOTE)
-7 Dec: 5.6941 (Reuters close)
+USD/BRL selected closes (Reuters unless noted)
+4 Dec 5.7084 (saved MACRO NOTE)
+7 Dec 5.6941
+8 Dec 5.7245 (+0.53%; intraday above 5.80)
+9 Dec 5.6867 (-0.66%, ADVFN, before Copom)
+10 Dec 5.7816 (+1.71% Reuters)
+Change vs 7 Dec close: +1.54% USD/BRL; vs 4 Dec +1.28%.
+Sources:
+https://www.bol.uol.com.br/economia/2026/12/08/dolar-a-vista-fecha-em-alta-de-053-a-r57245-na-venda.htm
+https://br.advfn.com/jornal/2026/12/dolar-hoje-fechamento-9-dezembro-2026-fed-copom
+https://economia.uol.com.br/noticias/reuters/2026/12/10/dolar-tem-alta-forte-puxada-por-pacote-fiscal-e-decisoes-do-fed-e-do-copom.htm
 
-DOMINANT CATALYSTS
-- **** Fiscal-package expectations — sovereign risk-premium volatility.
-- **** Q3 GDP contraction — weak growth but insufficient evidence to reopen easing.
-- *** Deteriorating inflation expectations — reinforces extended monetary restriction.
-- *** US rates and Fed expectations — external risk to carry.
-- *** Trabuco credibility — supportive only if translated into concrete fiscal delivery.
+Ranked catalysts:
+**** Global USD strength after Fed hike and 2027 guidance; US equities risk-off.
+**** Domestic fiscal dilution; legislative progress not equivalent to debt stabilization.
+*** Copom expected hold; limited direct rates reaction.
+*** Weak activity data; reduces hike urgency but not sufficient to reopen immediate cuts.
+Peer confirmation: MXN also weakened 10 Dec, USD/MXN 20.0148 (+1.22%, local reported close); BRL underperformed in indicative non-synchronous comparison. No complete EM peer series verified.
+https://www.jornada.com.mx/noticia/2026/12/10/economia/peso-rompe-la-barrera-de-los-20-pesos-por-dolar-su-peor-nivel-desde-abril-de-2025
 
-The saved MACRO NOTE reports first-week-of-December DI moves of approximately +6bp (January 2028), +15bp (January 2029), +40bp (January 2031).
-Interpretation: sovereign risk-premium widening rather than predominantly repricing of the immediate Selic path. The curve steepening is a warning for BRL.
-Source: saved BRL_MACRO_NOTE.txt, as of 5 December.
-
-E. YESTERDAY / TODAY — MARKET TAPE
+7 DECEMBER HISTORICAL CATALYST — RETAINED IN RECENT TAPE
 
 MONDAY 7 DECEMBER — FISCAL OPTIMISM FOLLOWED BY DISAPPOINTMENT [CATCH-UP]
 
@@ -166,12 +192,38 @@ Reuters intraday DI: https://economia.uol.com.br/noticias/reuters/2026/12/07/tax
 Agência Brasil cross-asset close and fiscal measures: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal
 Late-session DI levels, SpaceMoney: https://www.spacemoney.com.br/economia/macroeconomia/dis-sobem-reacao-ruim-mercado-pacote-fiscal/
 
-TUESDAY 8 DECEMBER
-No fresh session prices or October retail-sales results established in the research retrieved. 7 December observations remain the latest verified market references; do not treat them as live 8 December quotes.
+E. YESTERDAY / TODAY — MARKET TAPE
+
+THURSDAY 10 DECEMBER
+USD/BRL 5.7816 +1.71%; Dec FX future 5.7920 +1.61% at 17:28 Brasilia. Ibovespa down more than 1% (InfoMoney); broad US equity risk-off. DI closes/late marks (Estadao):
+Jan 2028 13.740% vs 13.744% (-0.4bp)
+Jan 2029 13.820% vs 13.852% (-3.2bp)
+Jan 2031 14.145% vs 14.183% (-3.8bp)
+Jan 2037 14.425% vs 14.422% (+0.3bp)
+US 2Y 4.774% vs 4.811%; US 10Y 4.925% vs 4.958% (same reporting time).
+Fernando Bergallo (FB Capital, Reuters) identifies both global USD/risk-off and domestic fiscal concerns, notably parliamentary earmark cut diluted from 30% to 10%. Luca Girardi (Nomad) questions whether diminished savings can stabilize debt. Local DI front/intermediate rates eased with global bonds and weak activity; long-end resilience to rally signals residual fiscal premium. Do not equate Fed hike with rising Treasury yields on 10 Dec; risk-off supported bonds.
+https://economia.uol.com.br/noticias/reuters/2026/12/10/dolar-tem-alta-forte-puxada-por-pacote-fiscal-e-decisoes-do-fed-e-do-copom.htm
+https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/10/sem-reacao-relevante-ao-copom-taxas-de-juros-tem-leve-queda-com-suporte-dos-treasuries.htm
+https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/
+
+FISCAL LEGISLATION
+PEC 26/2026 approved in Senate two rounds on 10 Dec; removal/weakening of measures incl parliamentary earmarks and education provisions. Chamber first-round approval late 10 Dec; overnight reporting indicates PEC approved in Chamber, but final text/second-round official record and promulgation not independently established. PL 6155/26 revenue bill passed congressional voting early 11 Dec according to UOL; presidential sanction and effective dates not established. Chamber approved bank CSLL increase to 25%, digital levy and tax on newly issued incentivized securities; final provisions require confirmation.
+https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara
+https://www.camara.leg.br/noticias/1327986-deputados-aprovam-texto-base-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-acompanhe/
+https://economia.uol.com.br/noticias/redacao/2026/12/11/camara-vota-emendas-ao-pl-de-ajuste-fiscal-e-conclui-votacao.ghtm
+https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml
+
+FRIDAY 11 DECEMBER — 09:36 Paris / 05:36 Brasilia
+Pre-local session and pre-IPCA/IBC-Br release. No current spot quote verified. Overnight fiscal news is fresh but its market reaction cannot yet be attributed. Watch inflation composition and post-vote premium.
 
 F. MARKET EXPECTATIONS, POSITIONING & TRADING THESIS
 
 MONETARY POLICY PRICING
+10 Dec: Flavio Serrano (Banco Bmg) reports curve implies 13.75% end-2027, but with hikes through April and subsequent cuts; same endpoint is not flat path. Bmg expects four 25bp cuts in H2 to 12.75%. Direct curve bootstrap not available. Bloomberg 10 Dec: XP chief economist Caio Megale expects easing from June, 12.50% end-2027 (supersedes earlier saved XP flat-path report); UBS Solange Srour sees neutral communication, high hurdle in both directions. Schonfeld Paulo Capeleti sees somewhat hawkish outcome, forecast 3.6% vs expected 3.5%. No fresh consensus survey.
+https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/10/sem-reacao-relevante-ao-copom-taxas-de-juros-tem-leve-queda-com-suporte-dos-treasuries.htm
+https://www.bloomberglinea.com.br/mercados/bc-sugere-selic-estavel-a-frente-com-atividade-fraca-e-ipca-alto-segundo-economistas/
+
+HISTORICAL PRE-DECISION PRICING (not current)
 B3 Copom options, published 7 December for 3 December close: approximately 97% implied chance of holding at 13.75%; +25bp 0.84%, -25bp 1.9%. The B3 publication also reports 93.5% hold at 30 November close. Do not describe the 3 December observation as 7 December pricing. The direct B3 page was indexed but could not be opened; its detailed indexed text attributes these figures to B3. A reported 4 December market-implied hold probability of 88% in the saved MACRO NOTE uses an unverified source/vintage; do not combine mechanically into a single series.
 Source: https://www.b3.com.br/pt_br/noticias/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-em-dezembro.htm
 
@@ -179,7 +231,7 @@ Source: https://www.b3.com.br/pt_br/noticias/opcoes-de-copom-da-b3-indicam-97-de
 - Structural scenario: 13.75% through mid-2027, conditional H2 cuts.
 - Focus, published 7 Dec: 13.00% at year-end.
 - DI-implied, saved 4 Dec observation: approximately 13.72% end-2027.
-- Itaú, BTG, XP, C6: 13.75% throughout 2027, as reported in saved MACRO NOTE.
+- Itaú, BTG, C6: 13.75% throughout 2027, as reported in saved MACRO NOTE; XP earlier flat forecast superseded by Megale's new view above.
 - Safra raised its projected average 2027 Selic by 50bp in the 7 December update (different metric; average rather than year-end rate).
 Source: https://oespecialista.safra.com.br/pib-3-trimestre-2026-premissa-selic-safra/
 
@@ -201,21 +253,20 @@ POSITIONING / FLOWS / VALUATION
 
 TRADING ASSESSMENT
 Strategic: Conditional constructive BRL scenario remains intact.
-Tactical: Mixed; fiscal credibility and event risk dominate.
-Immediate: Copom and Fed decisions constitute important repricing risks.
+Tactical: Deteriorated; fiscal dilution and global USD strength outweigh carry at margin.
+Immediate: IPCA composition, IBC-Br, and post-vote fiscal reaction are decisive. No specific position recommendation or user position recorded.
 Key debate: Is BRL's attractive carry sufficient compensation for the combined fiscal, inflation and external monetary-policy risks?
-Latest developments have not invalidated the structural scenario but reinforce its conditional nature. No user-specific BRL position has been recorded in this file.
+Latest developments have not invalidated the conditional structural scenario but weaken the tactical configuration. Weak growth alone is not a clean BRL-positive or DI receiver catalyst. A credibility-driven decline in risk premium would be more constructive for BRL than easing driven by growth collapse. No user-specific BRL position has been recorded in this file.
 
 G. FORWARD CATALYST MAP — NEXT FIVE TRADING DAYS
 
 Date | Catalyst | Importance | Key trading question
-8 Dec | October retail sales | *** | Is household consumption weakening further? (Result not established.)
-9 Dec | FOMC | **** | Will US policy guidance threaten EM carry?
-9 Dec | Copom decision | **** | Does guidance change the duration of the restrictive plateau?
-10 Dec | October services | *** | Does hard activity confirm survey weakness?
-11 Dec | November IPCA | **** | Is underlying disinflation sustainable? Latest Focus monthly forecast: 0.36%.
-11 Dec | October IBC-Br | *** | Did contraction extend into Q4?
-14 Dec | Focus survey | *** | Do expectations deteriorate again?
+11 Dec | November IPCA | **** | At 05:36 BRT not released; latest saved Focus 0.36% m/m; assess services/core and FX pass-through.
+11 Dec | October IBC-Br | *** | Scheduled today per prior calendar; test contraction into Q4.
+11 Dec onward | Fiscal final text, promulgation/sanction, implementation | **** | Does reduced package deliver credible debt stabilization?
+14 Dec | Focus | *** | Further deterioration in 2027 growth/inflation?
+15 Dec (expected usual schedule; exact calendar not independently confirmed) | Copom minutes | **** | How does board weigh growth weakness, supply shocks, expectations and hike/easing thresholds?
+Next week | December monetary policy report (exact date not verified) | **** | Updated forecasts and reaction function.
 
 MAIN REPRICING SCENARIOS (conditional analytical inference)
 - Credible fiscal implementation: BRL stronger, long-end DI premium compression.
@@ -232,12 +283,12 @@ Federal Reserve official meeting calendar: https://www.federalreserve.gov/moneta
 Focus and secondary calendar: https://brradar.com.br/calendario
 
 OPEN RESEARCH GAPS
-- Verify today's market prices and retail release when available.
+- Verify 11 Dec IPCA, IBC-Br and post-vote price action after publication/local open.
 - Complete targeted macro and central-bank coverage sweep from the last saved windows, accounting for the latest MACRO NOTE.
-- Refresh DI and meeting-option pricing (distinguish observation date and publication date).
-- Peer relative performance (MXN/ZAR and other EM); domestic vs USD/global factors.
+- Direct DI curve and meeting-option pricing still needed; latest reported curve observation 10 Dec.
+- Complete synchronized peer relative performance (MXN/ZAR and other EM); indicative MXN comparison now available.
 - Additional named market voices, current positioning/flows, options signals, carry and valuation.
-- Follow actual fiscal legislative developments; distinguish proposed and enacted measures.
+- Verify fiscal final text, legal promulgation/sanction and effective dates; overnight reporting only for final congressional stages.
 
 PILOT MAINTENANCE RULES
 - Saved research is the starting point, never the endpoint.
