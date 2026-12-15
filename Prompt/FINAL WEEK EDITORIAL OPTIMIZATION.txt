@@ -1,4 +1,4 @@
-# FINAL WEEK — EDITORIAL OPTIMIZATION v1.1
+# FINAL WEEK — EDITORIAL OPTIMIZATION v1.3
 ## FINAL PRE-PUBLICATION COMPRESSION — MACRO FX FEED
 
 ### 1. EXECUTE FINAL EDITORIAL OPTIMIZATION
@@ -31,6 +31,8 @@ Your objective is to make the document significantly more information-dense whil
 Preserve 100% of distinct, material information, not 100% of the original wording.
 
 Remove redundancy, not research.
+
+**ZERO-URL PUBLICATION RULE:** The optimized FINAL WEEK is an analytical archive for AI ingestion, not a source-link archive. Remove all URLs, hyperlinks, URL inventories and local source-reference IDs from the optimized note. Remove bibliographic source attribution and reference inventories as well; retain identities, dates and forecast vintages only when they are part of the economic or policy evidence. Do not convert links into plain-text citations. The original validated FINAL WEEK, retained separately and unchanged, holds the complete source links and verification trail.
 
 Preserve the validated evidence and analytical conclusions without systematically archiving the entire research and verification process.
 
@@ -73,14 +75,14 @@ Preserve exactly, without changing their factual content or established analytic
 - All distinct named economist, strategist and institutional views.
 - All material central-bank policy statements, reaction-function evidence and important quotations.
 - All meaningful dissent, uncertainty and unresolved evidence gaps.
-- Every distinct source URL and its attribution.
+- Material evidence-confidence qualifications and analytically relevant forecast vintages and event dates. Named economists, strategists, policymakers and institutional views remain substantive research; bibliographic source attribution is not a preservation requirement. See Section 5.
 - The final macro regime, policy assessment, scenario hierarchy and FX conclusions.
 
 Do not invent, update or reinterpret data.
 
 Do not introduce a new macro view during this editorial step.
 
-**The original validated FINAL WEEK remains the authoritative source. The optimized version is a derivative intended for publication.**
+**The original validated FINAL WEEK remains the authoritative source, with its complete URLs and verification trail intact. The optimized version is a URL-free derivative intended for publication.**
 
 ---
 
@@ -158,10 +160,10 @@ Preserve all required State Transition and Prior Context material.
 - Repetition of the same economist's argument without additional information.
 - Overlapping paragraphs describing the same mechanism.
 - Numerical narration already fully represented in a table.
-- Redundant source URLs.
+- Delete all source URLs, hyperlinks, source-reference IDs, bibliographic citations and reference inventories under Section 5.
 - Repetition between Economist Layer and HF Take where no distinct analytical point is added.
 
-When several economists share an interpretation, their common argument may be consolidated, but **retain each named source and any difference in reasoning, forecasts or conviction**.
+When several economists share an interpretation, their common argument may be consolidated, but **retain each named professional or institution expressing a distinct view and any difference in reasoning, forecasts or conviction**.
 
 Do not reduce differentiated professional research to generic statements such as "economists were divided".
 
@@ -210,6 +212,7 @@ Compress substantially:
 - Repeated historical policy explanations.
 - Detailed repetition of releases already archived in C.
 - Step-by-step Red Team verification history.
+- Delete all URL lists, hyperlinks, local source IDs and bibliographic attribution; preserve policy evidence and material access limitations only.
 
 **For a quiet central-bank week:**
 
@@ -266,7 +269,7 @@ Preserve all substantive FX research:
 - Forecast vintage and freshness limitations.
 - Distinction between selected institutional forecasts and genuine consensus.
 
-Retain the existing required substructure.
+Retain the analytical substructure, including the distinction between pre-event and post-event forecasts. Delete the contemporaneous source-anchor bibliography and its heading if it serves only as a reference inventory. Retain any unique analytical information from that block in the relevant analytical subsection.
 
 Compress duplicate domestic macro and central-bank explanations already discussed in C and D.
 
@@ -282,45 +285,46 @@ Preserve its existing format and complete decision-relevant conclusions.
 
 This section is already designed for rapid PM consumption and should generally require little compression.
 
-Ensure consistency with the finalized A–H sections.
+Ensure consistency with the finalized A–H sections. Apply the zero-URL rule here as in every other section.
 
 ---
 
-### 5. SOURCE AND REFERENCE CONSOLIDATION
+### 5. REMOVE SOURCE AND BIBLIOGRAPHIC METADATA — MANDATORY ZERO-URL RULE
 
-Source traceability is essential; repeated long URLs are not.
+The full validated, post-Red-Team FINAL WEEK is the research master. It retains all source URLs, citations and verification detail and must remain unchanged and available separately.
 
-Reduce redundant references while preserving every distinct source.
+The optimized FINAL WEEK is an analytical publication copy for GitHub and subsequent MACRO NOTE / TRADING ingestion, not a bibliography. The rule applies throughout A–I, including inline prose, tables, footnotes, source-anchor blocks and central-bank coverage audits.
 
-Where useful, assign WEEK-local source IDs:
+**Remove completely:**
 
-`[S01]`, `[S02]`, `[S03]`, etc.
+- All raw URLs, including http://, https://, www. and other link forms; Markdown/HTML link destinations, autolinks, linked footnotes, platform citations and URL reference definitions.
+- All URL inventories, bibliographies, source-anchor lists, citation-only tables, and bibliographic attribution blocks, including plain-text equivalents. Remove their headings when they serve no analytical purpose. The mandatory A–I headings remain unchanged.
+- All WEEK-local source IDs such as [S01], [S02] and [S12], mapping tables and dangling references. Do not substitute shortened URLs, domain-only links, encoded URLs or new IDs.
+- Bibliographic metadata used only for traceability: article titles, reporting outlets, bylines, publication timestamps, page/table locators and descriptions of where the information was found. Do not convert URLs to plain-text source attributions or recover missing bibliographic details.
+- Repetitive descriptions of source retrieval and validation that add no decision-relevant uncertainty.
 
-Example in the text:
+**Preserve analytical content, not citations:**
+
+- Each distinct professional perspective, data point, quotation, forecast, disagreement and analytical conclusion. Keep the names and institutions of economists, strategists and policymakers where they identify the actual views or policy communications; this is substantive research, not a bibliographic citation requirement.
+- Release identities, official producer identity where analytically relevant, event dates, forecast horizons and vintages, and distinctions between pre-event and post-event forecasts. Do not confuse removal of bibliographic publication dates with removal of economically meaningful chronology.
+- Material evidence limitations, including when a claim rests only on secondary reporting or is incompletely verified, if this affects confidence or interpretation. Condense these without preserving the full verification trail.
+- Move any unique numerical evidence or analytical qualification appearing only in a reference block into the relevant analytical subsection before deleting the block. Do not invent missing information or conduct new research.
+
+Example — before optimization:
 
 Francesco Pesole (ING, 10 Dec) [S12]: broadly unchanged projected rate path, with the first cut expected in Q3 2027.
 
-Full source anchor:
-
 [S12] ING — Francesco Pesole — 10 December 2026 — [complete original URL]
 
-The original complete URL should normally appear once in the relevant existing source-anchor block.
+Example — after optimization:
 
-Subsequent references may use `[S12]`.
+ING / Francesco Pesole: first cut expected in Q3 2027; rate path broadly unchanged.
 
-Rules:
+Retain the 10 December forecast vintage inline if it matters to the point-in-time interpretation; do not retain a separate citation. Do not create a Section J.
 
-- Preserve every unique source URL from the original validated note.
-- Never invent or replace URLs.
-- Never merge separate articles simply because they come from the same institution.
-- Preserve author, institution, date and source-confidence qualifications.
-- Keep source IDs local to the individual WEEK.
-- Do not create a new top-level Section J.
-- Keep source-anchor blocks inside the existing A–I structure.
-- Never alter locked Reuters rows or PM fields to insert source IDs.
-- Ensure all references remain easily traceable and useful when the week is later concatenated with other weeks.
+Do not change any Reuters mechanical row or locked PM field. If a URL or source ID occurs inside an otherwise immutable Reuters row or locked PM field, do not silently modify the locked text or certify a URL-containing publication copy. Flag the conflict in the external audit and mark the optimized file as not ready for publication until explicitly resolved.
 
-Use source IDs selectively. Do not create unnecessary referencing complexity.
+**Final standard: zero URLs, zero hyperlinks, zero local source-reference IDs, no standalone source attribution inventories. Preserve research substance, named professional views and material uncertainty.** The original validated FINAL WEEK provides full source traceability; the optimized version does not need to duplicate it.
 
 ---
 
@@ -350,13 +354,13 @@ Execute the following now, using the existing validated note:
 
 1. Identify the latest complete post-Red-Team FINAL WEEK.
 2. Record original total and section-level character counts.
-3. Identify locked fields, Reuters rows, release blocks, numerical evidence, named voices and source URLs.
+3. Identify locked fields, Reuters rows, release blocks, numerical evidence, named voices, bibliographic material, URLs, hyperlinks and local source IDs. Record the original unique URL count and total URL occurrences.
 4. Identify redundant content, especially in C and D.
 5. Rewrite the entire A–I note editorially, respecting the preservation rules.
-6. Consolidate redundant references.
+6. Remove all URLs, hyperlinks, bibliographic attribution, source inventories and local source IDs throughout A–I under Section 5. Do not reconstruct citation metadata. Retain distinct named professional views and any unique analytical evidence formerly contained in reference blocks.
 7. Compare the optimized document against the original.
 8. Restore any distinct material research accidentally removed.
-9. Verify all structural and analytical preservation requirements.
+9. Verify all structural and analytical preservation requirements and run a final whole-file zero-URL/hyperlink/source-ID scan, including tables and footnotes. Confirm the original validated file remains unchanged.
 10. Export the entire optimized FINAL WEEK as a new UTF-8 TXT file.
 
 Do not return merely a patch, sample sections or summary.
@@ -382,7 +386,9 @@ Before delivering the optimized file, verify:
 - All accepted Red Team corrections incorporated.
 - All material historical comparisons and economic mechanisms retained.
 - All unresolved material contradictions and source limitations retained.
-- Every distinct source URL preserved.
+- All material evidence-confidence qualifications, analytically relevant forecast vintages and distinct named professional views retained; bibliographic attribution is not required.
+- Zero URLs, hyperlinks, URL reference definitions, standalone source inventories, bibliographic citation lists, local source IDs or dangling references in the optimized note. Check the entire file programmatically where possible; inspect Markdown/HTML link syntax and bare web addresses, not just http/https strings.
+- Original full validated FINAL WEEK retained separately, unchanged, with all original URLs intact.
 - No change to scoreboard signs.
 - No change to Section F ranking.
 - No change to the final macro regime, policy assessment or FX conclusions.
@@ -391,7 +397,7 @@ Before delivering the optimized file, verify:
 
 **Do not claim successful preservation if any mandatory check has failed or cannot be verified.**
 
-If uncertain whether a passage contains distinct material information, retain it.
+If uncertain whether a passage contains distinct material information, retain its substantive content, not its bibliographic attribution, URL or link metadata. If any mandatory check fails, including the zero-URL check, report the failure and do not label the output ready for publication.
 
 ---
 
@@ -421,7 +427,9 @@ Also report:
 - Number of release blocks preserved.
 - Number of locked PM fields preserved.
 - Number of distinct professional voices preserved.
-- Number of unique URLs retained.
+- Number of unique URLs in the original and optimized files (optimized target: 0).
+- Total URL occurrences removed and any remaining hyperlink or local source-ID count (optimized target: 0).
+- Confirmation that bibliographic source inventories have been removed, distinct named professional views preserved, and the original validated file is unchanged with full source traceability.
 - Main sources of editorial reduction.
 - Any important preservation uncertainty or failed audit check.
 
@@ -439,9 +447,9 @@ Generate one complete, downloadable UTF-8 TXT file:
 
 Adapt the version suffix to the actual latest validated input where necessary.
 
-This is the **FINAL EDITORIAL VERSION intended for GitHub publication** and subsequent MACRO NOTE / TRADING ingestion.
+This is the **FINAL EDITORIAL VERSION intended for GitHub publication** and subsequent MACRO NOTE / TRADING ingestion. It must be URL-free, hyperlink-free and free of local source-reference IDs and standalone bibliographic attribution blocks before being marked ready for publication.
 
-The original full validated FINAL WEEK must remain available separately for research traceability and recovery.
+The original full validated FINAL WEEK must remain available separately, unchanged, with its full URL inventory and source traceability for research recovery.
 
 **Do not publish to GitHub yet.** The application or user will handle publication after confirming that the optimized output passed the preservation audit.
 
@@ -449,4 +457,4 @@ Do not restart the EOW process. Do not repeat the Red Teams. Do not conduct new 
 
 **EXECUTE THE FINAL EDITORIAL OPTIMIZATION NOW on the latest validated A–I note in this conversation.**
 
---- END — FINAL WEEK EDITORIAL OPTIMIZATION v1.1 ---
+--- END — FINAL WEEK EDITORIAL OPTIMIZATION v1.3 ---
