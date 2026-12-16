@@ -1,694 +1,393 @@
 <<CNH_TRADING_BEGIN>>
-CNH — MACRO TRADING DESK v2.0
-STATUS: FINALIZED — 16 DECEMBER 2026 | 08:06 CET | independent Red Team adjudication; intraday cutoff retained 07:49 CET
-Initialization: 9 December 2026 | Previous analytical update: 16 December (earlier Paris morning refresh; preceding distinct daily baseline 11 December 09:41 CET)
-Latest completed FX observation: 15 December 2026, daily USD/CNH series.
-Latest intraday evidence: 16 December, Asian trading; Reuters-attributed offshore extreme 6.7160 and onshore 6.7097 at 02:49 GMT / 03:49 CET (onshore extreme 6.7110); publication 06:31 CET. Excluded inconsistent 07:19 vendor midpoint; no executable live quote established. Official fixing, SHIBOR and Asian equity midday data independently dated.
-Research window: macro 1 November–16 December; targeted additional research 12–16 December (Scout cutoff 07:35 CET 16 Dec), older recovery 9–11 Dec and 16 Nov–11 Dec; Owner validation 16 Dec (including final Red Team checks; historical source recovery, not a new spot refresh); five completed FX sessions 9–15 December; institutional forecasts latest verified vintages, incremental searches 16 December; forward catalysts 16–23 December and subsequent key dates.
-Quotation: higher USD/CNH (USD/CNY) = weaker CNH (CNY). Onshore and offshore prices/forecasts are distinguished. Stars: **** regime/major catalyst; *** important; ** secondary; * context.
-Limitations: offshore daily vendor cutoff unspecified; intraday quote is indicative, not executable; no current verified meeting-dated China derivatives pricing, synchronized full cross-asset panel or fresh London-close forwards after 10 December; institutional research includes readable secondary reporting and explicitly segregated gaps.
-Delivery: complete finalized replacement for automation; GitHub not written or post-write verified by the Owner. Permanent archives unchanged by this workflow.
+CNH — MACRO TRADING DESK v2.2
+STATUS: FINALIZED — editorial reconstruction, 16 December 2026.
+Initialization: 9 Dec 2026 | Last analytical update: 16 Dec 08:06 CET | Intraday evidence cutoff: 07:49 CET (unchanged).
+Latest completed offshore FX session: 15 Dec. Higher USD/CNH or USD/CNY = weaker RMB; offshore, onshore and fixing conventions are distinct.
+Research windows: domestic macro 1 Nov–16 Dec; B1 rolling 28 dates 19 Nov–16 Dec; five completed sessions 9–15 Dec; institutional forecasts latest verified vintages. No new research or intraday price refresh was performed in this editorial reconstruction.
+Limitations: offshore daily vendor cutoff unspecified; no executable intraday quote, verified current China derivatives policy path or fresh matched forward. Relevance: **** regime/major catalyst; *** important; ** secondary; * context.
 
 PM FLASH
-• Regime: externally cushioned, technology-heavy slowdown with deep private capital-spending retrenchment and impaired credit transmission. November retail and industrial misses share a large automotive drag; non-auto retail improved, so do not count these as independent broad demand shocks. Structural scenario retained conditionally; a Q4 growth undershoot alongside further external deterioration would challenge it.
-• 14 DEC — CREDIT — ****: new loans RMB220bn vs 145bn expected, but household loans contracted RMB340bn (vs −206.3bn Nov 2025); stock TSF growth slowed to 7.0% and M1 to 4.2%. This is a disappointing composition despite the headline beat.
-• 15 DEC — ACTIVITY — ****: industrial output +4.6% y/y, retail +0.5%, Jan–Nov FAI −8.9%, all below consensus. Private FAI −12.1%, property −22.1%; indicative standalone November FAI near −16% y/y under a stated base-weight assumption; high-tech output +18.3%. Housing remains bifurcated. SAFE November bank FX settlement surplus $53.2bn and cross-border receipts surplus $88.9bn provide countervailing support, without proving current-day flows.
-• PBoC: overnight reverse-repo policy rate 1.25%, 1Y/5Y LPR 3.00/3.50%. CEWC and PBoC implementation guidance preserve easing optionality. The weak 14–15 Dec domestic data reinforce the case for eventual targeted easing but do not establish an imminent rate cut. Net liquidity support of RMB162.5bn including six-month outright operations (+262.5bn excluding them) on 15 Dec followed by RMB128bn net overnight withdrawal on 16 Dec; SHIBOR barely changed. This is liquidity management rather than a rate change, and FX fixing is a separate instrument.
-• Market: USD/CNH 6.7065 on 15 Dec, +0.12% on session, +0.47% over the five completed vendor sessions (CNH ~−0.47% inverse). 16 Dec Reuters offshore extreme 6.7160 (weakest since 2 Oct), onshore extreme 6.7110 and 6.7097 at 03:49 CET; DXY above 106 intraday. The 9–14 Dec episode was principally global USD strength: 10 Dec US CPI and a US-hours AI-financing/risk-off equity selloff amplified the dollar after the initial post-Fed reversal. Offshore RMB weakened much less than DXY; the basket remained firm. 15–16 Dec domestic misses added idiosyncratic pressure. The stable fixing now lies on the stronger side of onshore spot, while still weaker than the Reuters model: the marginal FX reaction function, not an automatic depreciation signal, is the key debate. Strong external settlements remain a buffer but conversion is two-way. The US has indicated a truce extension, without binding length or terms; short-roll and chip-access risks remain.
-• Sell-side: 9 Dec Reuters nine-house RMB forecast median 6.45 end-2027, range 6.25–6.90 (pre-Fed/pre-activity vintage; table does not explicitly identify onshore/offshore instruments). Eight of nine targets imply nominal RMB appreciation from spot; against a stale indicative one-year forward hurdle ~6.50, four are materially more bullish, four near the hurdle and one materially less bullish. No executable return consensus. SocGen 6.90 remains the bearish dissent; Standard Chartered WM offshore 12m 6.52 is around the simplified funding hurdle, not a positive excess-return call. GS/DB 6.50 and OCBC 6.53 are Q2 2027, UBS/BofA 6.60 end-2026. CICC expects ~3% RMB gains in 2027 from 6.60 end-2026; November options show downside hedging demand. BNP WM cross-rate table and older SocGen outlook preserved. No new post-11-Dec core numeric FX revision. MUFG Lloyd Chan and DBS independently attributed after activity misses; bearish Wells Fargo/TD commentary recovered. Exact China swap levels and comparable implied cut path remain missing.
-• Near-term focus: US retail sales today, ECB 17 Dec, BoJ 18 Dec, LPR 21 Dec, Vanke bondholder process 21–23 Dec, US PCE/GDP 23 Dec, daily CNY fixing and January truce terms. The 16 Dec China–US dinner readout suggests engagement, not a finalized tariff or semiconductor agreement.
+• Externally cushioned, technology-heavy slowdown: 15 Dec activity misses and 14 Dec weak household credit reinforce private investment retrenchment. Autos explain part of the retail/industrial weakness; non-auto retail improved. November external settlements provide a genuine offset.
+• PBoC: overnight reverse-repo rate 1.25%; LPR 3.00%/3.50%. Weak private demand increases easing optionality, not certainty of an imminent cut. Key disagreement: price cuts vs incremental liquidity tools. Stable fixing now lies on the stronger side of onshore spot even though it remains weaker than the Reuters model.
+• FX: USD/CNH 6.7065 (+0.12% on 15 Dec; +0.47% over five sessions); Asian extreme 6.7160 on 16 Dec. Global USD strength/risk aversion dominated 9–14 Dec; domestic weakness added pressure 15–16 Dec. RMB remains relatively resilient in basket terms.
+• Sell-side: 9 Dec Reuters nine-house median end-2027 6.45, range 6.25–6.90; eight of nine imply nominal appreciation, but only four materially exceed an illustrative ~6.50 forward hurdle. No verified post-11-Dec core numeric China FX revision. SocGen remains the principal bearish dissent; MUFG/DBS highlight weak domestic demand.
+• Watch US retail sales today (as of morning cutoff), ECB 17 Dec, BoJ 18 Dec, LPR/Vanke 21 Dec, US PCE/GDP 23 Dec, daily fixing and the duration/conditions of any US–China truce extension.
 
 A. RESEARCH BASELINE & FRESHNESS
 Repository: jeangaga/mon-mini-chat-bot | main | notes/
-MACRO: CNH_MACRO_NOTE.txt, SHA b1d8154b3e85d2e272863730e9ebdd0f027565a2. Latest structural research reference 28 November, rolling evidence 1–28 November, public update 4 December; latest targeted research principally 15–28 November. Unchanged vs preceding trading state, rechecked in this same-morning refresh.
-WEEK: CNH_WEEK.txt, SHA 4a8f266f6c78bb1762ade5889615a1efeb666f64 (previous bd6a5b0c8640d4e19562b6e9e8eff916ba09dfa5). Unchanged since earlier 16 Dec refresh; updated relative to 11 Dec. Opening/latest complete marked block 6–12 December (lines 1–1056), then 29 November–5 December; older marked research used selectively for continuity. New block includes reserves, Politburo, trade, CPI/PPI, CEWC, PBoC, MoF, professional research and FX consensus. Prior trading catch-up covering these releases is now compressed into B/C rather than repeated. Independent daily market tape and institutional distinctions retained.
-Previous TRADING: CNH_TRADING.txt, main branch SHA a4b8c91e34b0e5c83e43b93b336239c1774f7714; 16 December Paris morning, v2.0. Retrieved opening lines and verified the complete locally retained earlier file against that exact Git blob SHA; the automation published the previous refresh. Prior 11 December v1.0 historical SHA a34df33689978559b1d7e1de867f67d3e9e8dff8. Immediate pre-Scout local draft delivered 16 Dec 07:35 CET, Git blob hash 214a52ca6e6a4a7e007907200fcc296bc646385f (local hash, not evidence of publication). This update is incremental, not a restart. No change to permanent archives. New evidence principally enhanced intraday observations, OMO maturities, market context, older institutional documentation and US PPI composition; no new material domestic statistical release since the earlier refresh was verified. Additional research recovers older missing forecasts, contemporary professional coverage, options activity and exact property-credit schedules. No structural reset. Scout claims independently adjudicated below; source dates and original forecast horizons retained. Immediate pre-Red-Team complete local draft 16 Dec 07:49 CET, Git blob hash 907a5a228ba41d6e59dab543d5eb3de95b83bc30 (local hash, not evidence of publication). Final pass checks historical data and interpretations without restarting the refresh or re-querying GitHub; permanent SHA references carried from the verified earlier refresh.
+MACRO: CNH_MACRO_NOTE.txt | SHA b1d8154b3e85d2e272863730e9ebdd0f027565a2 | structural cutoff 28 Nov; public update 4 Dec.
+WEEK: CNH_WEEK.txt | SHA 4a8f266f6c78bb1762ade5889615a1efeb666f64 | latest marked block 6–12 Dec (lines 1–1056), preceding 29 Nov–5 Dec. Unchanged since 16 Dec morning refresh; trade, prices, CEWC, reserves and associated research incorporated.
+Previous TRADING: CNH_TRADING.txt | SHA 793df99545e1ef47243b04df038e8f01ae861658 | v2.0 finalized 16 Dec 08:06 CET, Red Team adjudicated. User-supplied source verified identical to repository text after line-ending normalization. Editorial reconstruction preserves verified evidence, actual coverage cutoffs and material qualifications, not raw process history. Prior permanent SHAs carried from validated baseline; permanent files unchanged.
 
-Independent coverage ledger (research search: 16 December unless stated):
-Stream | saved baseline | latest evidence / search outcome
-Domestic macro | WEEK 12 Dec | 14 Dec credit/TSF, 15 Dec NBS activity, property and SAFE; official publications and professional reporting checked; latest Nov profits still scheduled.
-Central bank | WEEK 11 Dec collective meeting | 14–16 Dec OMO, 16 Dec net overnight withdrawal, fixing and funding benchmarks; earlier same-day roster audit retained; no verified new personal signal.
-Fiscal/political/trade | WEEK 12 Dec | consumption-tax implementation documents 14 Dec; CSRC 14 Dec publication; China–US dinner on 15 Dec and MFA 16 Dec release; Vanke disclosures and subsequent process. US intention to extend verified 10 Dec and short-extension preference 15 Dec; no binding extension, terms or length verified.
-FX prices | earlier 16 Dec TRADING | six consistent daily observations 8–15 Dec unchanged; 16 Dec Reuters-attributed onshore 03:49 CET quote and offshore extreme validated; 07:19 internally inconsistent vendor reference superseded for the main tape; separately identified onshore night-session observation retained. Independent NY-late series 14–15 Dec recovered, not spliced; six onshore 16:30 closes 8–15 Dec separately validated from Xinhua. Prior competing NY bid series quarantined.
-Rates | earlier 16 Dec TRADING | ChinaBond and US par yields 15 Dec; active CGB issue quote 15 Dec, SHIBOR 16 Dec; 11 Dec Bloomberg report of 1Y IRS historical low, numeric level still unavailable; 10 Dec offshore HIBOR recovered.
-Cross-assets/peers | earlier 16 Dec TRADING | DXY daily close series and US par rates through 15/early 16 Dec; 10 Dec US equity risk-off shock independently retrieved; newly verified mainland/HK equities and CGB futures midday 16 Dec; incomplete comparable five-session equity/commodity/Asian FX close panel.
-Market commentary | 11 Dec | individual dates 9–15 Dec and 16 Asian headlines; independently recovered 10 Dec Nanhua commentary (overnight dollar retreat), 11 Dec UOB tactical and 14 Dec OCBC named desk analysis; 16 Dec Reuters/Business Recorder full text confirms Lloyd Chan (MUFG) and DBS economists, correcting prior relay attribution. US 10 Dec CPI/risk-off tape and 14 Dec Wells Fargo/TD bearish commentary recovered.
-Institutional research | earlier 16 Dec TRADING | second individual eight-bank sweep 16 Dec, including targeted English and Chinese queries; BNP WM December cross-rate table newly discovered with November reference dates; no new verified numerical FX revision. Additional Scout eight-bank searches 16 Dec, Owner rechecked exact Reuters table columns, older SocGen/CICC and new professional reporting; earlier forecasts retained.
-Economist forecasts | WEEK/pre-Fed | 14 Dec policy comparisons enriched with instruments, 2027 GDP/CPI dispersion and fiscal definitions; 15–16 Dec activity analysis; no new dated post-release survey.
-FX strategist forecasts | 9 Dec survey + prior 16 Dec note | core forecasts retained; Standard Chartered WM 11 Dec verified; BNP WM cross-pair EUR/CNY targets recorded separately; CICC 9 Dec outlook and SocGen 16 Nov outlook recovered; Reuters intermediate horizons resolved; team/horizon distinctions preserved.
-Market-implied policy | prior note / 11 Dec | dated US January futures 16 Dec; China IRS numerical gaps, no pure PBoC path asserted.
-Positioning/flows | WEEK | SAFE November data published 15 Dec; Bloomberg 7 Dec historical November option turnover/risk-reversal evidence recovered; current Dec readings still missing.
-Carry/valuation | prior proxies | 10 Dec USD/CNH London-close swap points and CNH HIBOR dated; fresh matched executable forward unavailable. CICC valuation framework and dated CFETS basket evidence expanded; exact REER number not independently established.
-Catalysts | prior note | official releases/calendars and relevant scheduling searched 16 Dec; tentative dates labeled.
-
-Completeness audit: November credit, TSF, industrial production, retail, FAI, unemployment, property prices/development and SAFE settlement verified and integrated. Trade, price indices, December CEWC and reserves already in permanent block; material details retained in compressed form. November industrial profits and December PMI not yet released. PBoC / official institutional communications searched including current-policy-member candidates. Fiscal/tax, securities regulator, trade and property-risk developments reviewed. Non-material minor publications not reconstructed. Supplemental same-morning search for 16 Dec macro/fiscal/official news found no additional verified material release changing the structural assessment; property-breadth evidence added with the original 15 Dec reference and source. No need to rerun previously completed individual speaker audit within minutes; targeted 16 Dec official-current-event search performed. Remaining gaps explicitly tracked in G.
-
-Additional research audit: primary HKEX and SZSE issuer notices, CFETS/SAFE, HKMA, readable Reuters-attributed reports, Bloomberg reprint, 14 Dec professional multi-bank compilation, CICC published research distribution and SocGen professional relay checked. Primary 12–16 Dec; older recovery 9–11 Dec and 16 Nov–11 Dec separately classified. No direct member communication new after 11 Dec established. Corrections: Reuters table blanks determine horizons; Vanke MTN004 RMB1.1988bn, not RMB11.988bn; Morgan Stanley 11→10.5% is broad fiscal deficit/GDP, not RRR. Unverified leads remain in E5/G.
+Independent coverage ledger (last underlying research/search 16 Dec):
+Stream | Latest underlying evidence / coverage
+Domestic macro | WEEK through 12 Dec; catch-up credit 14 Dec, activity/property/SAFE 15 Dec; November profits not yet released.
+Central bank | 11 Dec collective guidance; 14–16 Dec operations, fixing, SHIBOR; individually targeted roster (Q3 last verified); no new verified personal policy signal after 11 Dec.
+Fiscal/political/trade | 14 Dec tax/CSRC, 15 Dec dinner / 16 Dec MFA publication, Vanke issuer notices, conditional truce extension reporting.
+FX market | six comparable vendor observations 8–15 Dec; 16 Dec Reuters Asian spot/extremes; separately validated onshore series and late-NY offshore checks.
+Rates & cross-assets | ChinaBond/US par 15 Dec; SHIBOR and Asian equity midday 16 Dec; limited synchronized peers, funding and derivatives.
+Market commentary | verified five-session individual searches; 16 Dec Reuters MUFG/DBS attribution; 10 Dec US CPI/equity shock; 14 Dec Wells Fargo/TD.
+Institutional research | 8/8 core banks individually searched; latest verified targets retained, supplementary voices/WM cross-pairs recovered. No verified new China numeric core FX revision.
+Economist / policy expectations | latest 14–16 Dec reporting; original vintages vary; no independently verified new post-data survey. Fed futures 16 Dec; China IRS numeric gap.
+Positioning / flows | SAFE November release 15 Dec; Bloomberg 7 Dec historical November option turnover/skew, not current speculative positions.
+Carry / valuation | 10 Dec offshore points/HIBOR; dated official CFETS basket. No live matched forward or verified REER model.
+Catalysts | scheduled and tentative future events audited 16 Dec at morning cutoff.
+Completeness: material releases, official communications, fiscal/trade/property developments, market tape and institutional sweep checked in original refresh, Scout and Red Team. Remaining high-impact evidence gaps are in G. The prior 11 Dec state and new WEEK overlap have been reconciled; no permanent research change or new completeness claim is made by this editorial rewrite.
 
 B. MACRO SCENARIO & ROLLING IMPULSE
-Structural scenario (3–6 months)
-Growth remains a managed, uneven expansion rather than a self-sustaining domestic reflation. Q3 GDP +4.5% y/y, +1.2% q/q vs Q2 +4.3%/+0.9%; export and high-tech manufacturing support aggregate growth, but households, traditional industrial sectors, property and private investment are weak. Export competitiveness is a real FX buffer but is increasingly concentrated in AI/electronics and vulnerable to supply-chain normalization and trade barriers. Domestic income/employment confidence and property wealth effects constrain consumption. Inflation at consumer level remains low; producer inflation reflects upstream and tech dynamics rather than broad pricing power. Fiscal policy is increasingly active but government financing and refinancing cannot be treated as private credit expansion. Monetary policy is accommodative yet transmission is impaired, with bank NIM, exchange-rate management, credit risk and borrowers' willingness to borrow all relevant. External surplus and corporate conversion support the currency, but relative rates and explicit PBoC anti-one-way-move management limit the appreciation path.
-
-Rolling state transition (1 November–16 December)
-October weakness → November PMI stabilization without expansion in official manufacturing → large nominal tech export and import surge → CPI softness and divergent producer prices → CEWC commitment to demand support without a quantified new fiscal impulse → November credit headline rebound with weak household/TSF composition → November activity misses and an enlarged private capex contraction. No broad domestic turn. External settlement data confirm a meaningful independent FX buffer. The previous managed-appreciation thesis is now more explicitly conditional on the global dollar and PBoC's tolerance; short-term appreciation momentum has reversed, not necessarily the medium-term current-account premise.
-
-Macro scoreboard | level | recent direction | signal
-Growth | moderate, uneven | softer November | negative domestic impulse
-Manufacturing | output growing | decelerating, high-tech strong | divergent
-Consumption | weak | headline miss, ex-auto improvement; auto front-loading drag | mixed/weak
-Property | deep contraction | investment/new development weaker, localized prices stabilize | negative
-Labor | 5.1% urban survey rate | stable headline, weak survey employment | mixed/weak
-Inflation | low CPI/core, positive PPI | soft consumer, upstream inflation cooling | asymmetric
-Credit | positive aggregate stock growth | loans rebound; household deleveraging and TSF growth slow | weak transmission
-Fiscal | supportive stance | more implementation guidance, limited fresh quantification | conditional positive
-External | major surplus and settlements | strong but concentrated exports | CNH support
-Policy/trade | easing optionality, trade truce | talks ongoing, risk unresolved | mixed
-
-Major domestic release and event tape (reverse chronological; permanent-research events compressed)
-
-16 DEC — CHINA–US DINNER READOUT — ****
-CATCH-UP — AFTER ARCHIVE CUTOFF. China MFA published 16 Dec 12:41 Beijing (05:41 CET) its account of the 15 Dec Florida G20-related leaders' engagement. Discussed expanding cooperation including chips; US willingness to expand exports reported by China. No binding extension of the tariff truce, specific export-license decision or tariff schedule verified. President Trump stated on 10 Dec an intention to extend the truce without a specified duration. Reuters 15 Dec reported USTR Jamieson Greer favors a short extension tied to rare-earth commitments. Chinese readout gives no binding extension; Owner base case is renewal, with duration/conditions still materially unresolved rather than binary expiry as the most likely outcome.
-Macro read-through: tail risk improved with continued communication; medium-term export outlook still conditional on trade restrictions. Distinguish Chinese official account from an agreed bilateral implementation instrument.
-Source: https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml
-https://www.reuters.com/world/china/us-trade-chief-eyes-short-term-china-truce-extension-ahead-trump-xi-dinner-2026-12-15/
-https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/
+B1. KEY MACRO RELEASES — LAST FOUR WEEKS
 
 15 DEC — NOVEMBER HARD ACTIVITY — ****
-CATCH-UP — AFTER ARCHIVE CUTOFF; release 15 Dec (approximately 03:00 CET).
-Industrial production y/y: 4.6% | 5.0% Reuters | 4.8% Oct | no revision identified.
-Retail sales y/y: 0.5% | 0.7% Reuters poll (ING cites 0.8% market / 1.2% house) | 0.4% | no revision identified.
-FAI Jan–Nov y/y: −8.9% | −8.3% | −8.1% Jan–Oct | no revision identified.
-Urban survey unemployment: 5.1% | not verified | 5.1%.
-Composition: industrial +0.31% m/m; high-tech +18.3% y/y (17.6% Oct), equipment +10.2%, private industrial +2.5%; services production +4.3%. Retail ex autos +2.8% vs +2.5% Oct, cars −20.5%, jewelry −11.1%, furniture −2.7%, construction/decor materials −6.2%; Jan–Nov services retail +4.9%, goods +0.8%, overall retail +1.0%. FAI private −12.1%, public −4.9%, infrastructure −6.0%, manufacturing −3.7%, real estate −22.1%, ex-real-estate FAI −6.0%; high-tech investment +3.6%. Broad capital spending deterioration despite certain advanced industries. Automobile production −12.7% y/y, sedan output −24.9%, new-energy vehicles +12.2%; only 231 of 626 tracked industrial products increased (NBS). Autos are the largest retail drag and a shared industrial/retail factor, consistent with prior purchase front-loading. Official FAI November seasonally adjusted m/m −0.57%. Owner approximate standalone November y/y (NOT official release): with November 10% of the prior-year Jan–Nov base and comparable definitions, g_Nov ≈ g_JanOct + (g_JanNov − g_JanOct)/0.10. Total −16.1%, private −18.4%, property −26.6%. If prior-year November weight is 8–12%, illustrative ranges total −18.1% to −14.8%, private −20.2% to −17.2%, property −27.9% to −25.8%; sector base shares can differ, and official revision/comparable-base conventions limit precision. The independent investment signal is more severe than cumulative figures alone suggest.
-Commentary: Lynn Song (ING, 15 Dec) highlights weak confidence and need to revive private investment; Nguyen Hoang Nam (Capital Economics, Reuters 15 Dec) points to risk of external AI-related support easing in 2027.
-Macro read-through: the industrial and retail misses partly share an auto-related timing/base factor, not three independent shocks. Ex-auto retail acceleration and strong high-tech output qualify a blanket consumption/output deterioration claim. Investment and household credit nevertheless show deep private retrenchment; services, employment and housing breadth do not establish broad reflation. The private-investment fall is a stronger medium-term warning than the small retail acceleration.
-Source: https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html
-https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/
-https://think.ing.com/articles/china-november-data/
-https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261215_1966083.html
-
-15 DEC — NOVEMBER PROPERTY PRICES & DEVELOPMENT — ***
-CATCH-UP — AFTER ARCHIVE CUTOFF. Tier-1 new-home prices +0.1% m/m vs flat Oct; resale −0.2% vs +0.2%. Tier-2/3 new −0.1%/−0.2%, resale −0.3% each. Tier-1 new/resale +0.4%/+0.5% y/y; tier-2 new/resale −1.8%/−3.8%, tier-3 −3.4%/−4.7%. Shanghai new +0.4% m/m and +3.1% y/y, resale +0.3% m/m and +3.3% y/y. Beijing new/resale −0.2%/−0.4% m/m. Thirteen cities saw new-home monthly price rises (one fewer than October), and only four saw resale rises (three fewer); secondary 16 Dec bond-market briefing reports both, confirming deterioration in breadth despite the tier-1 annual turn. NBS original 70-city table and its 15 Dec commentary are the primary data reference; original date retained.
-Jan–Nov development: investment −22.1%, new commercial floor area sold −14.6%, sales value −14.7%, starts −24.8%, completions −27.7%. Signed resale floor area +11.7% does not mean national price stabilization.
-Read-through: improving transaction volumes or a limited tier-1 pocket cannot establish a housing floor. Distinguish market clearing via price discounts from household wealth recovery; developer stress remains a drag on private demand.
-Source: https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966078.html
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html
-https://m.nbd.com.cn/articles/2026-12-15/4679090.html
-https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966077.html
-https://finance.eastmoney.com/a/202612163956538089.html
+Indicator | Actual | Consensus | Prior
+Industrial production y/y | +4.6% | +5.0% | +4.8%
+Retail sales y/y | +0.5% | +0.7% Reuters | +0.4%
+FAI Jan–Nov y/y | −8.9% | −8.3% | −8.1% Jan–Oct
+Urban surveyed unemployment | 5.1% | n/v | 5.1%
+High-tech production +18.3%, auto production −12.7%, car retail −20.5%; ex-auto retail +2.8% vs +2.5% October. Private FAI −12.1%, property −22.1%, infrastructure −6.0%, manufacturing −3.7%, ex-property FAI −6.0%; official monthly FAI −0.57% m/m.
+Read-through: autos are a shared industrial and retail drag, not two independent aggregate shocks. Private investment deterioration is more concerning for underlying growth. Lynn Song (ING) stresses confidence/private capex; Nguyen Hoang Nam (Capital Economics) flags potential fading of external AI support in 2027. Source: NBS, Reuters, ING 15 Dec.
 
 15 DEC — SAFE NOVEMBER BANK FX SETTLEMENT & CROSS-BORDER PAYMENTS — ****
-CATCH-UP — AFTER ARCHIVE CUTOFF; underlying observation November, published 15 Dec. Settlement $288.1bn; sales $234.9bn; net +$53.2bn vs roughly +$55bn October. Cross-border receipts $873.8bn vs payments $784.9bn, net +$88.9bn. Jan–Nov cumulative settlement $2,935.9bn vs sales $2,433.6bn, net +$502.3bn. Deputy SAFE head Li Bin reports settlement ratio 63.1% (flat), FX purchase ratio 61.1% (+2pp), total cross-border activity $1.66tn (+14% m/m); some recovery in foreign net purchases of equities/bonds without quantified sizes.
-Read-through: genuine external/settlement buffer, not simply extrapolation from merchandise trade. Settlement surplus remained large but did not accelerate m/m; the stronger purchase ratio is a counterpoint. Measures include multiple types of flows; they are not exchange intervention, pure export conversion, daily transactions or proof of a December acceleration.
-Source: https://www.safe.gov.cn/safe/2026/1215/28253.html
-https://www.safe.gov.cn/safe/2026/1215/28252.html
+FX settlement $288.1bn, sales $234.9bn, net +$53.2bn (prior ~+$55bn); cross-border receipts less payments +$88.9bn; Jan–Nov cumulative settlement surplus +$502.3bn. Consensus not verified. SAFE's Li Bin: settlement ratio 63.1% unchanged; FX purchase ratio 61.1%, +2pp.
+Read-through: a substantial actual FX buffer, independently of trade data, but no acceleration in net settlement m/m. These are aggregate monthly transactions, not pure export conversion, December flows or proof of intervention. Source: SAFE 15 Dec.
 
 14 DEC — NOVEMBER MONEY, CREDIT & TSF — ****
-CATCH-UP — AFTER ARCHIVE CUTOFF.
-New RMB loans: +220bn | +145bn Reuters | −100bn October | +390bn Nov 2025.
-TSF flow: +1.60tn | +1.925tn | +1.15tn October | +2.49tn Nov 2025.
-M2: +7.1% | 7.0% | 7.1%. M1 +4.2% vs 4.4%; outstanding bank loans +4.6% vs 4.7%; TSF stock +7.0% vs 7.2%.
-Household loans −340bn vs −430bn Oct and −206.3bn Nov 2025 (−133.7bn deeper y/y in absolute flow; Oct comparison alone understates weakness); corporate +410bn vs −160bn. Jan–Nov loans +11.64tn vs +15.36tn last year (−24.2%); TSF +30.21tn, 3.18tn less than year-ago aggregate; net government bonds 12.78tn, corporate bonds 3.07tn. TSF RMB loans to real economy stock +4.5%, government financing +14.3% vs +14.4%.
-Commentary: ANZ economist Zhaopeng Xing highlights weak household borrowing and discusses the possible role of nonbank lending (equity-market support is an interpretation, not observed allocation). Capital Economics expects 20bp policy easing in each of 2027 and 2028.
-Macro read-through: loan flow beat does not reverse deterioration in aggregate financing or credit demand. Government financing and some corporate rebound coexist with household deleveraging. M1 weakness weighs on near-term private spending. Distinguish loan-flow arithmetic from stock growth and nominal liquidity supply.
-Source: https://www.xinhuanet.com/fortune/20261214/02d5779c60e8400aa1fd0c8cde4eb8c9/c.html
-https://m.cnfin.com/yw-lb/zixun/20261214/4508774_1.html
-https://www.reuters.com/markets/asia/chinas-new-yuan-loans-rebound-more-than-expected-policy-support-2026-12-14/
-https://www.caixinglobal.com/2026-12-15/chinas-november-financing-growth-slows-on-credit-risk-concerns-102515689.html
-November 2025 sectoral flow comparison: https://pdf.dfcfw.com/pdf/H3_AP202512131799207561_1.pdf (table row household sector, −2063 hundred-million yuan).
-
-14 DEC — CONSUMPTION TAX REFORM — ***
-Newly verified instrument, signed 13 Dec, published 14 Dec, effective 1 Jan 2027. For covered items including cars, motorcycles, yachts and specified jewelry, levy is shifted toward the retail point under the announced arrangements. Local incentives and revenue allocation matter; this is not a verified general household subsidy or direct near-term demand injection. Actual retail-price and fiscal effects depend on implementation. Auto purchases could be shifted across December/January by the 1 Jan tax-stage change, but incidence and timing incentives are unverified; do not treat as observed demand or predict sign mechanically.
-Source: https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254256/content.html
-https://www.chinatax.gov.cn/chinatax/n810219/n810780/c5254288/content.html
-
-14 DEC — CSRC CEWC IMPLEMENTATION PUBLICATION — **
-Wu Qing presided over the institutional meeting (publication date verified, actual meeting date not independently established). Support market stability including Huijin/backstop arrangements and structural monetary-policy tools, improve IPO/capital-market mechanisms. Evidence of implementation continuity, not a new quantified intervention or personal PBoC voting signal.
-Source: https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml
-
-12 DEC — MINISTRY OF FINANCE IMPLEMENTATION — ***
-Already covered in updated WEEK. Fiscal follow-through on arrears, special-bond use/fund replenishment and year-end hardship support; no quantified incremental broad stimulus package identified. Older domestic analyst estimates (not announced budget): Dongfang Jincheng's Wang Qing sees 2027 headline deficit ratio ~4%, new government debt ~RMB12tn and new policy-based financial tools ~RMB1tn. Guosheng's Xiong Yuan estimates 4% deficit, special local bonds ~RMB4.4tn and ultra-long special CGBs ~RMB1.3tn, total roughly RMB11.9tn. These are indicative continuity scenarios, not a verified net fiscal impulse; timing, refinancing versus spending and carryover matter. Sources: CCTV 8 Dec https://finance.cctv.cn/2026/12/08/ARTIPT1DUWvqq9ExfE8BKGix261208.shtml ; 10 Dec Wang Qing reporting https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsihi5349247.shtml ; Xiong Yuan 11 Dec https://finance.sina.com.cn/cj/2026-12-11/doc-inkctemr3402962.shtml. Government-led financing helps downside containment; need actual fiscal impulse rather than gross issuance.
-
-11 DEC — VANKE BONDHOLDER DECISION — ***
-HKEX disclosure: holders of 22 Vanke MTN004 (RMB1.1988bn outstanding, 3% coupon, due 15 Dec; NOT RMB11.988bn) rejected the proposal for 5% principal repayment plus RMB35.964m interest and extending remainder three years to 15 Dec 2029, but approved 30-working-day grace through 27 Jan 2027 (90.01% vote). Neither default nor repayment established by grace alone. Separate 22 Vanke MTN005 (outstanding RMB2.21802bn, due 28 Dec, 3% coupon): official notice confirms Bank of Communications convenes 21 Dec 10:00 Beijing (03:00 CET); registration date 18 Dec, vote deadline 23 Dec 17:00 Beijing (10:00 CET), final proposals due to be circulated by 16 Dec. Actual final terms/outcome not yet verified. No completed resolution. Housing risk tail remains live even amid targeted support.
-Source: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101721.pdf
-https://www.marketscreener.com/news/china-vanke-seeks-second-extension-on-yuan-note-due-december-28-sources-say-ce7850d8df88f32c
-Official MTN005 notice: https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-08/5949e863-eb87-4c2a-a0e4-5510c319278f.PDF ; https://fangchan.com/news/9/2026-12-08/7535878909569864470.html
-
-9–10 DEC — CENTRAL ECONOMIC WORK CONFERENCE — ****
-Already covered in updated WEEK. Maintains moderately loose monetary policy / more proactive fiscal policy, domestic demand and employment priority, appropriately timed rate/RRR reduction and structural instruments. Third consecutive year of easing language; implementation wording changed, no official numerical GDP target, measures or rate-cut schedule. Prior explicit price-recovery wording changed, but price/growth alignment remains relevant. Policy commitment is meaningful; bank balance sheets and private confidence determine transmission. Domestic fiscal estimates above do not establish a fresh fiscal shock. CEWC emphasizes effectiveness and appropriately scaled support, alongside resolution of hidden local-government debt and exit of financing platforms; avoid counting refinancing as fresh demand.
-Source: https://english.www.gov.cn/news/202612/10/content_WS6b1a97dbc6d00ca5f9a0ed45.html
+Indicator | Actual | Consensus | Prior
+New RMB loans | +RMB220bn | +145bn | −100bn
+TSF flow | +RMB1.60tn | +1.925tn | +1.15tn
+M2 y/y | +7.1% | +7.0% | +7.1%
+M1 y/y | +4.2% | n/v | +4.4%
+TSF stock y/y | +7.0% | n/v | +7.2%
+Household loans −RMB340bn vs −430bn Oct and −206.3bn Nov 2025; corporate +410bn vs −160bn. Bank loans stock +4.6% vs +4.7%; Jan–Nov new loans RMB11.64tn, −24.2% y/y; government bonds continue to comprise a large part of TSF.
+Read-through: loan-flow beat masks weaker broad financing and private credit demand. ANZ's Zhaopeng Xing highlights household weakness/nonbank lending composition; equity-market support remains an interpretation, not verified allocation. Source: PBoC/Xinhua, Reuters, Caixin 14–15 Dec.
 
 9 DEC — NOVEMBER CPI/PPI — ****
-Already covered in updated WEEK.
-CPI y/y +0.6% | +0.6% | +0.7%; m/m −0.2% | −0.2% | flat. Core +0.8% unchanged, services +1.0% vs +0.7%, food −3.7% vs −2.9%. Energy/electronics together account for ~0.93pp of CPI (NBS explanation).
-PPI y/y +5.3% | +5.2% (WEEK) | +5.7%; m/m −0.3% vs +0.7%; input prices +8.4% y/y, +0.4% m/m. Input minus output inflation gap 3.1pp vs 2.2pp; consumer goods PPI −0.4%.
-NBS statistician Dong Lijuan explains composition. Capital Economics' Nguyen Hoang Nam expects PPI deflation to return in 2027; Guosheng's Xiong Yuan forecasts ~0.8% average CPI in 2027, Yuekai's Luo Zhiheng ~1.3% (WEEK research).
-Read-through: upstream inflation is not generalized consumer pricing power. Input-output index gap is a cost-pressure indicator, not directly measured margins; disinflation in household-facing goods continues.
-Source: https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html ; WEEK Section B professional research.
+CPI y/y +0.6% vs +0.6% consensus, +0.7% prior; m/m −0.2% vs −0.2%, prior flat. Core +0.8% unchanged; services +1.0% vs +0.7%; food −3.7%.
+PPI +5.3% y/y vs +5.2% (WEEK), +5.7% prior; m/m −0.3% vs +0.7%. Input prices +8.4% y/y; consumer-goods PPI −0.4%.
+Read-through: upstream price strength masks subdued household pricing power. Input/output inflation gap 3.1pp vs 2.2pp implies cost pressure, not measured margins. Capital Economics' Nguyen Hoang Nam expects PPI deflation to return in 2027. Source: NBS, WEEK.
 
 8 DEC — NOVEMBER INTERNATIONAL TRADE — ****
-Already covered in updated WEEK. USD exports +30.2% y/y | +30.5% | +35.2%; imports +41.8% | poll not consistently established | +41.6%; surplus $117.54bn vs $105.28bn; YTD surplus ~$1.16tn. IC exports November value +122.1% versus count +2.4%; YTD value +112.1% vs count +3.1%. Auto export volume +45% (WEEK); beware non-comparable domestic auto definitions. BNP Paribas economist Jacqueline Rong expects exports to lead in 2027; Capital Economics flags barriers and slowing tailwind.
-Read-through: very strong nominal external buffer, but price/technology mix and intermediate goods explain part of it; not uniform export-volume boom or proof of household demand. The 15 Dec SAFE release separately supports the reality of a settlement buffer.
-Source: https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html ; WEEK.
+USD exports +30.2% y/y vs +30.5% consensus, +35.2% prior; imports +41.8% vs +41.6% prior (consensus not established); surplus $117.54bn vs $105.28bn; YTD surplus ~$1.16tn. IC export value +122.1% y/y versus count +2.4%; YTD value +112.1% vs count +3.1%.
+Read-through: strong nominal external buffer, increasingly sensitive to technology mix/prices and AI demand, not uniform export-volume growth. BNP Paribas's Jacqueline Rong expects exports to lead in 2027; Capital Economics flags barriers and slowing tailwind. Source: GACC/State Council, WEEK 8 Dec.
+n/v = no verified figure; no material revision identified in the retained source.
 
-7 DEC — POLITBURO & FX RESERVES — ***
-Already covered in WEEK. Politburo broadly signaled proactive macro policy and domestic demand support. SAFE November reserves $3.3841tn, down ~$21bn m/m; valuation effects matter. Gold holdings up 0.64m ounces to 78.94m. Reserve-stock change is not a transaction-flow measure.
+B2. STRUCTURAL MACRO SCENARIO
+3–6 months: managed, uneven expansion rather than domestic reflation. Q3 GDP +4.5% y/y, +1.2% q/q vs Q2 +4.3%/+0.9%. Exports and high-tech manufacturing support aggregate growth and external balance; household confidence, property and private capex remain weak. Consumer inflation subdued despite upstream inflation; fiscal/credit expansion is increasingly government-led. Accommodative monetary policy faces impaired transmission, bank margins and credit risk. External surplus and corporate conversion support RMB, but concentrated tech demand, trade access, negative relative rates and PBoC resistance to disorderly one-way appreciation condition the path. Structural framework unchanged; investment/credit impulse worsened.
 
-3 DEC — RATINGDOG SERVICES PMI — ***
-51.4 | consensus not verified | 50.8; composite 52.3. Earlier 1 Dec manufacturing PMI 51.6 vs 52.0 prior. Private survey expansion contrasted with the official PMI. Employment weak; activity improvements are insufficient to establish broad demand normalization. Sources: WEEK 29 Nov–5 Dec and named professional commentary there.
+B3. ROLLING MACRO IMPULSE
+4–6 weeks: October weakness → November PMI stabilization without official manufacturing expansion → large technology-led nominal trade surplus → subdued CPI/strong upstream PPI → CEWC commitment without quantified new fiscal impulse → weak private financing and November investment/activity misses.
 
-30 NOV — NBS NOVEMBER PMI — ***
-Manufacturing 49.4 vs 49.3; output 50.5, new orders 49.4, export orders 48.9, services 49.7, composite 50.0; input/output prices 49.5/46.3. Output holding up despite contracting orders; deflation in survey output prices contrasts with official producer-price aggregate.
-Source: previous WEEK and MACRO.
+Variable | Level / recent direction | Signal
+Growth / output | moderate, November slower despite high-tech strength | negative, bifurcated
+Consumption | weak headline, non-auto improved | mixed; auto timing drag
+Property | investment/start contraction, selected tier-1 firmness | negative
+Labor | 5.1% unemployment stable; weak survey jobs | mixed/weak
+Inflation | subdued CPI/core, positive PPI decelerating | asymmetric
+Credit | aggregate stock growth slows; households deleverage | negative
+Fiscal | supportive implementation; quantified net impulse absent | conditional positive
+External | major surplus and settlements; technology concentration | RMB buffer, vulnerable
 
-27 NOV — OCTOBER INDUSTRIAL PROFITS — ***
-October +20.1% y/y; Jan–Oct +16%, electronics roughly doubled and contributed 9.7pp to aggregate profit growth, accounts receivable +10.5%, inventories +12%. Concentrated profits and working-capital stress qualify regime strength. November profits scheduled 27 Dec, not yet available.
-Source: MACRO / prior WEEK.
+Private surveys: RatingDog services PMI 51.4 (3 Dec) vs 50.8, composite 52.3; manufacturing 51.6 vs 52.0 (1 Dec). Official manufacturing PMI 49.4, orders 49.4, export orders 48.9, services 49.7 (30 Nov): output holding up despite contracting orders.
+Industrial profits (27 Nov): October +20.1% y/y, Jan–Oct +16%; electronics contributed 9.7pp to aggregate growth, but receivables +10.5%, inventories +12%. Concentrated profitability and working-capital stress qualify the rebound.
+Property (15 Dec): Jan–Nov property investment −22.1%, floor area sold −14.6%, starts −24.8%, completions −27.7%. Tier-1 new prices +0.1% m/m, resale −0.2%; tier-2/3 resale −0.3% each. Only 13 cities saw new-home monthly price rises and four resale rises. A Shanghai pocket of firmness and greater resale turnover do not establish national price/wealth recovery. Source: NBS.
+Investment severity: cumulative FAI obscures the standalone November deterioration. Owner illustrative calculation using November as 10% of prior-year comparable Jan–Nov base gives total ~−16.1%, private ~−18.4%, property ~−26.6% y/y; 8–12% base-weight sensitivity for total ~−18.1% to −14.8%. Not official monthly y/y, sector weights/revisions may differ. Official monthly SA fall is −0.57%. Independent investment weakness is more concerning than shared auto weakness.
+CEWC (9–10 Dec) and MoF (12 Dec): active fiscal stance, demand/employment, arrears clearance and special-bond use without quantified new net stimulus; bank transmission/actual expenditure matter. Wang Qing estimates 2027 headline deficit ~4%, debt ~RMB12tn, policy financial tools ~RMB1tn; Xiong Yuan ~4%, local special bonds ~RMB4.4tn and ultra-long special CGBs ~RMB1.3tn. Indicative estimates, not announced fiscal impulse. Jan–Oct spending +1%, local +0.2%, land sales −25.8%. Refinancing ≠ demand.
+14 Dec consumption-tax reform (effective 1 Jan 2027) shifts covered items including cars toward retail levy; incidence/revenue allocation and potential auto purchase timing uncertain, not a household subsidy. CSRC implementation emphasizes market stability, including existing backstops; no new quantified intervention.
+Trade and housing tails: 15 Dec US–China dinner/readout on 16 Dec indicates engagement, not a binding extension/terms. Vanke MTN004 RMB1.1988bn note: principal extension proposal rejected 11 Dec, grace approved through 27 Jan (90.01%); neither default nor repayment established. Subsequent MTN005 RMB2.21802bn due 28 Dec, vote process in F.
 
-MID-NOVEMBER — OCTOBER ACTIVITY & CREDIT — ***
-October IP +4.8% vs September +5.5%, retail +0.4% vs +1.1%, FAI Jan–Oct −8.1% vs −7.2%, private FAI −11.4%, ex-property category weak, real estate −21.6%. Loan contraction and weak household financing; M2 7.1%, M1 4.4%, loans stock 4.7%. Fiscal Jan–Oct spending +1%, local +0.2%, land sale −25.8%, government-fund revenue −13.8%; material refinancing component. These are comparison anchors now updated by the November releases.
+B4. KEY MACRO DEBATES
+**** — Does external demand still offset a deteriorating domestic impulse?
+Trade and SAFE provide separate, substantial evidence of an external cushion, but IC export nominal values vastly outpace unit counts. Private FAI/corporate confidence and household credit are genuinely deteriorating. AI-demand normalization or tighter export access would remove the strongest offset. A Q4 growth undershoot (prior diagnostic below 4% y/y or ~0.5% q/q, not a forecast or mechanical threshold) accompanied by weaker high-tech/export volumes and settlements would challenge the prior mid-4% framework. Conversely broad private investment, household credit, non-auto consumption and property improvement would invalidate domestic retrenchment.
 
-Signal tensions / invalidation
-• Strong trade and tech versus weak domestic activity: external balance supports CNH even if domestic growth disappoints. Resolution requires broad export-volume resilience and sustained settlement surplus; deterioration in AI demand or trade access undermines the offset.
-• Localized property-price improvement versus falling starts/investment: credible national floor requires broader tier and resale improvement plus new-sales and household-credit stabilization, not one city's gain.
-• Lending rebound versus slowing TSF/M1 and household deleveraging: watch household loan flows, private FAI, new orders and fiscal spending execution; broad improvement with private demand would weaken easing thesis.
-• Producer inflation versus subdued CPI/core and weak survey output prices: watch consumer and industrial profit breadth, unit values and credit; cannot infer economy-wide overheating.
-State transition conclusion: retain previous medium-term export-buffered structural scenario, with a more negative investment/credit impulse. No independently verified Q4 GDP tracker. Owner diagnostic (not a forecast): Q4 GDP below 4.0% y/y versus Q3 4.5%, or sequential growth below ~0.5% q/q versus Q3 1.2%, particularly if exports/high-tech output and settlement weaken together, would challenge the externally cushioned mid-4% growth framework; do not discard it on one rounded GDP print alone. Conversely faster-than-Q3 growth with broad private FAI, household credit, non-auto consumption and property improvement would invalidate the domestic-retrenchment thesis. Distinguish an automotive base/timing shock from sustained domestic deterioration.
+*** — Housing stabilization or price-led market clearing?
+Localized tier-1 pricing and resale transactions coexist with poor resale breadth, contracting development and household lending. A convincing floor needs broader resale price stabilization, new sales and credit recovery; Vanke grace alone is not a resolution.
+
+*** — Producer inflation versus subdued nominal demand
+Positive PPI and electronics profits are not generalized pricing power; weak output-price surveys, consumer-goods PPI and receivables suggest margin/transmission pressure. Watch breadth of profit growth, household inflation, M1 and orders rather than headline PPI alone.
 
 C. CENTRAL BANK & POLICY EXPECTATIONS
-Current policy and framework
-PBoC operating target: overnight reverse-repo rate 1.25%, corridor 1.00–1.50%. 1Y LPR 3.00%; 5Y LPR 3.50% (20 November unchanged, 18th consecutive hold, as recorded in baseline). New operating framework since 2 Nov means do not mechanically compare across tenors as identical policy cuts. No vote breakdown or independent member rate projections published in latest decision. Q3 bank NIM 1.41%; demand deposits in relevant interbank arrangements reduced from 1.40% to 1.25% on 1 Dec, theoretical bank saving ~RMB30bn per archived calculations. FX deposit RRR raised 4%→6% effective 15 Nov: FX instrument reduces onshore FX-supply pressure / restrains one-way CNH appreciation, not a domestic monetary tightening signal.
-Reaction function: support nominal activity, consumption/employment, price stability and financial risks while preserving bank transmission and stable FX expectations; quantity and targeted credit tools remain available, but no predetermined sequencing relative to price tools. Weak demand makes stimulus transmission uncertain; FX fixing and FX reserve requirement can be used separately from domestic liquidity. Autumn policy resisted rapid appreciation through weaker-than-model fixes/FX RRR increase; with a firm trade-weighted basket, moderate bilateral RMB depreciation is not yet a binding easing constraint. A sustained weakening basket, disorderly outflows or rising offshore funding stress would raise that constraint. Current spot above a flat fix is a potential marginal depreciation restraint; positive fix-minus-model remains a different signal, see D1. The CEWC supports conditional rate/RRR easing, but neither a near-term cut nor a specific size is announced.
+Policy anchor: O/N reverse repo 1.25% (corridor 1.00–1.50%); 1Y/5Y LPR 3.00%/3.50%, held 20 Nov (18th consecutive hold in baseline). New operating framework since 2 Nov; avoid direct tenor-equivalence comparisons. Q3 bank NIM 1.41%. FX deposit RRR rose 4%→6% on 15 Nov to restrain one-way appreciation, distinct from domestic tightening.
 
-Recent policy / communication tape
-16 DEC — PBoC — OMO & FIXING — ***
-NEWLY VERIFIED DETAIL — Overnight reverse repo RMB53.5bn at 1.25%; RMB181.5bn matured, so net overnight withdrawal RMB128bn. SHIBOR O/N 1.2560% (+0.4bp), 7d 1.2890% (+0.1bp), 14d 1.2900% (flat); 1m 1.3600% (−0.12bp), 1Y 1.4129% (−0.12bp), 16 Dec fixing. Today's net withdrawal follows yesterday’s aggregate term liquidity addition of RMB162.5bn. Funding-rate changes are small; no evidence here of a tightening of the policy rate. CNY midpoint 6.7061 vs Reuters model 6.6960 (+101 pips, weaker CNY than model). Fix remains weaker than the model, gap smaller than 14 Dec; against 03:49 CET onshore spot it is now 36 pips stronger. Do not equate these two comparisons. Not evidence of exact FX intervention sizes.
-Source: https://www.cs.com.cn/yh/04/2026/12/16/detail_2026121610059572.html ; China Financial Information Network maturity report https://www.cnfin.com/kx/detail/20261216/4509643_1.html ; cross-check https://www.dahecube.com/live/909897.html ; full SHIBOR dated secondary table https://finance.stockstar.com/finance/MacroData/shiborlist_1.shtml ; CFETS https://www.chinamoney.org.cn/english/bmkcpr/index.html?tab=2
-
-15 DEC — PBoC — LIQUIDITY OPERATIONS — ***
-Overnight RMB181.5bn, 14-day RMB400bn, and 6-month outright reverse repo RMB500bn (maturities RMB319bn and RMB600bn respectively across operations), aggregate net +162.5bn. SHIBOR overnight 1.252%, 7d 1.288%, 14d 1.290%. Year-end liquidity management and term provision, not rate easing. Today's credit/activity weakness supports future optionality but does not establish motive for each operation.
-Source: https://www.cnfin.com/hg-lb/detail/20261215/4509453_1.html ; official-regional relay of term operations https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c00_32004772.shtml. Source reconciliation: reports that focus only on overnight injection report −RMB137.5bn; including 14-day +400bn yields +262.5bn conventional reverse-repo net; adding net outright 6-month −100bn yields +162.5bn total. Source for narrower convention: https://m.cnfin.com/zs-lb/zixun/20261215/4509277_1.html ; https://m.21jingji.com/article/20261215/herald/94658c922856d704083a33aae8ca2baf.html. Distinguish narrower operation coverage rather than average these numbers.
-
-14 DEC — PBoC — OMO AND CREDIT DATA — ***
-Overnight RMB319bn gross, RMB63bn net. November aggregate TSF deceleration and weak household loans published. No new rate action. Monetary-policy evidence is quantity support paired with impaired credit demand.
-Source: https://www.cnfin.com/hg-lb/detail/20261214/4508438_1.html ; Xinhua / Reuters credit sources in B.
-
-14 DEC — WU QING / CSRC — CEWC IMPLEMENTATION — **
-Institutional securities-regulator publication, not a personal rate stance. Financial stability/backstop support remains relevant to transmission. See B.
-
-12 DEC — MOF — FISCAL FOLLOW-THROUGH — ***
-Already incorporated in WEEK; implementation complement rather than PBoC policy decision.
+Reaction function: support nominal activity, jobs and consumption while managing bank margins, financial risks, credit transmission and stable FX expectations. Quantity tools remain available, but weak borrowing demand may make price tools comparatively more effective. Relative FX constraint is conditional: a firm trade-weighted basket permits moderate bilateral weakness, but sustained basket declines, disorderly outflows or offshore funding stress would raise the constraint. Stable bilateral fixing now provides potential marginal resistance to depreciation (D3), not proof of a new policy intervention.
 
 11 DEC — PAN GONGSHENG / PBoC COLLECTIVE — CEWC IMPLEMENTATION — ****
-Already incorporated in WEEK. Pan chaired the institutional meeting. Language conveys appropriately timed rate/RRR actions, adequate liquidity, support for domestic demand and technology, stronger monetary-fiscal coordination and exchange-rate stability, specifically avoiding short-term overshooting and maintaining a broadly stable reasonable/equilibrium exchange rate; not a hard USD/CNY level. Parallel stability toolkit including previously announced October Huijin backstop, not a newly created instrument. No actual reduction or numerical commitment. Distinguish collective statement from Pan's personal policy preference. Goldman analysis reported continuity rather than a new aggressive impulse.
-Source: https://www.jwview.com/jingwei/12-11/700349.shtml
-https://news.bjd.com.cn/2026/12/11/12064181.shtml
+Timely rate/RRR reductions, adequate liquidity, support domestic demand/technology, monetary-fiscal coordination and exchange-rate stability (avoid short-term overshooting). No numerical cut or deadline; collective statement, not personal vote. Goldman Sachs sees policy continuity. Source: PBoC reporting/WEEK.
 
-4 DEC — XUAN CHANGNENG / PBoC — COMMUNICATION — ***
-Prior WEEK speaker tape: framework and exchange-rate discussion; carry-over, not a new speech. 4 Dec RMB800bn 3m outright reverse repo vs 500bn maturity maintained liquidity support.
-3 DEC — PAN GONGSHENG — AI / FINANCIAL THEMES — **
-Prior WEEK: AI raises longer-run productivity potential but adds near-term price/financial-system uncertainty; do not convert into a rate-cut pledge.
-1 DEC — FUNDING COST FRAMEWORK — ***
-Interbank demand deposit pricing change 1.40→1.25%, separate from policy target rate.
-25 NOV — MLF — **
-RMB800bn vs 1tn maturing (−200bn), viewed in wider liquidity toolkit rather than standalone tightening.
-24 NOV — OFFSHORE PBoC BILL AUCTION — **
-RMB20bn 3m 1.32%; RMB30bn 1y 1.41%, offshore liquidity-management evidence, not onshore policy rates.
+Recent context: Xuan Changneng (4 Dec) framework/FX communication retained from WEEK; Pan (3 Dec) AI-related price/financial-system uncertainty; 1 Dec interbank demand-deposit pricing lowered 1.40%→1.25%, distinct from policy rate. 14–16 Dec year-end liquidity management: aggregate net +RMB162.5bn on 15 Dec including six-month outright operations, followed by net O/N withdrawal RMB128bn on 16 Dec; 16 Dec SHIBOR O/N +0.4bp to 1.256%. No policy-rate change or material funding stress established. Do not equate different operation scopes with contradictory prices.
 
-Member-by-member audit (searched 16 Dec; recent window 13–16 Dec plus unresolved leads)
-Most recently verified roster: Q3 advisory Monetary Policy Committee meeting held 19 Sep and reported 24 Sep; not a guarantee of current roster continuity. Members individually targeted; no inference of silence or vote. Q3 roster relay: https://jrj.sh.gov.cn/ZXYW178/20260928/4a6da06e70e64e2aa43175dc9590411e.html
-Pan Gongsheng — 11 Dec collective meeting retained; no new verified individual rate communication.
-Liao Min — no new verified personal monetary-policy statement found.
-Xuan Changneng — 4 Dec archived; no new verified personal signal.
-Zou Lan — no new verified personal signal.
-Ding Xiangqun — unresolved NFRA-related lead; material event/publication dating not established; excluded.
-Wu Qing — 14 Dec CSRC institutional release verified; not personal PBoC stance.
-Kang Yi — NBS activity publications verified, no new personal monetary-policy signal.
-Zhu Hexin — SAFE data verified under institution, 15 Dec Li Bin commentary; no new personal signal verified.
-Gu Shu — no new verified personal signal.
-Wang Yiming — no new verified personal monetary-policy signal.
-Huang Yiping — no new verified personal signal.
-Huang Haizhou — no new verified personal signal.
-Additional PBoC officials Lu Lei and Tao Ling individually searched, no new verified rate-related personal signal found. Exact updated membership/decision-making structure and latest roster beyond Q3 verification remain gaps. No vote or inferred majority claimed.
+Four policy expectation layers
+1. Official: CEWC/PBoC conditional rate/RRR actions and loose conditions; no dated path.
+2. Economists (original horizons/instruments; no mechanical average):
+   Goldman Sachs | O/N 10bp cut to 1.15% by Q4 2027; 2027 GDP 4.5%.
+   ING | prior 10bp easing around mid-2027; Lynn Song 15 Dec: rate cut may help, additional RRR cut likely ineffective given demand.
+   Citi | two 10bp LPR cuts and 50bp RRR in 2027; GDP ~4.1%.
+   Morgan Stanley / BofA / Deutsche Bank | prior no additional policy-rate cuts; MS O/N hold 1.25%, GDP ~4.4%.
+   MUFG | 1Y LPR 3.00% through Q4 2027.
+   Nomura | 10bp cut; Mizuho | 20bp Q3 to 1.05% O/N.
+   Capital Economics | 20bp easing in each 2027/28 (14 Dec reporting; anchor not independently established).
+   Commerzbank | possible early RRR step after CEWC; Wang Qing | 10–20bp rate / 50bp RRR.
+   Citi, MS and several peers derive from 14 Dec professional comparison or earlier research; underlying individual vintages vary. No fresh confirmed numerical revision from that reporting. Broad fiscal deficit estimates MS 11→10.5%, GS 10→9.5% (including LGFV), NOT changes in RRR.
+3. Market-implied: no verified current meeting-dated China derivatives path. Bloomberg 11 Dec reported 1Y IRS at 17-year low; underlying level/full article unavailable. ChinaBond 15 Dec 1Y 1.0804%, 3Y 1.0878%, 10Y 1.501%; active 10Y ~1.4915%. Short cash yields ~16–17bp below O/N policy consistent with easier funding expectations and/or bond scarcity, tax, liquidity and term premia; not implied cut probabilities, an arbitrage bound or proof markets price more cuts than economists.
+4. Owner scenario: near-term hold remains working baseline; greater conditional easing optionality following weak data. Quantity/RRR support may not restore borrower demand; cuts potentially more relevant at margin, constrained by NIM and FX conditions rather than predetermined sequencing. Improvement in private borrowing/capex and broader nominal demand reduces easing need; further deterioration or fiscal underdelivery increases it.
 
-Four layers of policy expectations
-1. PBoC institutional guidance: accommodative stance, conditional rate/RRR reductions at appropriate times, liquidity and structural tools, adequate funding, FX stability. No dated cuts, sizes or path.
-2. Economist/institution forecasts (distinct tenors; not derivatives):
-   Goldman Sachs: prior verified 10bp O/N cut to 1.15% by Q4 2027; 2027 GDP +4.5%. 11 Dec CEWC continuity carry-over.
-   ING: prior 10bp easing around mid-2027; 15 Dec Lynn Song judges a rate reduction could still help while another RRR reduction looks largely ineffective given subdued borrowing demand. This is a material sequencing disagreement, not a new dated numerical path. Source: https://think.ing.com/articles/china-november-data/.
-   Citi: two 10bp LPR reductions, 50bp RRR in 2027 (professional December comparison, underlying exact research date not validated); GDP +4.1%. Proposed fiscal/debt resolution support is distinct from official announced fiscal measures.
-   Morgan Stanley, BofA, Deutsche Bank: prior no additional policy-rate cut scenario retained; do not conflate distinct teams' instruments. MS hold at 1.25%, 2027 GDP ~4.4%; MS broad deficit/GDP 11→10.5%, not RRR. GS broad deficit 10→9.5% (including LGFV). MUFG expects 1Y LPR at 3.00% through Q4 2027; Nomura 10bp cut; Mizuho 20bp Q3 to 1.05% O/N. Distinguish LPR from O/N anchor. All from 14 Dec professional compilation of existing institutional research; no new dated individual revisions established.
-   Capital Economics: 20bp in each of 2027 and 2028, reported 14 Dec after credit; verify instrument convention before equating to particular OMO tenor.
-   Commerzbank: 11 Dec expected early RRR step after CEWC; domestic economist Wang Qing sees 10–20bp rate reduction and 50bp RRR (cited professional comparison, exact underlying vintage not separately verified). Different forecast horizons and instruments preclude a mechanical average.
-   Source: Reuters credit coverage; archived WEEK; https://en.infomaxai.com/news/articleView.html?idxno=152915
-3. Market-implied China policy: no verified current meeting-dated OIS/IRS curve or market probability. Bloomberg 11 Dec report describes 1Y interest-rate swaps at a 17-year low and benchmark 10Y CGB ~1.51%; independent source-level summary confirms the reported extreme, not the numerical swap print or full methodology (full article inaccessible). 15 Dec ChinaBond 10Y 1.501%, active bond ~1.4915%; 15 Dec SHIBOR O/N 1.252%, 1m 1.3612%. Evidence consistent with demand for easier funding and growth hedges, not a pure monetary-policy path. FR007 IRS is tied to repo funding, not directly the 1.25% O/N policy rate; term, liquidity and risk premia matter. 15 Dec ChinaBond 1Y/3Y 1.0804%/1.0878%, ~17.0/16.2bp below 1.25% operational anchor. This cash-curve discount is consistent with easing expectations and/or bond scarcity, tax, liquidity, term and demand effects; it is neither an implied cut count nor an arbitrage bound on the policy path. No decomposition into expected cuts. Source: https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say ; ChinaBond, D1. US futures (external factor) separately in D.
-4. Owner scenario: near-term hold remains the working baseline, with structural/quantity support and materially greater conditional easing optionality following weak 14–15 Dec releases. Targeted tools and RRR remain possible, but do not assume they precede price cuts: impaired loan demand makes a rate cut potentially more relevant to the marginal borrower (ING), and RRR chiefly supports liquidity rather than creating credit demand. Do not forecast an exact date from CEWC wording. A sustained recovery in household credit, private investment and nominal demand would reduce easing need; further weakening, narrowing inflation breadth or fiscal underdelivery would raise it. Bank margins and FX conditions influence timing, not an absolute prohibition. Against a strong basket, moderate bilateral weakness alone is not yet a binding obstacle; a disorderly move with a weaker basket or persistent settlement deterioration would alter the reaction function.
-
-Main debate: weak domestic credit and retail imply accommodation, but some major institutions expect unchanged policy rates because of export resilience, bank margins and targeted tools. The historical 1Y swap low and record-low benchmark cash yields suggest easier future funding expectations, while economist scenarios span hold through measured later-2027 cuts. This is a plausible qualitative market-vs-economist tension, NOT proof markets price more cuts than the economists: exact comparable derivatives levels/path and risk premia are missing. No evidence establishing imminent December price-tool easing. Compare later verified swaps and 21 Dec LPR with these forecasts. Next central-bank catalyst 21 Dec (LPR), 25 Dec expected MLF/liquidity operations; daily FX fixing remains important.
+Key debate: economists split between no additional policy cuts and measured 2027 easing. ING's instrument sequencing differs from Commerzbank/quantity-tool expectations. Cash and reported swap extremes indicate a growth/funding hedge, but a market-versus-economist repricing gap cannot be quantified without matched derivatives. Watch LPR 21 Dec, subsequent actual swaps, household credit and nominal demand.
+Official audit: roster individually searched 16 Dec (Q3 last verified); no new verified personal rate stance after 11 Dec. Wu Qing's 14 Dec CSRC publication is institutional, not personal PBoC stance. Ding NFRA lead undated/unresolved; no inferred votes or current roster certainty.
 
 D. MARKET INTELLIGENCE
 D1. MARKET SNAPSHOT
-Latest observations are not synchronized unless expressly stated. USD/CNH daily vendor series has unspecified daily cutoff; do not combine this series with 5pm NY bid closes, PBoC fixings or local interbank quotes.
-
-FX | observation | convention / interpretation
-USD/CNH 6.7065 | 15 Dec completed daily | Investing.com historical series.
-USD/CNH 6.6982 | 14 Dec completed daily | same series.
-USD/CNH 6.7160 | 16 Dec Asian early-session extreme, precise offshore timestamp not supplied | Reuters-attributed report published 06:31 CET; weakest since 2 Oct, not latest executable spot.
-USD/CNY 6.7097 | 16 Dec 02:49 GMT / 03:49 CET | Reuters-attributed onshore intraday after 6.7110 extreme (weakest since 28 Sep).
-Earlier 07:19 CET secondary vendor 6.7135/6.7136 reference bid/ask vs inconsistent displayed midpoint 6.7055 excluded from main verified tape; no cross-vendor return computed.
-USD/CNH 6.7148 | 16 Dec indicative vendor snapshot, exact time not supplied | not a completed session, +0.12% vs same-series last close if compared illustratively.
-USD/CNH ~6.7160 | 16 Dec 02:19 UTC / 03:19 CET | secondary time-stamped indicative report, not directly verified tick feed; corroborative only.
-USD/CNY ~6.7005 | 15 Dec 03:12 GMT | Reuters onshore intraday, not close; offshore ~6.7040 in same report.
-USD/CNY 6.69809 | 15 Dec 16:30 Beijing / 09:30 CET | verified onshore daytime close (CLS, NBD); this is not offshore NY close.
-Onshore daytime USD/CNY consistent 16:30 Beijing close series, 8/9/10/11/14/15 Dec respectively: 6.6723 / 6.6758 / 6.6720 / 6.6785 / 6.68770 / 6.69809. Daily changes 9–15 Dec +0.052%, −0.057%, +0.097%, +0.138%, +0.155%; cumulative +0.387%. Cross-check Xinhua https://search.cnfin.com/news?q=%E7%BE%8E%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81&t=news ; https://www.cnfin.com/kx/detail/20261211/4507887_1.html ; https://m.nbd.com.cn/articles/2026-12-15/4678870.html. This provides a complete separate local-session baseline, not a CNH series; 10 Dec stronger onshore close contradicts a continuous ten-day losing streak with this convention.
-USD/CNY 6.7020 | 16 Dec 03:00 Beijing / 15 Dec 20:00 CET | onshore night-session close, +61 pips vs preceding night close; reported turnover $69.329bn, cannot be equated to net flows.
-USD/CNY official midpoint 6.7061 | 16 Dec morning | CFETS/SAFE, not spot.
-CFETS basket official 105.92 | 11 Dec | +0.24 index points from 4 Dec 105.68 (Xinhua 14 Dec); Reuters indicative fixing-derived basket 106.07 on 15 Dec, highest since March 2022, vs 105.74 on 7 Dec; not interchangeable with official weekly basket series. CFETS published BIS-weighted nominal basket 113.79 and SDR-weighted nominal basket 100.55 at 11 Dec, different from BIS real effective exchange rate.
-DXY consistent daily series (8/9/10/11/14/15 Dec): 104.74 / 104.65 / 105.67 / 105.51 / 105.92 / 105.72. 8→15 +0.94% vs USD/CNH +0.47%; 8→14 +1.13% vs pair +0.35%; 14→15 −0.19% vs pair +0.12%. Different indices/observation windows: indicative cross-sectional check, not an estimated currency beta. Source: https://ca.investing.com/indices/usdollar-historical-data.
-DXY 105.80 | 16 Dec 02:11 UTC (03:11 CET) Reuters Asian trade | subsequent Asia reporting above 106 intraday; 15 Dec high around 106.11, subsequently retreated; 14 Dec daily close around 105.92. 16 Dec report calls eighth consecutive weekly gain in progress, not completed week.
-Alternative NY-late USD/CNH series (05:59 Beijing next day, 22:59 CET previous day): 14 Dec 6.6983, range 6.6817–6.7001, +127 pips pair vs Friday; 15 Dec 6.7057, range 6.6927–6.7090, +74 pips pair (~+0.11%). Implied prior 11 Dec close 6.6856 (calculated from 127 pips, not independently observed), hence ~+0.19% 14 Dec. This corroborates but does not replace the five-session daily series.
-Sources: https://economictimes.indiatimes.com/markets/us-stocks/news/chinese-yuan-hits-over-two-month-low-against-dollar-as-weak-economic-data-weigh/articleshow/136778334.cms ; https://www.nbd.com.cn/articles/2026-12-16/4679328.html ; https://www.yuncaijing.com/news/id_17214505.html ; https://www.cls.cn/subject/1282 ; Xinhua 14 Dec https://m.21jingji.com/article/20261214/herald/1c548a25b7211da4db59412e8b7db2f4.html
-Source: https://www.investing.com/currencies/usd-cnh-historical-data
-https://www.stocknear.com/forex/usd-cnh/history
-https://www.chinamoney.org.cn/english/bmkcpr/index.html?tab=2
-https://vizdumb.com/usd-cny-67061-yuan-midpoint-december-16-2026/
-https://www.huilv8.com/renminbi/offshore
-https://api3.cls.cn/share/article/2563152?app=&os=ios&sv=828
-https://www.cls.cn/subject/1282
-https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do
-https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/
-
-Rates | 15 Dec | 10 Dec comparison | change
-ChinaBond CGB 1Y 1.0804% | 1.1200% | −3.96bp
-CGB 3Y 1.0878% | 1.1472% | −5.94bp
-CGB 5Y 1.2380% | 1.2753% | −3.73bp
-CGB 7Y 1.3129% | comparison unavailable
-CGB 10Y 1.5010% | 1.5245% | −2.35bp (15 Dec historical low on referenced fitted curve; 14 Dec 1.5077% per dated bond reporting)
-CGB 30Y 1.9380% | 1.9953% | −5.73bp
-CGB 3M 1.0868%, 6M 1.1136% on 15 Dec.
-US 2Y ~4.67% | 4.78% | −11bp
-US 10Y ~4.84% | 4.93% | −9bp
-US–China 10Y ~333.9bp | ~340.6bp | −6.7bp (cash yield spread, nonsynchronous, approximated).
-China 10s30s 43.7bp vs 47.1bp, flattening ~3.4bp.
-US policy midpoint 4.125% vs China O/N 1.25%, gross difference 287.5bp. Different instruments, no trading forward inference without adjustments.
-SHIBOR 16 Dec O/N 1.2560%, 7d 1.2890%, 14d 1.2900%, 1m 1.3600%, 1Y 1.4129%; 15 Dec O/N 1.252%, 7d 1.288%, 14d 1.290%, 1m 1.3612% (C). Older gap recovered: 10 Dec CNH HIBOR O/N 1.35348%, 1W 1.42121%, 2W 1.43788%, 1Y 1.82879% (Gelonghui https://www.gelonghui.com/live/2803767). No offshore funding stress evident in this dated set; not today's curve. Reported 15 Dec DR007 1.2766% (source states −10.4bp), DR001 1.2459% (−0.05bp). However a 14 Dec reported DR007 1.2870% would imply only −1.04bp; the source change is not comparable/confirmed and is excluded from a computed daily funding move. DR007 weighted repo and SHIBOR survey benchmarks need not move identically. Source: https://mobile.licai.com/licai/post/421202.
-Active cash issue 260016 10Y at 1.4915% (−1.35bp) and 30Y issue 2600006 at 1.8955% (−0.95bp), 15 Dec 16:30 Beijing; separate traded bond observations, not the ChinaBond curve 1.5010%/1.9380%. The actual active bond pierced 1.50% even as the fitted 10Y remained just above it. 16 Dec China futures midday 10Y +0.05% at 110.73, 30Y −0.08% at 119.78, 5Y +0.02% at 107.265, 2Y flat at 102.882; not closing prices or spot yields.
-Sources: https://finance.stockstar.com/finance/MacroData/shiborlist_1.shtml ; https://cj.sina.com.cn/articles/view/1908759833/71c55d1900101g3nj ; https://finance.eastmoney.com/a/202612163956538089.html ; https://www.cnfin.com/flash/
-Source: ChinaBond https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/more?locale=en_US ; US par yield secondary series https://funkfolio.com/rates ; independent historical par-yield tabulation https://treasuryratehub.com/historical-treasury-rates/ ; official Treasury reference https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612 (full dynamic daily rows not independently rendered); PBoC/Fed.
-US 2Y/10Y secondary par yields: 8 Dec 4.83/5.01%, 9 Dec 4.78/4.92%, 10 Dec 4.78/4.93%, 11 Dec 4.74/4.88%, 14 Dec 4.72/4.86%, 15 Dec 4.67/4.84%. The measured 10→15 China/US long-end spread narrowing is window-selected and nonsynchronous, not evidence against overall rate-differential pressure; no comparable pre-Fed CGB curve established. Reuters 14 Dec cites widening gap pressure (tenor/window not specified). Falling 2Y yields and rising near-meeting hike probability can coexist with different expectations beyond January, liquidity and term premia; no precise factor decomposition or exact curve reconciliation established.
-
-Fixing monitor — three distinct statistics (pips = 0.0001; positive gap = numerically higher USD/CNY)
-Date | actual midpoint (against descriptive OCBC 6.7050–6.7090 band) | Reuters model | fix minus model | onshore spot (16:30 Beijing unless specified) | spot minus fix
-16 Dec | 6.7061 | 6.6960 | +101 | 6.7097 at 10:49 Beijing / 03:49 CET | +36 (intraday extreme 6.7110: +49)
-15 Dec | 6.7066 | 6.6933 | +133 | 6.69809 | −85.1
-14 Dec | 6.7057 | 6.6842 | +215 | 6.68770 | −180
-11 Dec | 6.7088 | 6.6902 | +186 | 6.6785 | −303
-10 Dec | 6.7053 | model not verified | n/a | 6.6720 | −333
-9 Dec | 6.7081 | 6.6698 | +383 | 6.6758 | −323
-8 Dec | gap +427 pips (previous research; model/actual not individually verified here) | spot 6.6723
-7 Dec | 6.7073 | 6.6663 | +410 | no matched close; indicative basket 105.74
-1 Dec reference | 6.7069 | model not verified | n/a | 6.6543 | −526 (ICBC market diary)
-16 Dec other official midpoint crosses: EUR/CNY 7.2133, GBP/CNY 8.6082, 100 JPY/CNY 4.1445. These are fixings, not market closes. Source: https://www.chinamoney.org.cn/chinese/bkccpr/index.html?tab=2
-Interpretation: absolute fix has stayed remarkably stable, even as spot moved from materially stronger to weaker than it. OCBC reads this as limited appetite to guide RMB materially weaker. The positive model deviation still represents a weaker fix relative to the market model; narrowing is not direct intervention or proof of a policy reversal. Spot above fix on 16 Dec implies a marginal reference level leaning against depreciation, not the earlier one-way appreciation restraint. The 6.7050–6.7090 band is descriptive, not official. A persistent upward break would favor tolerated depreciation; repeated fixing stronger than model (negative gap) would strengthen the active-support hypothesis. Require multiple prints, basket and spot confirmation; avoid declaring defence from a single fixing.
-Sources: CFETS midpoint series; Reuters daily FX reports; 16 Dec model https://images.investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6960-reuters-estimate/ ; ICBC 1 Dec diary https://www.icbc.com.cn/page/1301507208831549440.html ; OCBC https://www.fxstreet.com/news/chinese-yuan-medium-term-gains-against-us-dollar-still-favored-ocbc-202612142048 ; Xinhua onshore closes D1.
-
-Equities / commodities / peers: 16 Dec mainland midday (11:30 Beijing/04:30 CET) Shanghai +0.13% at 3632.17, Shenzhen +0.79% at 10856.52, ChiNext +1.83% at 2371.70; STAR50 +1.33% at 1361.67. Hong Kong midday (12:00/05:00 CET): Hang Seng −0.83%, Hang Seng Tech −1.05%. The Paper reports AI hardware leading, catering/tourism, liquor and autos weaker; 3,117 securities down vs 2,272 up, consistent with narrow tech leadership rather than broad risk-on. US equity futures Nasdaq >+1%, S&P +0.64% in 12:01 Beijing news report, not prior completed index closes. 15 Dec mainland close Shanghai −0.14%, STAR50 +0.80% (16 Dec Geshang fund daily, prior actual observation); CSI300 indicative 15 Dec afternoon roughly 3,998, not close. These observations strengthen evidence of sector/market divergence, not CNH flow attribution. No rigorous matching five-session commodity/Asian peer series; monitor KRW/TWD/JPY, copper, Brent and US technology.
-Sources: https://m.thepaper.cn/newsDetail_forward_34710466 ; https://www.fx168news.com/article/1126727 ; https://www.cls.cn/detail/2563485 ; https://mobile.licai.com/licai/post/421202
+Instrument | Latest | Observation
+USD/CNH | 6.7065 | 15 Dec daily close, +0.12%; 16 Dec Asian extreme 6.7160, not live quote
+USD/CNY | 6.7097 | 16 Dec 03:49 CET intraday; extreme 6.7110
+PBoC fixing | 6.7061 | 16 Dec; +101 pips vs Reuters model 6.6960
+CFETS RMB basket | 105.92 | official 11 Dec, +0.24 vs 4 Dec
+DXY | 105.80 | 16 Dec 03:11 CET; subsequently reported >106 intraday
+China 1Y | 1.0804% | ChinaBond, 15 Dec
+China 10Y | 1.5010% | fitted 15 Dec, active issue ~1.4915%
+US 2Y | ~4.67% | par yield 15 Dec
+US 10Y | ~4.84% | par yield 15 Dec; US–China 10Y spread ~334bp (not synchronized)
+Hang Seng Tech | −1.05% | 16 Dec Asian midday
+Sources: Investing.com daily series; Reuters 16 Dec; CFETS, ChinaBond, US par yields, HK midday reporting.
+Bilateral RMB weakness despite a relatively firm basket remains the key divergence. The stable fixing is now stronger than onshore spot, while still weaker than the model.
 
 D2. DAILY PRICE-ACTION TAPE — LAST FIVE COMPLETED TRADING SESSIONS
-Convention: Investing.com USD/CNH historical daily close field, six consecutive observations including preceding 8 Dec 6.6749. Percentage change = (current/previous −1) ×100. Cutoff/timezone not independently established by vendor. A previously retained 5pm NY bid pair (14 Dec 6.69809, 15 Dec 6.70296) conflicts with the separately reported NY-late offshore series, including a duplicate of the verified 15 Dec onshore 16:30 close; exact instrument/cutoff not reconcilable. Quarantine those competing NY bid observations; no return derived from them. Use separate verified onshore 16:30 series in D1 and dated NY-late offshore cross-check only. Use the same daily series consistently. These are USD/CNH returns, CNH moves inversely. FIVE-session cumulative +0.47% USD/CNH (+0.0316 in spot; CNH approximately −0.47%). Sources: https://www.investing.com/currencies/usd-cnh-historical-data ; https://www.stocknear.com/forex/usd-cnh/history
+Convention: comparable Investing.com USD/CNH daily vendor fields; 8 Dec baseline 6.6749. Exact daily cutoff unverified; no splicing with local onshore close/other vendors. Five-session USD/CNH +0.47% (RMB approx −0.47%). Sources: Investing.com, Reuters as indicated.
 
-15 DEC — USD/CNH — +0.12% (CNH weaker) — ****
-Close: 6.7065 | prior 6.6982.
-Main market driver: modest idiosyncratic domestic disappointment after the predominantly global-dollar 9–14 Dec episode; dollar held near highs but the DXY daily field fell ~0.19%.
-Commentary: industrial output, retail and FAI all missed; offshore RMB weakened in Asian reporting, even as the SAFE flow release provided a strong monthly external buffer. Reuters reported onshore 6.7005 at 03:12 GMT, offshore ~6.7040; these are not the daily closes. CNY midpoint 6.7066, +133 pips vs model. The reported dollar index touched ~106.11 before falling back. No synchronized release-tick reaction verified. China–US dinner took place later, official Chinese account released next morning.
-Named professional voice: Lynn Song / ING — weak confidence/private investment remains a major impediment; OCBC institutional FX commentary cited by Reuters — stable fixing, trade surplus and settlement support limit severe weakness, but wide rates gap and strong basket restrain appreciation. Next-morning MUFG and DBS commentary on 16 Dec corroborates continued concern; not assumed to be available during the prior session. The first is a macro interpretation, the second is market-specific institutional interpretation.
-Cross-asset confirmation: lower ChinaBond yields through 15 Dec consistent with soft domestic growth; active 10Y issue closed near 1.4915% at 16:30 Beijing; Shanghai −0.14%, STAR50 +0.80% (sector divergence). DXY off its intraday peak and lower on the daily series; relative domestic weakness becomes more plausible. Do not use the selected post-Fed cash-yield window as proof against rate pressure. No precise rate/FX tick causality. Sources: 16 Dec bond-market briefing and Geshang Fund daily based on 15 Dec actual close (D1).
-Attribution confidence: MEDIUM-HIGH for domestic disappointment and dollar context; lower for exact intraday factor contributions.
-Source: https://www.brecorder.com/news/amp/40453709 ; https://think.ing.com/articles/china-november-data/ ; NBS and ChinaBond (B/D1).
+15 DEC — USD/CNH — +0.12% — ****
+Close: 6.7065 (prior 6.6982).
+Market commentary: domestic activity misses added idiosyncratic pressure after predominantly global USD strength 9–14 Dec. SAFE's November settlement surplus confirms an offset but not current-day conversion. China 10Y active issue near 1.4915% consistent with weaker growth.
+Professional voices: Lynn Song (ING) points to weak confidence/private capex; OCBC FX desk highlights stable fixing/surplus support against severe weakness, with wide rate differential and strong basket restraining appreciation. MUFG/DBS commentary followed on 16 Dec, not during this session.
+Key observation: DXY closed −0.19% despite USD/CNH rising, a meaningful domestic divergence. Shanghai −0.14% vs STAR50 +0.80%.
+Attribution confidence: medium-high for domestic disappointment; no precise release-tick attribution.
+Source: Reuters 15 Dec, ING/NBS, ChinaBond.
 
-14 DEC — USD/CNH — +0.20% (CNH weaker) — ****
-Close: 6.6982 | prior 6.6850.
-Main market driver: predominantly broad dollar rebound and pre-talk uncertainty; credit transmission weak behind the loan beat, but not a proven co-leading session driver.
-Commentary: Reuters' Asia report puts onshore RMB around 6.68279 at midday; offshore daily weakening occurred beyond that observation. USTR/trade uncertainty and cautious positioning before the leaders' meeting provide context; cannot assign all daily change to late credit data. Fix 6.7057 vs model 6.6842 (+215 pips).
-Named professional voice: Gavekal's Wei He — appreciation likely becomes slower even if export growth softens; Nanhua Futures cited uncertainty over trade talks; COFCO research points to a potential major turning point. OCBC Christopher Wong and Sim Moh Siong (14 Dec 20:48 UTC published report) retain measured medium-term appreciation bias, while steady fixes suggest little appetite for substantially weaker RMB and persistent USD/risk pressure could extend retracement. The report's publication is later than Asian trading; distinguish subsequent professional interpretation from real-time attribution. Source: https://www.fxstreet.com//news/chinese-yuan-medium-term-gains-against-us-dollar-still-favored-ocbc-202612142048. These are contemporaneous views, not confirmed executed flow.
-Cross-asset confirmation: DXY +0.39% to ~105.92, offshore pair +0.20%, consistent with relative RMB resilience. Bloomberg 14 Dec reported yuan slipping below its 100-day average for the first time in more than a year (USD/CNH inverse direction); technical evidence of reversal risk, not dealer flows. Wells Fargo Erik Nelson sees possible greater tolerance of weakness under soft data/firm USD; TD Jayati Bharadwaj sees rate gaps beginning to bite, but surplus limits pace (readable relays, full original paywalled). Sources: https://www.bloomberg.com/news/articles/2026-12-14/chinese-offshore-yuan-falls-to-three-week-low-amid-dollar-rally ; https://financefundsupdate.com/currencies/yuan-hits-weakest-since-nov-19-on-dollar-rally/. No fully synchronized peer panel.
-Attribution confidence: MEDIUM-HIGH for dollar/trade; MEDIUM for exact credit attribution.
-Source: https://www.brecorder.com/news/amp/40453524 ; Reuters credit report (B); DXY historical series.
+14 DEC — USD/CNH — +0.20% — ****
+Close: 6.6982 (prior 6.6850).
+Market commentary: broad dollar rebound and uncertainty ahead of US–China talks. The loan beat concealed weak household demand; exact late-credit contribution unproven.
+Professional voices: Wei He (Gavekal) sees slower RMB appreciation; Nanhua Futures cites trade uncertainty. OCBC's Christopher Wong and Sim Moh Siong retain gradual appreciation bias in later commentary, while Wells Fargo's Erik Nelson sees possible greater policy tolerance of weakness and TD's Jayati Bharadwaj points to rate pressure, mitigated by the surplus.
+Key observation: DXY +0.39%; RMB fell much less, though offshore yuan broke its 100-day average (Bloomberg reporting). Technical signal, not actual flows.
+Attribution confidence: medium-high dollar/trade; medium credit.
+Source: Reuters, Bloomberg relays 14 Dec; OCBC, FXStreet 14 Dec 20:48 UTC.
 
-11 DEC — USD/CNH — +0.03% (CNH marginally weaker) — ***
-Close: 6.6850 | prior 6.6832.
-Main market driver: lagged US-hours dollar/haven shock and Fed-path repricing, opposed by conversion and policy continuity; DXY eased marginally on 11 Dec after the previous session surge.
-Commentary: Reuters describes onshore RMB touching a three-week low following the dollar’s largest daily gain of the year and a relatively weak model-relative fixing. A stable official fixing (6.7088 vs 6.6902 model, +186 pips) follows large earlier deviations. PBoC CEWC implementation reiterated conditional easing tools. Modest completed offshore loss shows pressure was much less dramatic than early media headlines.
-Named professional voice: Nanhua Futures (Reuters) — exporter-related support mitigates depreciation; Goldman Sachs analysis — CEWC continuity, not an aggressive new incremental policy shock (previous note / Reuters).
-Cross-asset confirmation: local 10Y around 1.51% intraday; Bloomberg 11 Dec reports 1Y IRS at 17-year low (numeric level not available, original full text inaccessible; see C); broad DXY around 105.51 daily. Rate divergence context, but no complete matched session panel.
-Attribution confidence: MEDIUM. Distinguish reported intraday onshore low from offshore small close change.
-Source: https://www.brecorder.com/news/40453156/yuan-dips-to-three-week-low-as-dollar-strength-weak-fixing-weigh ; previous trading state and WEEK.
+11 DEC — USD/CNH — +0.03% — ***
+Close: 6.6850 (prior 6.6832).
+Market commentary: residual post-Fed/global risk pressure; Reuters reported an onshore three-week low after the broad dollar surge, offset partly by exporter conversion and policy continuity.
+Professional voice: Nanhua Futures cited exporter support; Goldman Sachs described CEWC policy as continuity rather than a new aggressive impulse.
+Key observation: DXY eased to ~105.51; surprisingly modest offshore close decline compared with intraday headlines. Bloomberg reported 1Y China IRS at a 17-year low (numeric level unavailable).
+Attribution confidence: medium; onshore intraday and offshore close differ.
+Source: Reuters 11 Dec, Bloomberg, WEEK.
 
-10 DEC — USD/CNH — +0.13% (CNH weaker) — ****
-Close: 6.6832 | prior 6.6744 (same vendor series).
-Main market driver: two-stage post-Fed session. Overnight softer USD after Warsh’s press conference and exporter conversion supported the yuan in Asia; subsequent US CPI, AI-financing worries and risk-off USD demand accompanied a pronounced dollar rally. The offshore daily pair rose only 0.13% against DXY ~+0.97% in the consistent vendor close series.
-Commentary: Fed previous evening raised 25bp to 4.00–4.25%; median 2027 projection ~4.6% vs ~4.1%. Reuters 10 Dec Asia reported broad dollar down ~0.2% overnight, yuan attempting to end a five-day losing streak. Verified onshore 16:30 close 6.6720 vs 6.6758 (−0.057% USD/CNY) confirms local daytime appreciation. US CPI later at 14:30 CET: headline −0.1% m/m, in line with Reuters poll (other secondary poll reported +0.1%; not treated as consensus); +3.7% y/y; core +0.2% m/m/+2.9% y/y, energy −4.6%, gasoline −8.6%, food +0.5%, shelter +0.4%. This was not broad inflation relief. Reuters reported subsequent DXY gains and equities sold off over AI-financing/valuation concerns. S&P 500 closed −2.91% at 7046.57, Nasdaq −3.03%, SOX −4.7%, Nvidia −5.5% (Reuters close, not rounded intraday −3.3/−4.6 estimates). Bonds recovered from intraday highs in yields with safe-haven flows, but secondary Treasury par 10Y 4.93% vs 4.92% 9 Dec (+1bp); not a verified −4bp daily move. CEWC no quantified fresh impulse. This supports a global risk-off contribution in addition to relative rate-path repricing, not precise CNH factor shares.
-Named professional voices: Nanhua Futures (Asia Reuters) cited Warsh's remarks weighing on DXY; Marc Chandler / Bannockburn described the initial dollar rally on hawkish dots and press-conference reversal, with renewed rate support subsequently; Michael O’Rourke / JonesTrading in Reuters described AI financing concerns as a source of tech selling. These are global/Asia interpretations, not a verified full offshore tick attribution.
-Cross-asset confirmation: DXY vendor 104.65 → 105.67 (+0.97%; separate late Reuters ~105.71, intraday high not a comparable daily close); S&P/Nasdaq/SOX declines as above. US 2Y/10Y par 4.78/4.93%; China 10Y 1.5245%; CNH 1W HIBOR 1.42121%, O/N 1.35348%. Asia onshore gain and later broad USD risk shock are consistent with later offshore pressure, but the vendor cutoff prevents proving the entire CNH daily loss occurred in US hours.
-Attribution confidence: HIGH for the documented global chronology and risk-off/dollar shock; MEDIUM for exact offshore completed-day contribution; no synchronized tick decomposition.
-Sources: https://cssm.etimg.com/markets/us-stocks/news/yuan-set-to-snap-five-day-losing-streak-as-dollar-retreats-after-fed-hike/articleshow/136612872.cms ; https://www.bls.gov/news.release/cpi.nr0.htm ; https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ ; https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/ ; https://www.investing.com/news/economy-news/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-more-rate-hikes-seen-5078748 ; https://www.marketscreener.com/news/stocks-sell-off-with-ai-shares-bonds-get-safe-haven-bid-ce7850d8dd89f624 ; https://www.brecorder.com/news/amp/40453460 ; D1 onshore and DXY series.
+10 DEC — USD/CNH — +0.13% — ****
+Close: 6.6832 (prior 6.6744).
+Market commentary: yuan strengthened in Asia following Warsh's less-hawkish press conference and exporter conversion; subsequent US CPI (headline −0.1% m/m in line with Reuters poll, sticky core/services) and AI-financing equity selloff drove a broad USD/risk-off shock. S&P 500 −2.91%, Nasdaq −3.03%, SOX −4.7% at close.
+Professional voices: Nanhua Futures cited Warsh's remarks weighing on USD; Marc Chandler (Bannockburn) described the initial post-dots rally, reversal and renewed rate support; Michael O’Rourke (JonesTrading) identified AI-financing risk behind tech selling.
+Key observation: onshore 16:30 close strengthened to 6.6720; offshore USD/CNH rose only 0.13% vs DXY +0.97%. Relative resilience persisted despite global stress. US 10Y par was +1bp on the daily basis despite intraday safe-haven buying.
+Attribution confidence: high global chronology, medium exact offshore contribution; vendor cutoff prevents proof of entire reversal timing.
+Source: Reuters 10 Dec, BLS, US close reporting, Xinhua onshore series.
 
-9 DEC — USD/CNH — −0.01% (CNH near flat/slightly stronger) — ****
-Close: 6.6744 | prior 6.6749 (8 Dec).
-Main market driver: pre-Fed caution, November inflation, subsequent hawkish Fed decision; limited net offshore daily change.
-Commentary: Asia quotes around 6.6757 offshore, 6.6749 onshore; fixing 6.7081 (+383 pips vs model). CPI flat vs consensus, PPI modest beat but monthly contraction. Fed decision later was hawkish in the dots: Reuters describes initial USD rally then partial reversal during Warsh’s press conference; the large sustained dollar gain occurred in the subsequent 10 Dec US session, not the near-flat 9 Dec daily close. Offshore session range about 6.6729–6.6840 but nearly unchanged vendor daily close; precise cutoff uncertain. Do not equate Fed surprise with session close, or infer a specific intraday reversal from range alone.
-Named professional voice: Lloyd Chan / MUFG (Reuters) warned hawkish Fed outcome could lift dollar; Nanhua Futures reported investor caution. These were pre-event perspectives, not retrospective statements.
-Cross-asset confirmation: DXY daily 104.65 vs 104.74 prior (−0.09%); initial Fed reaction reversed, and the 10 Dec rally followed. No synchronized daily cross-asset close evidence for precise attribution.
-Attribution confidence: MEDIUM for pre-Fed caution and broad event; LOW for exact end-of-day causal decomposition.
-Source: https://www.brecorder.com/news/40452787/chinas-yuan-slips-as-traders-stay-cautious-ahead-of-fed-decision ; NBS and WEEK.
-
-External macro/policy context
-9 DEC — FOMC — ****: unanimous +25bp to 4.00–4.25%; median 2027 rate projection ~4.6%, roughly +50bp, eight of 18 project +75bp. The US path is a direct relative monetary-policy challenge to CNH, independently of the selected post-Fed long-end yield decline. Kevin Warsh-led Fed's forward guidance should be separated from futures pricing. Prior note recorded January hike probability ~70% around Fed decision; on 16 Dec Reuters reports 81.5%. The 15 Dec mixed US PPI and subsequent 16 Dec Goldman earlier January hike forecast show competing external data and reaction-function expectations, not a reason to attribute every CNH move to US policy. See D4.
-10 DEC — US NOVEMBER CPI / GLOBAL EQUITY SHOCK — **** (external only): official headline −0.1% m/m (Reuters poll −0.1%), +3.7% y/y; core +0.2%/+2.9%. Energy-driven headline softness, persistently firm services components and AI-financing-related equity selling; broad USD strengthened in US hours with safe-haven demand alongside Fed-path reassessment. See complete D2 10 Dec source/evidence; do not conflate morning post-Fed USD decline with later 10 Dec dollar surge.
-15 DEC — US NOVEMBER PPI — *** (external only): final demand −0.1% m/m vs +0.1% October, +5.7% y/y; goods prices −1.4%, services +0.5%. Professional reporting gives headline annual consensus 5.9%, monthly −0.2%, and ex-food/energy m/m +0.4% vs +0.2% expected. Annual cooling does not mean a broad dovish surprise: monthly headline and underlying services/core were firmer than expected. Source: BLS https://www.bls.gov/news.release/ppi.htm ; professional comparison https://finance.eastmoney.com/a/202612163956538089.html. No direct release-specific CNH tick response independently established.
+9 DEC — USD/CNH — −0.01% — ****
+Close: 6.6744 (prior 6.6749).
+Market commentary: pre-Fed caution, in-line CPI and modest PPI beat; Fed later raised 25bp to 4.00–4.25%, with median 2027 projection ~4.6% (vs ~4.1%). Initial USD rally subsequently reversed during Warsh's conference; sustained broad dollar rally belongs to 10 Dec, not this near-flat daily print.
+Professional voices: Lloyd Chan (MUFG) cautioned before the meeting that hawkish Fed outcome could favor USD; Nanhua Futures cited investor caution.
+Key observation: DXY −0.09% on comparable daily fields. No proof of a specific offshore intraday reversal from range alone.
+Attribution confidence: medium event/context, low exact close decomposition.
+Source: Reuters 9 Dec, NBS, WEEK.
 
 D3. RANKED RECENT MARKET DRIVERS
-**** | Global USD / risk-off haven demand, AI-financing shock | CNH negative in bilateral terms | strengthened sharply 10 Dec; episodic
-The 10 Dec US equity selloff and nearly 1% DXY vendor rise, following initial post-Fed USD reversal, establish a powerful global risk/dollar catalyst. Reuters next Asia session explicitly noted the year's largest dollar gain; global dollar strength dominated 9–14 Dec. CNH lost much less vs USD than DXY rose, and official/indicative CFETS basket held near multi-year highs. AI risk matters twice: immediate haven USD and possible future electronics-export deceleration. OCBC, JPM, DBS and Capital Economics flag risk channels; Chinese AI hardware strength on 16 Dec shows sector differences. Confidence HIGH for global shock; MEDIUM precise CNH contribution; longer-term export impact conditional, not already observed.
-**** | US front-end policy path / relative funding | CNH negative | persistent, firmer near-meeting expectation
-Fed hike, projected further tightening, January hike futures ~81.5% on 16 Dec vs ~70% around 9 Dec. Negative CNH carry against USD, with USD/JPY near 161–162; TD cites rate-differential pressure. US 2Y/10Y par yields fell over selected period; this does not establish an absence of rate effects nor an implied China cut count. Distinguish rates from haven demand; confidence HIGH policy facts, MEDIUM relative contribution.
-**** | Export surplus / settlement buffer | CNH positive | stable background, newly confirmed November
-8 Dec large nominal surplus; 15 Dec SAFE settlement +$53.2bn and cross-border +$88.9bn. Price/volume concentration and +2pp purchase ratio qualify the buffer; not current-day flow. Confidence HIGH macro, MEDIUM near-term FX contribution.
-*** | Weak domestic investment/credit/consumption | CNH negative | strengthening specifically 15–16 Dec
-14–15 Dec private FAI and household-credit deterioration; auto drag shared across consumption/output; on 15 Dec USD/CNH +0.12% while DXY −0.19%, 16 Dec Reuters/MUFG/DBS link domestic data to weakness. CGB low growth-sensitive yields. Do not overstate domestic cause over 9–14 Dec. Confidence HIGH macro, MEDIUM-HIGH local-event attribution.
-*** | Fixing and currency management | marginal support against depreciation; earlier restraint on appreciation | changing with spot
-Fix stable in 6.7050–6.7090 descriptive band and spot above fix on 16 Dec (+36 pips at 03:49 CET); positive fix-minus-model +101 remains weaker than model. OCBC sees reluctance to guide materially weaker; Wells Fargo sees conditional tolerance of weakness. Monitor actual fix level, spot-minus-fix and model sign together, not model gap alone. Confidence HIGH data, MEDIUM reaction-function inference.
-*** | US–China truce / semiconductor rules | two-way | improving extension prospects; length and terms uncertain
-10 Dec Trump intention and 15 Dec Greer short/conditional extension preference improve baseline extension probability but not binding terms. Short roll versus long extension and licensing matter; Section 301 / US legislation risks can offset. Confidence MEDIUM.
-*** | Housing/fiscal transmission / Vanke | CNH negative tail risk | persistent
-Weak housing and credit; grace not a definitive resolution. No quantified new CEWC fiscal package. Confidence HIGH macro, LOW-MEDIUM specific FX attribution.
-*** | Expectations-sensitive conversion and historical hedges | CNH negative if appreciation thesis unwinds | emerging conditional risk
-November options skew/turnover, 100-day average break, slowing appreciation expectations (SocGen/CICC) suggest vulnerability; no current verified position or executed flow. Confidence MEDIUM mechanism, LOW live-position attribution.
+**** | Global USD / AI-financing risk-off | CNH negative | sharply strengthened 10 Dec
+The global USD/haven shock dominates 9–14 Dec: DXY +1.13% 8→14 Dec compared with USD/CNH +0.35%; 10 Dec risk-off followed initial post-Fed dollar retracement. CFETS basket resilience supports a primarily global rather than broad RMB weakness narrative. DXY is not the RMB basket or a fitted beta. Confidence: high global chronology, medium precise FX contribution.
 
-Material market debates and invalidation
-1. Global versus domestic: 8→14 Dec DXY +1.13%, pair +0.35%; 15 Dec DXY −0.19% and pair +0.12%. Basket strength supports a primarily global USD episode with later domestic pressure, but DXY is not the RMB basket or a fitted beta. Continued CFETS weakening during flat/falling DXY and Asian peer strength would validate a more idiosyncratic domestic slowdown factor. A CNH rebound with dollar weakness despite weak Chinese data would favor the global-dollar/external-buffer account. Require time-matched spot, rates, peers and basket rather than using selected long-end yield gaps.
-2. Conversion buffer versus SocGen reversal: monthly settlement is genuine but stale as trading evidence. SocGen/CICC explain two-way conversion sensitivity; 100-day average break, November option skew and purchase-ratio rise signal vulnerability, not actual December outflows. December settlement ratio below ~63% or another pickup in purchase ratio would be an early Owner monitoring threshold, not a sufficient regime break. Confirm with net settlement magnitude, corporate FX deposits and trade composition. A sustained deterioration or weaker export volumes would invalidate the strongest external-support thesis.
-3. FX reaction function — base: managed bilateral USD-beta with firm basket, fix stable. Tolerated depreciation: sustained fix above descriptive 6.7090 with spot/basket confirmation, particularly if policymakers prioritize exports. Relative active support: repeated stronger-than-model fixes (negative gap) and/or stable fixing through persistent depreciation; no exact intervention inference. Monitor recent verified 6.7160 CNH / 6.7110 CNY extremes; Red Team's back-calculated 6.727 September level not independently verified, not a technical trigger. Rising USD/CNH plus materially weaker basket would intensify the policy constraint. The opposite scenario is a longer truce plus credible licensing, hawkish BoJ surprise or year-end conversion leading to USD reversal; directional impact contingent on rates and actual flows.
-4. AI/funding stress scenario: global risk-off USD demand combined with reduced electronics export demand would weaken both the currency's global and structural supports, unlike a temporary haven shock with sound trade. Confirm through funding spreads, semiconductor performance/export volumes, corporate settlement and wider Chinese demand; do not extrapolate isolated AI equity moves into measured Chinese macro deterioration.
+**** | US rate path and negative relative carry | CNH negative | firmer near-meeting expectation
+Fed median dots and 16 Dec January hike futures ~81.5% (vs ~70% around 9 Dec) reinforce policy divergence. US 2Y/10Y par yields declined between 10 and 15 Dec, but selected long-end/nonsynchronous comparisons do not nullify policy-path or risk-premium effects. TD highlights rate differentials. Confidence: high policy observations, medium relative contribution.
+
+**** | External settlements / conversion | CNH positive | renewed supporting evidence
+Trade concentration is a vulnerability, but November SAFE settlement and cross-border surpluses substantiate actual external support (B1). Settlement ratio flat, FX purchase ratio increased; not evidence of current conversion acceleration. CICC/BNP expect continued support, SocGen highlights sensitivity to appreciation expectations. Confidence: high monthly evidence, medium live implication.
+
+*** | Domestic investment and household credit | CNH negative | increasingly idiosyncratic 15–16 Dec
+After weak data, DXY −0.19% while USD/CNH +0.12% on 15 Dec; MUFG/DBS 16 Dec explicitly cite domestic weakness, supporting a new driver rather than rewriting the earlier global episode. Low CGB yields consistent with weaker growth. Shared auto drag qualifies the demand shock; private FAI and household lending are independent concerns. Confidence: high macro, medium-high market context.
+
+*** | PBoC reaction function / FX fixing | marginal resistance to depreciation | changing
+Three fixing measures (CNY, not offshore CNH; pips = 0.0001):
+Date | Absolute fix | Fix minus Reuters model | Onshore spot minus fix
+9 Dec | 6.7081 | +383 | −323
+11 Dec | 6.7088 | +186 | −303
+14 Dec | 6.7057 | +215 | −180
+15 Dec | 6.7066 | +133 | −85.1
+16 Dec | 6.7061 | +101 | +36 (03:49 CET; extreme +49)
+Historical spot is the local 16:30 Beijing close; 16 Dec intraday. Absolute fixing has barely moved within OCBC's descriptive (not official) band 6.7050–6.7090; spot has crossed from well below to above it while the basket remains firm. Positive model deviation still signifies weaker-than-model CNY. The same fixing once restrained appreciation and now offers potential resistance to depreciation. OCBC interprets stability as limited appetite for greater weakness, Wells Fargo sees conditional tolerance. No proof of active defence or intervention amount. Confidence: high figures, medium reaction-function inference.
+
+*** | US–China trade / semiconductor terms | two-way | renewal prospects improved
+US intention to extend truce (Trump 10 Dec) and Greer's short/conditional extension preference (15 Dec Reuters); 16 Dec MFA readout discusses chips but no binding duration, tariff terms or licenses. Risk reduced vs expiry without renewal, not necessarily durable trade relief. Section 301 risk persists.
+
+*** | Housing/fiscal transmission and Vanke | CNH negative tail | persistent
+Weak private balance sheets, unquantified net fiscal impulse and unresolved bondholder process constrain confidence. The grace period is not a payment or resolution (B3/F). Low confidence on exact daily FX contribution.
+
+Material market debates
+
+1. Global versus domestic. CNH resilience in the first part of the dollar rally contrasts with post-activity underperformance. The change matters for interpreting future dollar retracements: weakness versus a stable/falling dollar, weakening CFETS and Asian peer strength would corroborate rising domestic influence; rebound alongside USD weakness despite soft domestic data would favor the global-dollar/external-buffer account. Require matched market observations rather than inferred betas.
+
+2. Is the PBoC's FX reaction function becoming asymmetric? The stable fix crossing relative to bilateral spot while the basket remains firm is more instructive than simply calling the fix weak or strong. Moderate bilateral weakness may remain acceptable for exports/easing space, while repeated spot weakness through a stable or stronger fix could signal resistance to overshooting. Monitor absolute fix, model residual and spot-minus-fix separately. Persistent upward fix drift with broader basket weakness favors tolerated depreciation; repeated stronger-than-model fixes and/or stable fixing through persistent weakening favor marginal support. One print does not establish a policy break. Disorderly depreciation with a weakening basket or falling settlements would tighten the monetary-policy constraint.
+
+3. Is the conversion buffer self-reinforcing or reversible? CICC and SocGen agree expectations matter, but differ in their 2027 conviction. Recent technical weakness and November hedging imbalance, rising FX purchase ratio and downside domestic surprises increase sensitivity to reversal. Actual December corporate settlement/deposit data and trade volume are required; do not infer outflows from price or option turnover. A continued settlement surplus with credible trade access would sustain the buffer, while falling external volumes plus reduced conversion would challenge the appreciation thesis.
+
+4. AI risk has two distinct horizons. A short global AI-financing shock strengthens haven USD without automatically weakening China's external fundamentals. Sustained tech-demand deceleration could instead combine risk-off currency pressure with a loss of China's export cushion. Monitor semiconductor volumes, funding spreads and corporate settlement; the 16 Dec mainland AI-hardware rally/HK underperformance illustrates divergent sector effects. No sustained Chinese export shock is already established.
 
 D4. TODAY — 16 DECEMBER — LATEST MARKET INTELLIGENCE
-Paris morning; offshore session in progress; do not count as a completed daily tape session.
-• 03:11 CET Asian Reuters DXY 105.80, near highs; Fed January hike futures 81.5%. Dollar holding ground as traders reassess further hikes.
-• 16 Dec Asian Reuters-attributed report (published 06:31 CET): offshore touched 6.7160, weakest since 2 Oct; onshore hit 6.7110 then 6.7097 at 03:49 CET, weakest since 28 Sep. Onshore reported heading for a tenth consecutive losing session, −0.8% MTD and +4.2% YTD (Reuters does not specify close convention; the verified 16:30 Beijing series shows an appreciation on 10 Dec, so the streak is not reproduced on that basis and not asserted as a CNH streak). DXY topped 106. Offshore extreme vs previous vendor close indicative only; no final return. Source: https://economictimes.indiatimes.com/markets/us-stocks/news/chinese-yuan-hits-over-two-month-low-against-dollar-as-weak-economic-data-weigh/articleshow/136778334.cms
-• Around 02:15 CET (09:15 Beijing) official CNY midpoint 6.7061, model 6.6960 (+101 pips). Compared with 15 Dec +133 and 14 Dec +215, model deviation narrower; onshore spot 6.7097 is now 36 pips numerically above the fix. Flat fix potentially resists weakness rather than appreciation at current spot. Distinguish onshore fixing from CNH.
-• PBoC O/N reverse repo RMB53.5bn at 1.25%, RMB181.5bn matured, −128bn net overnight; 16 Dec SHIBOR O/N +0.4bp to 1.256%, 7d +0.1bp to 1.289%. Small repricing, no policy-rate adjustment. The 15 Dec wider liquidity injection +162.5bn remains intact as a separate observation.
-• 05:41 CET China MFA release on 15 Dec dinner: discussions include chip cooperation; US stated extension intention on 10 Dec, but no verified formal agreement or duration. Greer prefers short/conditional terms. Market reaction to this precise release not established.
-• 04:30/05:00 CET Asian equity midday: Shanghai +0.13%, ChiNext +1.83% versus Hang Seng −0.83% and Hang Seng Tech −1.05%. Mainland AI hardware led while consumer-oriented sectors lagged; tech rally and weak breadth coexist. China CGB futures 10Y +0.05%, 30Y −0.08% at midday. Do not equate divergent asset prices to observed currency flows.
-• Goldman Sachs changed US rate-hike call to January following Williams’ comments (Reuters 16 Dec; Xinhua Finance 12:05 Beijing relay specifies +25bp in January vs previously March). This is external institutional research and a verified timing revision of the US call, not GS CNH forecast revision or evidence of China derivatives pricing.
-• New professional reporting after November data: the full Reuters article as republished by Business Recorder names MUFG senior currency analyst Lloyd Chan for the investment and consumption drag; DBS economists expect gradual managed appreciation given weak domestic demand, warn that stronger RMB could hurt exports if AI demand slows, and favor faster fiscal implementation. This corrects the earlier relay attribution, not an institutional forecast revision. The previously named 9 Dec Lloyd Chan pre-Fed view remains separate. Source: https://www.brecorder.com/news/40453893/chinas-yuan-hits-more-than-2-month-low-as-softer-macro-data-weighs. 07:19 displayed vendor bid/ask and inconsistent midpoint excluded; no confirmed reversal.
-• Remaining session catalyst: US retail sales 14:30 CET; scheduled US activity releases, if confirmed, matter for dollar/front-end repricing. Monitor whether USD/CNH retreats with dollar, or domestic weakness continues to dominate. Today evidence not a synchronized execution snapshot.
-Sources: https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/
-https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/
-https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml
-https://www.cnfin.com/flash/ ; https://m.thepaper.cn/newsDetail_forward_34710466 ; https://www.cls.cn/detail/2563485 ; https://www.huilv8.com/renminbi/offshore
-CFETS / PBoC / indicative reporting as D1/C.
+Paris morning cutoff 07:49 CET, session unfinished; no current evening refresh.
+
+16 DEC — ASIAN FX / DOMESTIC DATA — ****
+Reuters: USD/CNH touched 6.7160 (weakest since 2 Oct); USD/CNY 6.7097 at 03:49 CET after 6.7110 extreme. Lloyd Chan (MUFG) attributed pressure to investment/consumption weakness; DBS economists favor gradual managed appreciation conditional on external AI demand. This is a new professional reading, not a numerical target revision. DXY exceeded 106 intraday. No verified executable live quote.
+
+16 DEC — FIX / FUNDING — ***
+CNY midpoint 6.7061, +101 pips versus model, +36 pips spot-minus-fix; small SHIBOR moves despite overnight net withdrawal. Reaction-function distinction in D3/C, no policy-rate adjustment.
+
+16 DEC — US–CHINA ENGAGEMENT — ****
+05:41 CET MFA readout of 15 Dec dinner: discussions including chips; US extension intention previously stated, short/conditional terms reported by Reuters. No agreed license, expiry change or binding duration.
+
+16 DEC — RELATIVE RATES / GLOBAL RISK — ***
+Goldman Sachs US Economics moved forecast hike timing from March to January following Williams' comments (Reuters). January futures ~81.5% separately; no new GS CNH forecast. 15 Dec US PPI was mixed (annual headline cooler, underlying monthly core/services firm), not a broad dovish shock. Asian equities: ChiNext +1.83% vs Hang Seng Tech −1.05% midday; AI hardware led mainland market despite narrow breadth. No established price reaction to individual headlines.
+
+As of morning cutoff: remaining focus US retail sales 14:30 CET; watch bilateral CNH relative to DXY and the basket, not an assumed daily return. Source: Reuters 16 Dec, MFA, CFETS/SHIBOR, Asian midday reporting.
 
 E. SELL-SIDE RESEARCH & FX CONSENSUS
 E1. INSTITUTIONAL FORECAST TRACKER
-All search/retrieval dates 16 Dec unless otherwise noted. Preserve original horizon, pair and research team; numeric forecasts sourced from professional reporting or primary documents. The 9 Dec Reuters RMB forecast comparison is expressed in yuan per US dollar (conventionally USD/CNY); the table does not explicitly specify onshore versus offshore for every house. Do not assert onshore execution or treat it as a post-15-Dec poll. Explicit pair labels in separate primary house forecasts are retained. Previous targets are shown only where verified; retained same target is not a new revision. Unknown targets/horizons intentionally blank.
+Reuters nine-house 9 Dec RMB forecast comparison (yuan per dollar, conventionally USD/CNY; specific onshore/offshore instrument not stated per house). Pre-Fed and pre-November activity. Dash = blank in source.
 
-Mandatory core:
-GOLDMAN SACHS — global economics / FX research attribution, team not fully specified for Reuters FX.
-FX: 6.30 USD/CNY end-2027 (9 Dec Reuters table; retained from prior state; no verified newer China FX revision). 6.50 USD/CNY Q2 2027 (9 Dec Reuters, exact Q2 column now independently confirmed in French full-table rendering with end-2026 blank). No revision: older horizon recovered. 30 Nov primary economics: GDP 4.6% 2026, 4.5% 2027; external competitiveness and targeted support. 11 Dec CEWC continuity. 16 Dec US Fed earlier January call new external research only. Previous comparable FX target not established. Source quality: verified professional FX reporting; primary economics.
-https://www.goldmansachs.com/insights/articles/china-gdp-is-expected-to-increase-4-5-percent-in-2027/
-https://www.investing.com/news/economy-news/yuan-seen-extending-gains-into-2027-though-appreciation-pace-to-slow-analysts-say-5075521
-
-J.P. MORGAN — Global Research economics / Private Bank separately.
-FX: no verified current numerical house FX forecast; 6.50 end-2027 lead remains provisional, excluded. Global Research's 2 Dec 2027 external outlook (3 Dec CLS reporting) sees Fed tightening through March to 4.50–4.75% then hold; monetary over-tightening is its leading risk, despite constructive AI base case (semis ~60% of projected 2027 S&P profit growth; MSCI China 77, ~17% above 30 Nov). This is an external USD-support/risk channel, not a China FX target. Global Research Feng Zhu discusses 4.5% growth in 2027, weak domestic demand and another possible 20–30% decline in certain housing indicators; accessible December outlook, exact primary publication date unresolved, not treated as a newly dated policy event. Private Bank November View 4–4.5% GDP and 0.9–1.1% core inflation outlook (separate division). No verified comparable previous FX target/revision. Source quality: primary outlooks, timeline limits.
-https://www.jpmorgan.com/insights/global-research/outlook/market-outlook
-https://finance.eastmoney.com/a/202612033946740557.html (CLS report of 2 Dec outlook)
-https://privatebank.jpmorgan.com/content/dam/jpm-pb-aem/global/en/documents/the-november-view.pdf#page=22
-
-MORGAN STANLEY — economics / FX attribution via professional comparison.
-FX: USD/CNY 6.60 end-2027 reported in 14 Dec professional December compilation; underlying exact forecast publication date not established, retained as dated reporting, not a confirmed fresh target. 2027 GDP ~4.4%, no rate-cut baseline, broad fiscal deficit 11→10.5% of GDP in the comparison, not a RRR forecast. Scout lead of 4 Dec Robin Xing roundtable with same target remains provisional: underlying report not openable and team/title not reliably established. Prior 6.65 end-2026 lead not verified, not a revision. Tactical China FX after 15 Dec not verified. Source quality: professional comparative reporting; original proprietary note not obtained.
-https://en.infomaxai.com/news/articleView.html?idxno=152915
-
-CITI — global FX leadership / economics separately.
-FX: 12 Nov Reuters interview, Citi global head of FX (Figueiredo) sees ~6.50 USD/CNY by mid-2027 as a reasonably bullish expectation; individual attributable view, not established official house target. Economics 2027 GDP ~4.1%, two 10bp LPR cuts and 50bp RRR cut reported 14 Dec, underlying forecast date unresolved. No confirmed revised target. Cross-border business theme: Chinese firms' internationalization can boost demand for CNY services; not a current specific trade flow.
-https://www.reuters.com/business/finance/citi-turns-china-incs-global-expansion-yuan-grow-cross-border-business-2026-11-12/
-https://en.infomaxai.com/news/articleView.html?idxno=152915
-
-BANK OF AMERICA — FX attribution via Reuters, exact team not fully specified.
-FX: USD/CNY 6.45 end-2027 (9 Dec Reuters; retained). Earlier no-cut China policy expectation in permanent research, no new dated China policy/FX revision verified. 6.60 end-2026 now validated in Reuters table with Q2 blank. The prior 6.40 lead is unsupported by this source (BNP's end-2027 target is 6.40); retire the alleged BofA number from active forecasts, without claiming proven provenance of the error. Previous comparable target not established. Source quality: verified professional FX reporting.
-Reuters table link below.
-
-BNP PARIBAS — research and WM distinct.
-FX/research: USD/CNY 6.40 end-2027 (9 Dec Reuters; retained). Jacqueline Rong, China economist, expects export engine still leading into 2027 (8 Dec, permanent research); weak domestic demand remains issue.
-Wealth Management primary monthly FX outlook (3 Dec): USD/CNY 6.70 3m, 6.60 12m. These are separate WM targets, not revisions of Reuters 6.40 year-end research target and not identical horizons. Prior comparable WM targets not established in verified research. Supplemental primary December Equity Focus tables, newly reviewed in second 16 Dec sweep: confirm USD/CNY 3m 6.70 and 12m 6.60, add EUR/CNY 3m 7.17 and 12m 7.72 (spot references 25 Nov: EUR/CNY 7.31, USD/CNY 6.67). Economics table dated 23 Nov: China GDP 4.6% 2026, 4.5% 2027, CPI 1.0%/1.2%; Bloomberg consensus in that table 4.6%/4.4% and 1.0%/1.1% respectively. Underlying November forecast/reference vintage, December edition exact day not independently established; no new revision inferred. EUR/CNY rise at 12m despite USD/CNY decline is consistent with EUR/USD appreciation in the same WM table (1.17 12m); no mixing of pairs. Source quality: professional Reuters and primary WM.
-https://wealthmanagement.bnpparibas.com/content/dam/wmpublicsite/global/pdfs/en/december-2026/MonthlyfocusFX_december26.pdf#page=8
-https://wealthmanagement.bnpparibas/content/dam/wmpublicsite/global/pdfs/en/december-2026/Equity%20Focus%20Dec26%20EN%20v3%20ES.pdf#page=13
-
-SOCIETE GENERALE — FX strategy, attributable secondary research.
-FX: 9 Dec Reuters comparison USD/CNY Q2 2027 6.70 and end-2027 6.90 (retained; Q2 horizon from clearly rendered table). Older 16 Nov Emerging Markets outlook by Kiyong Seong recovered via 9 Dec AktienCheck and 2 Dec FXStreet relay: Q1 trough ~6.60, 10Y CGB 1.40% mid-2027 then 1.60% end-2027, GDP 4.7%; expects abundant liquidity with conventional policy cut less likely, possible increased FX deposit RRR if yuan approaches 6.60. Views O/N anchor shift as de facto easing (bank interpretation, not Owner equivalence). Published ideas: limited long USD/CNY and long-duration CGB exposure (historical attributed research, not a recommendation). Risks to view: stronger official support for RMB internationalization, USD weakness from US political standoff. Source reports low foreign ownership of Chinese bonds (~1.5%); denominator not validated as CGB-only. Original note not obtained; no new forecast revision. https://aktiencheck.de/artikel/china-ausblick-2027-yuan-wende-staatsanleihen 1 Dec FX strategy reporting: possible low near 6.60 Q1 2027 followed by reversal toward 6.90 end year. Rationale: initial RMB strength may fade as global USD/relative-policy and growth developments turn. This is principal bearish RMB dissent among comparable end-2027 forecasts; no verified numeric revision after 11 Dec. Do not infer revision from 6.60 Q1 tactical versus 6.70 Q2.
-https://www.fxstreet.com//news/chinese-yuan-gains-against-us-dollar-may-reverse-in-2027-societe-generale-202612011703
-https://www.zonebourse.com/actualite-bourse/le-yuan-devrait-poursuivre-sa-progression-jusqua-en-2027-mais-a-un-rythme-plus-lent-selon-les-ana-ce7850dade80f223
-
-DEUTSCHE BANK — FX attribution via Reuters, exact team not fully specified.
-FX: USD/CNY 6.30 end-2027, 9 Dec Reuters (retained). 6.50 Q2 2027 confirmed from correctly rendered Reuters table, end-2026 blank. No new revision. No further China policy-rate cut scenario in prior research, retained as dated old view with no newly verified revision. No fresh direct China tactical note confirmed. Previous comparable target unavailable. Source quality: verified professional reporting.
-Reuters 9 Dec comparison:
-https://www.investing.com/news/economy-news/yuan-seen-extending-gains-into-2027-though-appreciation-pace-to-slow-analysts-say-5075521
-https://www.zonebourse.com/actualite-bourse/le-yuan-devrait-poursuivre-sa-progression-jusqua-en-2027-mais-a-un-rythme-plus-lent-selon-les-ana-ce7850dade80f223
-
-Supplementary inventory (latest available credible forecast; horizons kept distinct)
-UBS | USD/CNY end-2026 6.60; end-2027 6.25 | Reuters 9 Dec | strongest RMB forecast in comparable table; retained, no verified revision.
-RBC | USD/CNY end-2026 6.65; Q2 2027 6.55; end-2027 6.45 | Reuters 9 Dec | retained.
-HSBC | USD/CNY end-2026 6.65; Q2 2027 6.55; end-2027 6.50 | Reuters 9 Dec | retained; no newer target verified.
-OCBC | USD/CNY Q2 2027 6.53; end-2027 6.46 | Reuters 9 Dec; separately offshore USD/CNH end-2026 6.62, end-2027 6.46 from Nov outlook/Dec carry-over. Distinguish separate quoted pair and horizon; 15 Dec tactical commentary limits both severe weakness and aggressive appreciation.
-Standard Chartered WM | USD/CNH 3m 6.62; 12m 6.52 | primary 11 Dec 2027 outlook | latest verified direct offshore targets; separate global research GDP 4.3% in 2027 vs 4.6% 2026 (3 Dec), not WM policy forecast. No verified same-team revision.
-https://www.sc.com/en/uploads/sites/66/content/docs/wm-outlook-2027-rebalancing-for-mid-cycle-priorityprivate-11-december-2026.pdf#page=28
-MUFG | USD/CNY end-2027 6.50 | 1 Dec primary FX outlook | Lloyd Chan pre-Fed 9 Dec cautions USD strength; no new numerical revision.
-https://mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/
-DBS | USD/CNY end-2026 6.60; end-2027 6.64 | primary 23 Nov | slower/partial reversal profile, original publication date retained.
-https://www.dbs.com/insightsdirect/api/s3/dbs-buffer/article_attachment/20261123/10-43-34_261123_insights_understanding_china.pdf#page=17
-ING | USD/CNY end-2027 6.50 (6.4–6.8 range), prior research | 15 Dec economics commentary new; no new dated FX target found. Rate forecast 10bp easing around mid-2027 as prior.
-Mizuho | USD/CNH end-2027 6.50 | 14 Dec comparison reporting; original forecast date unverified, not a new revision.
-Nomura | no verified current numeric FX forecast; 4 Dec model lead (6.50 offshore by end-Feb 2027; possible 10% appreciation tolerance) stays provisional pending original or reliable professional corroboration. 14 Dec compilation reports 2027 GDP 4.0% and 10bp easing; no inferred FX target.
-ANZ | 14 Dec Zhaopeng Xing credit interpretation, no current numeric FX target verified.
-Capital Economics | 14 Dec policy forecast noted in C; 15 Dec Nguyen Hoang Nam AI export risk, no new verified FX target.
-Commerzbank | 11 Dec CEWC/RRR timing, no verified new FX target.
-Domestic specialist coverage: Guosheng Xiong Yuan and Yuekai Luo Zhiheng inflation forecasts retained; Nanhua Futures trading commentary 9/11/14 Dec; COFCO trade turning-point commentary 14 Dec; Wang Qing policy forecast comparison. CICC FX research | 9 Dec published outlook (14 Dec Li Liuyang commentary confirms): end-2026 USD/CNY base 6.60, approximately 3% RMB appreciation during 2027, i.e. implied ~6.40 (Owner translation, not a precise target in reviewed article); DXY range 96–106, center ~101, early strength then softer. U.S. Fed baseline unchanged 4.00–4.25% after December hike, diverges from JPM/market; strong export FX income/conversion persists but increment slows with high base and rate differential. Two-way volatility rises. Exact 6.2–6.3 upside scenario and REER lead pending full CICC original validation. Independently readable research distribution: https://finance.eastmoney.com/a/202612093950630167.html ; https://www.guandian.hk/article/20261209/10093845.html ; Xinhua 14 Dec https://m.21jingji.com/article/20261214/herald/1c548a25b7211da4db59412e8b7db2f4.html. Do not mix estimated target with Reuters original table.
-Sources: Reuters and individual documents above; https://en.infomaxai.com/news/articleView.html?idxno=152915 ; WEEK.
-
-E2. RECENT SELL-SIDE RESEARCH TAPE
-16 DEC — MUFG / LLOYD CHAN & DBS ECONOMISTS — CHINA FX AND DOMESTIC DEMAND — ****
-Status: NEW PROFESSIONAL REPORTING. Full Reuters text independently retrieved through Business Recorder; earlier Economic Times relay led to incorrect attribution. Lloyd Chan (MUFG senior currency analyst) sees weak investment and subdued consumption weighing on RMB. DBS economists favor very gradual managed appreciation, warn outright strength can hurt exports if AI demand softens, and emphasize faster fiscal follow-through. No numerical target revision; MUFG end-2027 USD/CNY 6.50, DBS end-2026/end-2027 6.60/6.64 retained from primary prior outlooks. Distinguish named analyst from separately attributed team.
-Source: https://www.brecorder.com/news/40453893/chinas-yuan-hits-more-than-2-month-low-as-softer-macro-data-weighs ; earlier relay https://economictimes.indiatimes.com/markets/us-stocks/news/chinese-yuan-hits-over-two-month-low-against-dollar-as-weak-economic-data-weigh/articleshow/136778334.cms
-
-16 DEC — STANDARD CHARTERED WEALTH MANAGEMENT — ***
-Status: NEW PROFESSIONAL REPORTING / retained forecast, Hong Kong RTHK 11:28 local (04:28 CET). 3m/12m CNH 6.62/6.52 unchanged vs 11 Dec primary. DXY 3m/12m 102.7/99.5; WM expects one Fed hike in March then potential Q4 easing rather than the more aggressive market path. Team distinction from Global Research. No China FX revision; exact names in Scout's inaccessible alternate report not independently validated.
-Source: https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1881733-20261216.htm?spTabChangeable=0
-
-16 DEC — BNP PARIBAS WM — NEWLY DISCOVERED DECEMBER EDITION — **
-Status: NEWLY DISCOVERED primary tables, not new dated forecast. Confirm same USD/CNY 3m/12m 6.70/6.60; newly captured EUR/CNY 7.17/7.72 with November spot/data references; economics 2027 GDP +4.5% and CPI +1.2%. Publication month December, exact day not established. No change versus the verified 3 Dec USD/CNY targets; EUR cross is separate. Source: December Equity Focus primary table in E1.
-
-16 DEC — GOLDMAN SACHS — US ECONOMICS / FED — ***
-Status: NEW PUBLICATION, external driver.
-View: moved Fed hike forecast forward to January following Williams' comments (Reuters). No CNH target update stated.
-Implication: reinforces potential USD relative-rate pressure; distinction between individual bank call and futures 81.5% separately verified. No prior exact target schedule invented.
-Source: https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/
-
-15 DEC — ING / LYNN SONG — CHINA ACTIVITY — ****
-Status: NEW PUBLICATION. Confidence and private investment are central issues; weak activity indicates domestic demand support remains necessary. Macro evidence: all three headline releases miss, but autos are the largest retail drag and related output weakness; non-auto retail improved. ING specifically sees potential benefit from a rate cut while another RRR cut may be largely ineffective. Distinct from Owner/Commerzbank quantity-tool sequencing hypothesis. No numerical FX forecast revision in note.
-Source: https://think.ing.com/articles/china-november-data/
-
-15 DEC — CAPITAL ECONOMICS / NGUYEN HOANG NAM — GROWTH — ***
-Status: NEW PUBLICATION (Reuters). External AI-related support could cool in 2027. More vulnerable two-speed growth when external tailwind slows; reinforces concern that exports alone cannot compensate for domestic weakness. Not a new FX target.
-Source: Reuters 15 Dec hard activity (B).
-
-15 DEC — OCBC / FX RESEARCH — TACTICAL — ***
-Status: NEW PROFESSIONAL REPORTING. Stable fix and trade/settlement buffer limit severe weakness; wide yields and high basket valuation limit pace of gains. Directional tension, no documented numeric target revision.
-Source: https://www.brecorder.com/news/amp/40453709
-
-14 DEC — OCBC / CHRISTOPHER WONG & SIM MOH SIONG — ***
-Status: NEWLY DISCOVERED contemporaneous research, published by FXStreet 14 Dec 20:48 UTC. Steady 6.7050–6.7090 fix range against weaker spot suggests limited intention to push RMB substantially weaker. Measured appreciation remains the medium-term view, contingent on external surplus/conversion, but extended broad USD gains or tech-linked risk aversion could extend weakness. Historical technical resistance 6.6940/6.7000 then 6.7070, support 6.6740/75 then 6.6620, dated 14 Dec and now partly exceeded; not fresh support/resistance or a recommendation.
-Source: https://www.fxstreet.com//news/chinese-yuan-medium-term-gains-against-us-dollar-still-favored-ocbc-202612142048
-
-14 DEC — WELLS FARGO / ERIK NELSON & TD / JAYATI BHARADWAJ — FX — ***
-Status: NEWLY DISCOVERED older, countervailing tactical views in professional relays of Bloomberg reporting. Nelson sees soft activity and a firm dollar possibly causing Beijing to tolerate greater RMB weakness. Bharadwaj expects interest-rate differentials to exert further pressure, while the surplus can restrain the pace. Bloomberg headline/report corroborates yuan moving below its 100-day average for the first time in over a year. No new numerical house forecast or demonstrated actual policy choice. Full Bloomberg original body not accessible; independently readable secondary relay, not primary research.
-Sources: https://www.bloomberg.com/news/articles/2026-12-14/chinese-offshore-yuan-falls-to-three-week-low-amid-dollar-rally ; https://www.briefs.co/news/yuan-falls-to-weakest-since-nov-19-as-dollar-rally-pressures/ ; https://financefundsupdate.com/currencies/yuan-hits-weakest-since-nov-19-on-dollar-rally/
-
-14 DEC — ANZ / ZHAOPENG XING — CREDIT — ***
-Status: NEW PUBLICATION. Weak household demand and nonbank credit composition qualify loan rebound; possible equity support interpretation not verified transactions. No FX target change.
-Source: Reuters credit article (B).
-
-14 DEC — CAPITAL ECONOMICS — MONETARY POLICY — ***
-Status: NEW PROFESSIONAL REPORTING. Expects 20bp of easing each in 2027/28. Domestic confidence, loan growth and deflation risk are key. Do not equate to market-implied path or particular LPR horizon without confirmation.
-Source: Reuters credit article (B).
-
-14 DEC — GAVEKAL / WEI HE — FX — ***
-Status: NEW PROFESSIONAL REPORTING. Sees slower pace of yuan appreciation even as export outlook moderates; conditional view, not published numeric house target. Nanhua / COFCO contextual trade commentary also captured D2.
-Source: https://www.brecorder.com/news/amp/40453524
-
-14 DEC — CITI / MORGAN STANLEY / OTHER ECONOMISTS — POLICY COMPARISON — ***
-Status: NEWLY DISCOVERED reporting, underlying primary forecast dates not established. Wide dispersion on cuts, RRR and fiscal thrust: Citi two LPR cuts/50bp RRR, MS holds; economists differ in assumptions about domestic demand and policy transmission. GDP 2027: UBS 4.6%; GS/ING/MUFG 4.5%; MS 4.4%; StanChart/DBS/Mizuho 4.3%; BBVA 4.2%; Citi 4.1%; Nomura/Barclays 4.0%. CPI GS/Mizuho 0.5%, MS 0.7%, StanChart below 1%, DBS/BBVA 1.0%, ING 1.1%. Hui Shan / GS sees property drag narrowing from 1.8pp to 1.3pp and real export growth cooling 8.5%→6%; Citi sees possible negative H2 PPI if oil stays near $65. Broad fiscal deficit estimates GS 10→9.5%, MS 11→10.5%, not reserve requirements. Original individual forecast vintages unknown; comparison dates not revisions. No claim of new target revisions on 14 Dec.
-Source: https://en.infomaxai.com/news/articleView.html?idxno=152915
-
-11 DEC — STANDARD CHARTERED WEALTH MANAGEMENT — FX OUTLOOK — ***
-Status: VERIFIED primary dated publication, retained/discovered in current sweep. USD/CNH 6.62 3m, 6.52 12m: sees appreciation from current levels but slower than strongest bullish Reuters-table forecasts. Original horizons and team in E1; no verified prior same-horizon target.
-Source: primary 11 Dec outlook in E1.
-
-11 DEC — GOLDMAN SACHS / COMMERZBANK — CEWC POLICY READ-THROUGH — ***
-Status: CARRY-OVER from prior trading/WEEK and professional research. GS sees continuity; Commerzbank sees potential early RRR move. Easing scope is conditional rather than evidence of fresh cuts. No verified China FX target change.
-Source: WEEK CB tape, earlier professional research/14 Dec institutional comparison.
-
-11 DEC — UOB / QUEK SER LEANG & LEE SUE ANN — **
-Status: NEWLY DISCOVERED older tactical note. UOB saw developing USD/CNH upside momentum, possible 6.6870 within 24 hours, 6.6945 over 1–3 weeks, conditional on staying above then-support 6.6660 (10 Dec spot reference 6.6740). These levels were exceeded by 16 Dec Asian ~6.7160; demonstrates stronger follow-through than the dated tactical note anticipated, not a new target or current technical level. Source: https://www.tmgm.com/fr/analysis/market-news/article/chinese-yuan-may-weaken-against-us-dollar-uob-202612112019 (FXStreet relay, AI-assisted/editor-reviewed).
-
-9 DEC — CICC — 2027 FX OUTLOOK — ****
-Status: NEWLY DISCOVERED older publication, 9 Dec readable distribution, 14 Dec Xinhua under Li Liuyang corroborates. Base 6.60 USD/CNY end-2026 and ~3% RMB appreciation in 2027; DXY 96–106 (~101 midpoint), stronger early then weaker as Fed repricing potentially reverses; export receipts and corporate conversion support yuan, but high base and negative differential limit increment. AI and trade developments may intensify two-way fluctuations. CICC baseline Fed holds after Dec unlike JPM and current market expectations. No invented precise year-end target, no asserted forecast revision. Sources E1.
-
-9 DEC — REUTERS NINE-HOUSE FX COMPARISON — ****
-Status: CARRY-OVER, pre-Fed and pre-November activity. Nine verified end-2027 targets and correctly mapped intermediate forecasts in E1/E3. In the actual table GS/DB 6.50 and OCBC 6.53 belong to Q2 2027; UBS/BofA 6.60 belong to end-2026. Blank cells preserved. Professional rationales: HSBC emphasizes political/structural goals versus growth, margins and rate spread; BNP anticipates expectation-supported exporter sales; SocGen sees slower selling if appreciation expectations recede; Deutsche Bank cites low-vol appreciation, internationalization and European pressure; GS cites export share and limiting protectionist pressure; UBS emphasizes surplus and softer outflows, with policy restraining excessive speed. Strong majority expect CNY appreciation, but timing and dispersion material. Lloyd Chan/MUFG warned pre-Fed USD upside. No current new consensus claimed.
-Source: Reuters 9 Dec comparison in E1 and daily report in D2.
-
-8 DEC — BNP PARIBAS / JACQUELINE RONG — EXPORTS — ***
-Status: CARRY-OVER from latest WEEK. Export strength expected to remain important in 2027; risks from concentration and trade policy. No target revision established.
-
-3 DEC — BNP PARIBAS WM — FX OUTLOOK — ***
-Status: CARRY-OVER / primary documentation verified. 3m 6.70 and 12m 6.60 USD/CNY; separate research team from Reuters 6.40. Different conviction/horizon is not a revision.
-
-1 DEC — SOCIETE GENERALE — FX STRATEGY — ***
-Status: CARRY-OVER. Q1 RMB strength near 6.60 potentially precedes reversal to 6.90 at end 2027. Q2 6.70 confirmed in 9 Dec comparison. The outlier is relevant because positive near-term tactical and negative longer-term direction coexist.
-Source: FXStreet / Reuters in E1.
-
-2 DEC — J.P. MORGAN — GLOBAL RESEARCH OUTLOOK — ****
-Status: NEWLY DISCOVERED older publication (2 Dec outlook, CLS 3 Dec reporting). Fed to 4.50–4.75% after Dec/Jan/Mar hikes, then hold; global tightening/AI financing vulnerability even with constructive AI baseline. Conditional implications for USD strength and China's tech export buffer, not a JPM numerical CNH target. Source E1.
-
-16 NOV — SOCIETE GENERALE / KIYONG SEONG — EM OUTLOOK — ****
-Status: NEWLY DISCOVERED older research, published secondary 9 Dec. Q1 USD/CNY trough ~6.60 then reversal to 6.90 end-2027; 10Y CGB 1.40% mid-year then 1.60% end-year. Potential FX reserve requirement increase near 6.60, abundant liquidity despite lower conventional policy-cut probability; expectation-sensitive exporter conversion is a key fragility. Distinct from 1 Dec update and Reuters table, consistent rather than revised. Risks stronger currency support from Beijing or USD weakness. Source E1.
-
-Forecast revision audit: no verified post-11-Dec core China numerical FX forecast revision. The Goldman Fed call revision is external and recorded separately; Morgan Stanley/Citi material discovered in later reporting does not establish a newly issued forecast or changed conviction. Keep revision history distinct from additional discoveries.
-
-E3. CONSENSUS & DISPERSION
-Comparable Reuters 9 December USD/CNY table (end-2026 | Q2 2027 | end-2027; — = blank in source):
-Institution | end-2026 | Q2 2027 | end-2027
+Institution | End-2026 | Q2 2027 | End-2027
 UBS | 6.60 | — | 6.25
 Goldman Sachs | — | 6.50 | 6.30
 Deutsche Bank | — | 6.50 | 6.30
 BNP Paribas | — | — | 6.40
-BofA | 6.60 | — | 6.45
+Bank of America | 6.60 | — | 6.45
 RBC | 6.65 | 6.55 | 6.45
 OCBC | — | 6.53 | 6.46
 HSBC | 6.65 | 6.55 | 6.50
-Societe Generale | — | 6.70 | 6.90
-Source: Reuters/Zonebourse 9 Dec in E1, complete rendered table. Do NOT assign all two-value rows to same horizons. The Scout's tentative end-2026 assignment for GS, DB and OCBC is wrong; corrected above. 9 Dec original consensus unchanged; four explicit end-2026 forecasts range 6.60–6.65, not a full consensus. Current onshore 6.7097 is above these; 6.60–6.65 requires USD/CNY to fall ~1.64%–0.89% over the remaining 11 nominal weekdays (17–31 Dec; local/offshore holiday and liquidity conventions differ). End-2026 is not yet realized. Reuters comparison does not explicitly identify the underlying onshore/offshore instrument for each house; this is a spot illustration only.
+Société Générale | — | 6.70 | 6.90
+Source: Reuters 9 Dec, complete rendered comparison (G). Team not fully specified for each institution. Correct horizon mapping retained; no BofA 6.40 verified. No verified new core numeric FX target revision since 11 Dec.
 
-Nine-house median 6.45, range 6.25–6.90, 8/9 below prevailing ~6.70 levels. Earlier six-house 20 Nov median 6.44 (different sample; not an established revision). Reuters comparison is neither a fresh dated survey after 14–15 Dec releases nor a full eight-core-bank consensus. Other private bank/WM and offshore targets not pooled; Morgan Stanley newly discovered December comparison 6.60, Citi named mid-2027 individual 6.50, and Standard Chartered WM offshore 12m 6.52 are useful context without mixing horizons/pairs.
+Other verified/attributable targets — original horizons and teams separate (not pooled):
+Institution/team | Pair | Original horizon(s) / target | Vintage / status
+Morgan Stanley | USD/CNY | End-2027 6.60 | 14 Dec professional comparison; underlying research date not established, no proven revision
+Citi global FX head Figueiredo | USD/CNY | Mid-2027 ~6.50 | Reuters 12 Nov; individual view, not official house target
+J.P. Morgan Global Research | — | No verified numerical China FX target | latest research 2 Dec global outlook; unresolved lead in E5
+BNP Paribas WM | USD/CNY | 3m 6.70 / 12m 6.60 | 3 Dec primary, separate WM team
+BNP Paribas WM | EUR/CNY | 3m 7.17 / 12m 7.72 | December Equity Focus, 25 Nov spot reference; newly reviewed, not fresh revision
+SocGen EM/FX | USD/CNY | Q1 ~6.60 trough / End-2027 6.90 | 16 Nov Kiyong Seong (9 Dec relay) and 1 Dec strategy; consistent with survey
+OCBC FX | USD/CNH | End-2026 6.62 / End-2027 6.46 | November outlook/December carry-over, separate offshore pair
+Standard Chartered WM | USD/CNH | 3m 6.62 / 12m 6.52 | 11 Dec primary, reaffirmed 16 Dec reporting
+MUFG | USD/CNY | End-2027 6.50 | 1 Dec primary
+DBS | USD/CNY | End-2026 6.60 / End-2027 6.64 | 23 Nov primary
+ING | USD/CNY | End-2027 6.50 (6.4–6.8 range) | prior research, no new dated target
+Mizuho | USD/CNH | End-2027 6.50 | 14 Dec professional comparison; original vintage unverified
+CICC | USD/CNY | End-2026 6.60; ~3% RMB gains in 2027 | 9 Dec distribution / 14 Dec Li Liuyang commentary; ~6.40 Owner translation, not a precise reported target
+Nomura | — | No verified numeric FX target | proprietary/model lead unresolved, E5
+Sources: Reuters; individual WM/FX outlooks; 14 Dec Infomax professional comparison; WEEK, CICC/Xinhua. Selective traceable titles/URLs in G. All latest available forecasts retained with vintage; newly discovered reporting is not an issued revision.
 
-Dominant agreement: external surplus and managed policy provide support, likely slower appreciation from elevated RMB basket levels. Wide differences about magnitude and timing. Bullish camp GS/DB/UBS sees larger medium-term appreciation; BNP/HSBC/BofA/OCBC moderate gains. SG sees early strength but reversal, DBS also a less constructive end-year profile relative to its end-2026 level. BofA and other unchanged targets are retained, not evidence of fresh conviction. Citi and MS policy disagreement reflects uncertainty over household credit, fiscal impulse and demand recovery.
-Main post-survey challenge: Fed hike and weaker Chinese credit/activity could change timing or level of appreciation. No new post-release target survey verified; current spot weaker than pre-Fed. The SAFE flow data soften the negative interpretation, but current spot above all four verified end-2026 table targets and Reuters-reported onshore losing streak (convention not established) challenge forecast timing. CICC's less-hawkish Fed scenario and StanChart WM contrast with JPM's stronger US rate path. CICC and SocGen agree that conversion is expectations-sensitive but disagree on likely persistence. No post-data revision establishes a new consensus. Distinguish end-2026 target misses in progress from actual end-year forecast errors.
-Carry debate: most nominal appreciation forecasts do NOT imply comparably strong excess returns. 10 Dec illustrative 1Y offshore forward ~6.4753 based on asynchronous spot/points; applying the same stale −2079.445 pips to 15 Dec spot 6.7065 produces a scenario hurdle ~6.4986, not a current executable quote. Nine-house Reuters comparison vs ~6.50: four materially below (UBS 6.25, GS/DB 6.30, BNP 6.40); four within ~0.8% (BofA/RBC 6.45, OCBC 6.46, HSBC 6.50); one materially above (SocGen 6.90). Median 6.45 is only ~0.75% below this indicative hurdle. Extended mixed-vintage/tenor cross-check, NOT a pooled consensus: near hurdle also MUFG 6.50, ING 6.50, Mizuho 6.50, StanChart WM 6.52; above hurdle BNP WM 6.60, MS 6.60, DBS 6.64 and SocGen 6.90. StanChart 6.52 is ~0.33% ABOVE stale 6.4986 (negative CNH excess-return indication) and essentially flat vs policy proxy 6.5213 (~0.02% below). Therefore directional spot appreciation consensus survives as a forecast statement, but a material carry-adjusted gain is a minority view; mixed currency pairs, maturities, teams, bid/offer, funding and settlement preclude ranking tradable returns. See E4.
-Resolution/invalidation: monitor post-Fed forecast revisions, differentiated export volume/settlement slowdown, credible tariff extension or renewed barriers, Fed pricing, China private demand and genuine forward quotes. A sustained broad domestic recovery and stable Fed path would challenge bearish reversal thesis; trade/AI slowdown plus reduced conversion would challenge strong appreciation forecasts.
+E2. RECENT SELL-SIDE RESEARCH TAPE
+KEY SELL-SIDE THEMES & DEBATES
+
+**** — Is external-led RMB appreciation sustainable?
+UBS, Goldman Sachs and Deutsche Bank see strong appreciation via external competitiveness/surpluses, internationalization and measured policy management. BNP's Jacqueline Rong (8 Dec) expects exports to lead in 2027; HSBC stresses structural/political support versus weaker domestic growth, margins and rate spread. SocGen's Kiyong Seong (16 Nov outlook, 9 Dec relay; 1 Dec strategy) expects early strength followed by reversal as the dollar, growth and conversion incentives turn. CICC (9 Dec, Li Liuyang 14 Dec) sees continued export FX receipts but slower conversion contribution versus high base, with greater two-way volatility. DBS sees a weaker terminal profile after preliminary strength. Dispersion reflects persistence of external support and policy tolerance, not only different targets. No fresh core numeric revision after the latest data.
+
+**** — Nominal appreciation is not synonymous with attractive carry-adjusted returns
+The Reuters distribution is overwhelmingly nominally constructive, but the indicative 1Y hurdle is far below prevailing spot. Only the strongest bullish houses materially exceed that illustrative hurdle; BNP WM, MS, DBS and SocGen are less compelling when that funding hurdle is considered. Standard Chartered WM's separately dated 12m offshore target (6.52) is near or above the two indicative/proxy hurdles, not a positive excess-return consensus. See E3/E4 for matched-tenor limitations. Do not pool incompatible instruments or infer executable returns.
+
+**** — Private demand weakness changes the pace and potentially the easing instrument
+Lynn Song (ING 15 Dec) stresses confidence/investment and possible price-cut benefit over RRR; ANZ Zhaopeng Xing (14 Dec) highlights weak household borrowing. MUFG Lloyd Chan (16 Dec Reuters) links weaker investment/consumption to RMB pressure, while DBS economists separately favor gradual appreciation to protect exports if AI demand softens. Capital Economics sees AI tailwind fading in 2027. 14 Dec professional 2027 GDP comparison spans UBS 4.6%, GS/ING/MUFG 4.5%, MS 4.4%, StanChart/DBS/Mizuho 4.3%, BBVA 4.2%, Citi 4.1%, Nomura/Barclays 4.0%. Underlying individual vintages not verified as new. Hui Shan (GS) sees property growth drag narrowing 1.8→1.3pp while real export growth cools 8.5→6%. The key divergence is whether private demand recovers before the external buffer weakens and whether rate cuts or fiscal/targeted measures restore transmission (C).
+
+*** — Policy management versus tactical reversal
+OCBC Christopher Wong/Sim Moh Siong (14 Dec) and Reuters (15 Dec) cite stable fixing and trade/settlement buffer, while persistent USD or tech risk can extend weakness. Wells Fargo Erik Nelson (14 Dec professional relay) sees possible greater tolerance of weakness; TD Jayati Bharadwaj cites rate pressure mitigated by surplus. UOB's 11 Dec tactical upside levels (6.6870/6.6945) had already been exceeded by 16 Dec; historical, not current levels. These views challenge the pace/path of appreciation rather than establish changed house forecasts. The three-way fixing comparison in D3 is central to resolving the disagreement.
+
+**** — Divergence in the global USD path
+J.P. Morgan Global Research (2 Dec outlook) envisages Fed tightening to 4.50–4.75% through March and monetary over-tightening as a key risk, despite constructive AI base case. CICC expects Fed hold at 4.00–4.25% following Dec hike, DXY 96–106, midpoint ~101; Standard Chartered WM (11 Dec/16 Dec reporting) sees one March hike then possible Q4 easing (DXY 3m/12m 102.7/99.5). These are different views/teams and explain part of the dispersion in RMB forecasts.
+16 DEC — MATERIAL EXTERNAL FORECAST REVISION — Goldman Sachs US Economics advanced its next Fed hike call from March to January after Williams' remarks (Reuters); this is not a China FX forecast revision. Current futures likelihood independently ~81.5%. No inferred JPM China target.
+
+E3. CONSENSUS & DISPERSION
+Reuters 9 Dec nine-house end-2027 median 6.45, range 6.25–6.90; 8/9 below prevailing ~6.70 spot. Prior 20 Nov six-house median 6.44 is a different sample, not a revision. The four explicit end-2026 targets range 6.60–6.65 and require ~0.9–1.6% pair decline from 16 Dec onshore 6.7097; timing in question, not yet realized forecast errors. Not a post-Fed/post-activity consensus.
+Indicative carry comparison against stale scenario 1Y hurdle ~6.50 (E4): four materially below (UBS, GS, DB, BNP); four near (BofA, RBC, OCBC, HSBC); one materially above (SocGen). Median 6.45 only ~0.75% below illustrative hurdle. Other teams and tenors not pooled. StanChart WM 6.52 ~0.33% above stale 6.4986 and essentially flat versus simple parity proxy 6.5213. Eight-of-nine nominal appreciation does not establish expected excess return. Monitor post-data revisions, global rate path, trade terms and actual forwards.
 
 E4. POSITIONING, FLOWS, CARRY & VALUATION
-Flows (actual observed, not inferred):
-SAFE 15 Dec release covers November: net bank FX settlement +$53.2bn, October approximately +$55bn; cross-border receipts less payments +$88.9bn; Jan–Nov settlement surplus +$502.3bn. Settlement ratio 63.1% flat, purchase ratio 61.1% +2pp. Li Bin notes some recovery in foreign net portfolio buying, magnitude not disclosed. These are not current-date fund flows, not a hedge fund positioning proxy, not pure export conversion. Prior official reserve stock $3.3841tn, down $21bn due in part to valuation; gold addition not direct CNH transaction evidence.
-Professional market commentary (Nanhua and OCBC) points to conversion and exporter supply support; distinguish attributed interpretation from actual transaction statistics. Older options gap partially resolved: Bloomberg 7 Dec Mint reprint reports November depreciation-benefiting offshore FX option turnover exceeded appreciation-benefiting turnover by $13.3bn (DTCC-based calculation), largest imbalance since April 2025; one-month USD/CNH risk reversal reached highest since April 2025 in late November. No numeric RR vol level verified. BBVA's Dariusz Kowalczyk links USD/CNY call demand to Fed hike expectations and FX reserve requirements; Macro Hive's Ding Liang identifies hedging/directional alternatives. This is turnover and option skew, not net positions or observed current flows. Source: https://www.livemint.com/market/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk-11796600482977.html. No fresh 16 Dec reliable offshore speculative positioning, custodial weekly flows, current option risk reversals or comparable CFTC CNH series verified; no claim crowded positioning or carry unwind. Full November official flows are stronger evidence than generic positioning stories. CICC/Xinhua 14 Dec attributes much of the 2026 move to corporate FX conversion. Its separately estimated Jan–Oct customer FX settlement surplus ~$526bn vs ~$118bn in prior-year period and settlement/purchase ratio 63.7%/60.1% versus 61.9%/68.7% for Jan–Oct 2024 are not the same population as SAFE overall bank FX settlements. Year-end seasonality (nine of ten Dec periods above Jan–Nov average settlement in CICC analysis) neither proves actual December activity nor ensures a rally. Source: https://m.21jingji.com/article/20261214/herald/1c548a25b7211da4db59412e8b7db2f4.html. CICC and SocGen both identify a two-way risk if expected RMB gains fade. Retain SAFE November 63.1% settlement and 61.1% purchase ratio, latter +2pp; avoid mixing incompatible alternative customer flow-estimate populations.
+Actual flows: SAFE November net settlement +$53.2bn, cross-border +$88.9bn and 61.1% FX purchase ratio (+2pp), B1. November reserves $3.3841tn, down ~$21bn partly valuation, not intervention estimate. Li Bin notes some recovery in foreign net portfolio buying, magnitude unspecified. Market commentary on exporter conversion distinct from transactions. CICC/Xinhua 14 Dec customer-settlement estimate Jan–Oct ~$526bn vs ~$118bn prior year is a different population from SAFE; year-end settlement seasonality not proof of December flows.
 
-Carry (dated):
-US policy mid 4.125% minus PBoC 1.25% O/N = +287.5bp gross differential in favor of USD. Not tradable net carry. On 10 Dec Cbonds USD/CNH London-close swap points (indicative, pip convention 0.0001): 1W −37.45, 1M −165.905, 3M −485.385, 6M −1008, 1Y −2079.445. Negative USD/CNH swap points reflect offshore funding/relative rates and basis. Illustrative outright using daily 6.6832 (not synchronized with London close): 3m ~6.6347; 1Y ~6.4753. Difference between 1Y indicative forward and spot ~0.2079 CNH per USD (~3.11% of spot). An appreciation expectation must be assessed against forwards/terms, not only spot.
-With 15 Dec spot 6.7065 and unchanged policy-rate proxies, simple one-year interest parity 6.7065 × (1+0.0125)/(1+0.04125) ~6.5213, theoretical only: not matched tradable 1Y money-market rates/FX basis, not a current forward quote. A 14 Dec swap-points research lead not independently validated from opened dated table is excluded from current pricing. Do not present mixed vintages as tradable. For a transparent stress/framing check only: 15 Dec 6.7065 −0.2079445 (10 Dec 1Y points held constant) = 6.4985555, or ~6.4986. This is the hurdle used in E3, not validation of a stable curve or executable forward. A lower future USD/CNH than the actual contracted outright would favor a long-CNH forward before costs; spot appreciation alone is insufficient.
-Source: https://cbonds.com/indexes/231057/ ; ChinaBond, Fed and PBoC D1.
+Positioning: Bloomberg 7 Dec historical November DTCC-based options turnover benefiting offshore depreciation exceeded appreciation-benefiting turnover by $13.3bn (largest since Apr 2025); 1m risk reversal reached highest since Apr 2025, no numerical vol print. BBVA's Dariusz Kowalczyk links call demand to Fed/FX reserve requirements; Macro Hive's Ding Liang notes hedging/directional alternatives. Turnover/skew ≠ net position; no current positioning, risk-reversal or weekly custodian flow verified.
 
-Offshore liquidity infrastructure: HKMA's 23 Dec weekly RMB10bn seven-day tender under PBoC arrangement, minimum bid O/N PBoC rate +15bp (~1.40% at current policy rate), vs 10 Dec CNH 1W HIBOR 1.42121%; actual auction outcomes, allocation, eligible access and funding basis will matter. May relieve funding pressure, not a guaranteed rate ceiling or known forward-point effect. Source: https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/ ; official terms https://www.hkma.gov.hk/media/eng/doc/key-functions/monetary-stability/rmb-business-in-hong-kong/TC_Offshore_RMB_7day_Liquidity_Tender_Facility.pdf#page=1 (see F).
+Carry: gross US policy midpoint 4.125% less China O/N 1.25% = 287.5bp USD advantage (different instruments). 10 Dec Cbonds indicative offshore London-close points: 3m −485.385 pips; 6m −1008; 1Y −2079.445 (pip 0.0001). With asynchronous 10 Dec spot 6.6832, 1Y outright illustration ~6.4753. Applying same stale points to 15 Dec spot 6.7065 yields ~6.4986; simple one-year policy-rate parity proxy ~6.5213. Neither current executable forward; basis, maturity, bid/offer and funding matter. Compare future USD/CNH with actual contracted forward for hedged returns, not spot alone. 10 Dec offshore HIBOR 1W 1.42121%, dated; HKMA tender (F) may relieve funding pressure, not a guaranteed ceiling.
 
-Valuation: CFETS basket near strong levels (official 11 Dec 105.92; Reuters indicative 15 Dec 106.07) shows bilateral decline need not mean broad cheapness. Export competitiveness is relevant to fundamental valuation but nominal weakness alone is not cheapness. CICC's gradual appreciation outlook includes external competitiveness, but the Scout's specific BIS broad REER 92.92 and 4.1% below ten-year mean could not be validated from the accessible material; do not conflate the dated CFETS BIS-weighted NOMINAL index with BIS REER. No newly verified model-based fair value or BEER/REER observation with dated methodology; prior valuation evidence is qualitative. No executable hedged return, real-rate differential or vol-adjusted carry asserted.
+Valuation: official CFETS 105.92 11 Dec; Reuters indicative fixing-derived 106.07 15 Dec highest since March 2022 (different series). Bilateral weakness ≠ broad cheapness. Export competitiveness matters but specific BIS REER/model lead not verified; no defensible new quantitative fair value.
 
 E5. INSTITUTIONAL RESEARCH COVERAGE & PROVISIONAL LEADS
-Mandatory searches individual, 16 December, both earlier refresh and current same-morning incremental sweep (targeted institution-specific English and Chinese queries for 15–16 Dec China activity / yuan / forecasts, including publication-date filters and unresolved leads). Original portals and professional reporting consulted when promising. Search results largely duplicate earlier releases or older reports; no fabricated new core targets. Outcome is research retrieval, not merely search execution.
-GS — PREVIOUS VERIFIED FORECAST RETAINED; independently recovered 6.50 Q2 2027 and original Reuters rationale; external Fed call timing revision Jan vs March verified in second sweep. Latest China numeric 9 Dec; no new China FX revision. Direct economics primary 30 Nov.
-JPM — NO ESTABLISHED CHINA FX HOUSE FORECAST / PROVISIONAL RESEARCH LEAD; newly discovered 2 Dec global outlook via professional CLS reporting confirms hawkish Fed path, AI/credit risks, no verified current house numeric China FX. Exact dated newer China FX remains gap.
-MS — PREVIOUS / VERIFIED PROFESSIONAL FORECAST REPORTING RETAINED; 14 Dec compilation with 6.60 end-2027, underlying forecast date not established; no proven revision; original inaccessible. 4 Dec roundtable lead unresolved, not promoted. Broad fiscal deficit correction, not RRR.
-Citi — PREVIOUS VERIFIED ATTRIBUTABLE INDIVIDUAL FX VIEW RETAINED; 14 Dec policy comparison newly discovered, no verified house FX forecast or post-11 revision.
-BofA — PREVIOUS VERIFIED FORECAST RETAINED; 9 Dec 6.45 end-2027, 6.60 end-2026 now verified; no support for 6.40 in original table, retired unsupported lead, no fresh China FX note verified.
-BNP — PREVIOUS VERIFIED FORECAST RETAINED; 9 Dec 6.40 plus primary 3 Dec WM 6.70/6.60; newly reviewed December Equity Focus confirms these and verifies older EUR/CNY 7.17/7.72, 3m/12m. Newly discovered cross-rate, no verified China USD/CNY target revision.
-SocGen — PREVIOUS VERIFIED FORECAST RETAINED; NEWLY DISCOVERED older 16 Nov outlook with Q1 6.60 and 10Y CGB targets; 1/9 Dec tactical and end-2027 6.90 consistent; no new revision.
-DB — PREVIOUS VERIFIED FORECAST RETAINED; 9 Dec 6.30 end-2027 and 6.50 Q2 2027 now confirmed, no new verified China tactical note.
-Coverage totals: 8/8 individually searched in base refresh and Scout 16 Dec; Owner validated additional evidence against readable sources, not a new successful proprietary eight-bank retrieval; zero new verified post-11 Dec core China numerical revisions; six core institutions with verified house-attributed numeric forecasts in latest available reporting (five 9 Dec Reuters, plus MS with underlying vintage limitation); one named individual FX expectation (Citi, not house), one no verified numeric FX (JPM). Core policy/macro material discovered from several institutions; no claim their underlying forecast dates are new. Supplementary ANZ/ING/OCBC/Capital Economics provide fresh relevant commentary; Standard Chartered WM direct offshore targets verified. Original proprietary gaps persist.
+Core bank | Latest relevant verified research / reporting | Search | Outcome / gap
+Goldman Sachs | 9 Dec Reuters FX; 30 Nov primary economics | 16 Dec | retained / Q2 horizon recovered; 16 Dec US Fed revision only
+J.P. Morgan | 2 Dec global outlook, 3 Dec CLS report | 16 Dec | no verified numeric China house target; China primary outlook vintage gap
+Morgan Stanley | 14 Dec professional compilation | 16 Dec | house-attributed 6.60 retained with vintage limitation; alleged 4 Dec original inaccessible
+Citi | 12 Nov named FX interview; 14 Dec policy comparison | 16 Dec | individual FX view retained, no verified house target
+Bank of America | 9 Dec Reuters | 16 Dec | retained; end-2026/Q2 blanks validated; alleged 6.40 unsupported, retired
+BNP Paribas | 9 Dec Reuters / 3 Dec and December WM | 16 Dec | retained; separate EUR cross-targets recovered, underlying reference November
+Société Générale | 9 Dec Reuters; 16 Nov EM outlook via dated relay; 1 Dec FX | 16 Dec | retained; older Q1 path recovered, not revision
+Deutsche Bank | 9 Dec Reuters | 16 Dec | retained; Q2 horizon recovered; no fresh tactical note
+8/8 searched individually in original refresh/Scout; six with house-attributed numerical targets (five Reuters plus MS with underlying-vintage limitation), Citi named view, JPM no verified numeric house target. Zero verified post-11 Dec core numerical China FX revisions. Supplementary named commentary: ING, ANZ, OCBC, MUFG, DBS, Capital Economics, Standard Chartered WM, Gavekal, Wells Fargo, TD, CICC and relevant domestic institutions.
 
-Provisional research leads (excluded from consensus, not valid numerical updates):
-• JPM 6.50 end-2027 reference from derivative/aggregated publication: exact bank research team's source and forecast date not independently verified; seek dated Global FX Research note or reputable attributable report.
-• RESOLVED Reuters table horizons: GS/DB 6.50 Q2, OCBC 6.53 Q2, UBS/BofA 6.60 end-2026; no BofA 6.40 in the original comparison; retired unsupported active lead. Do not extrapolate unspecified quarters.
-• MS 6.65 end-2026 possible earlier forecast and 4 Dec Robin Xing roundtable vintage/team lead; underlying original unavailable, not verified or inferred revision from end-2027 6.60. Do not mislabel Robin Xing's research role without source.
-• JPM 2 Dec global outlook date verified via CLS 3 Dec; separate China housing indicator definition and underlying China outlook exact date remain unresolved. No current house China FX forecast.
-• Nomura 4 Dec 6.50 offshore end-Feb 2027 model/10% possible appreciation tolerance: lower-quality source, no original or reliable corroboration; not a verified house forecast. CICC ~3% appreciation verified; narrower DXY range/6.2–6.3 conditional upside and BIS REER numeric leads remain unverified. No current RR numeric observation, 1Y IRS number or fresh forwards.
-• Unverified optional leads: Scout's one-off company FX swap and 9M onshore swap points not established as representative offshore carry; exact corporate hedge ratio/alternate settlement-ratio vintages not independently confirmed. Specific AI-equity loss and US political headline claims not needed for structural risk assessment and not promoted without adequate verification. Citi house FX target and exact 2-2-2 fiscal package breakdown remain outstanding.
-Superseded/historical: prior 20 Nov survey median 6.44, different house count; kept only as reference. No previously verified current forecast discarded solely due to search failure.
+Material provisional leads (excluded from numerical consensus): JPM alleged 6.50 end-2027; MS possible 6.65 end-2026/4 Dec roundtable original; Nomura 6.50 offshore end-Feb 2027 model/10% tolerance; CICC precise 6.2–6.3 upside scenario and REER number. Seek primary/datable attributable reports; do not infer house forecasts or revisions from these. Resolved Reuters mapping and unsupported BofA 6.40 removed from active leads. Maintain separate team/horizon distinctions.
 
 F. FORWARD CATALYST MAP
-Paris time CET (UTC+1); Beijing/Hong Kong CET+7. Today separated from next five trading sessions (17, 18, 21, 22, 23 Dec). Times not fabricated. Consensus not verified unless specifically supplied; distinguish event expectation from pricing.
+Paris CET; as of morning 16 Dec cutoff, not updated to evening. Next five sessions 17, 18, 21, 22, 23 Dec plus material subsequent dates.
 
-16 DEC — 14:30 — US RETAIL SALES — ****
-Confirmed US Census release calendar. Prior +0.2% m/m as available; current exact consensus not independently verified. Focus: breadth/core demand and implications for Fed path. Strong surprise would reinforce dollar/front-end pressures, weak surprise could ease USD despite Chinese domestic weakness. January futures ~81.5% as 16 morning observation; not a retail-release-specific threshold.
-Source: https://www.census.gov/retail/release_schedule.html
-Other US activity/PMI releases may be relevant later today; times/consensus not fully verified, monitor official calendar before use.
+16 DEC — 14:30 — US RETAIL SALES — **** (remaining current-session event at research cutoff)
+US Census schedule; prior +0.2% m/m as available, consensus n/v. Demand breadth determines Fed/dollar pressure; monitor actual market response.
 
-17, 18, 21, 22, 23 DEC — 02:15 — DAILY CNY FIXING — ****
-09:15 Beijing, subject to normal business-day publication. Latest actual 6.7061 on 16 Dec vs model 6.6960 and 03:49 CET onshore spot 6.7097. No future numerical consensus. Watch absolute fix vs recent descriptive 6.7050–6.7090 band, spot-minus-fix and actual-minus-new Reuters model separately. An upward drift outside the band with broader weakness would suggest tolerance; a stronger-than-model fix repeatedly, or stable fix through weaker spot, indicates relative resistance to depreciation. Do not infer direct intervention from one print.
-Source: https://www.chinamoney.org.cn/english/bmkcpr/index.html?tab=2
+17/18/21/22/23 DEC — 02:15 — DAILY CNY FIXING — ****
+09:15 Beijing, normal business-day convention. Watch absolute fix, spot-minus-fix and model residual separately (D3); no verified forecast of future prints.
 
-17 DEC — 14:15 — ECB POLICY DECISION — ***
-External relative-rate/global duration event, followed by press conference. Current meeting consensus and pricing not verified in this CNH refresh. Spillover through EUR/USD/DXY and global risk; hawkish EUR response could limit dollar broadly, risk effect may offset. US claims/other US activity data also watch; precise schedules not separately established here.
-Source: https://www.ecb.europa.eu/press/press_conference/html/index.en.html
+17 DEC — 14:15 — ECB DECISION — ***
+EUR/USD/DXY and global risk transmission. Current consensus/pricing not verified in CNH research.
 
 18 DEC — BOJ DECISION — ***
-Official meeting schedule; time depends on meeting conclusion. Xinhua 14 Dec reports expectation of BoJ 1.25→1.50%, not a verified current survey or derivatives price; exact consensus/pricing not independently established. With USD/JPY near 161–162, the yen is a first-order DXY/Asian basket and risk/carry channel. A more hawkish outcome could prompt USD/JPY retracement and ease USD/CNH pressure, but disorderly carry unwinds could increase haven demand. A dovish surprise/weak JPY could reinforce broad USD strength; direction depends on actual pricing and subsequent rates. Watch peer relative moves not an assumed direct CNH beta.
-Source: https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf
+Time TBC. Xinhua 14 Dec expectation 1.25→1.50%, not a verified current survey/pricing. With USD/JPY near 161–162, hawkish yen response may ease dollar pressure on CNH; disorderly carry unwinds could instead raise haven demand.
 
 18 DEC — VANKE MTN005 RECORD DATE — **
-Participation eligibility record date; not a new repayment decision. Final proposal deadline 16 Dec; verify actual circulation and terms; 21 Dec meeting and 23 Dec vote follow. See issuer notice in B.
+Eligibility, not repayment decision. Verify final proposal circulation (due 16 Dec, actual unverified).
 
 21 DEC — ~02:00 — CHINA LPR — ****
-Scheduled December LPR, shifted conventionally to Monday 21 as 20 Dec is Sunday; 09:00 Beijing / 02:00 CET expected, desk calendar; verify official publication on release. Prior 1Y 3.00%, 5Y 3.50%; numerical consensus not verified. Owner working baseline hold; no derivatives pricing available. Cut would signal stronger price-tool accommodation, with ambiguous FX implications (rate differential vs confidence); hold alongside liquidity support consistent with gradual approach; 5Y-specific reductions would target property financing. Monitor operation rate and actual wording/implementation rather than infer cuts from credit misses.
-Source: https://www.hsbc.com.my/content/dam/hsbc/en/docs/wealth-insights/market-outlook/macro-monthly/macro-monthly-dec-2026.pdf#page=3
+Expected 09:00 Beijing business-day shift; prior 3.00%/3.50%, current consensus n/v. Owner hold baseline. A cut signals price-tool easing; FX effects combine rate differential, confidence and actual financing response.
 
 21 DEC — 03:00 — VANKE BONDHOLDER MEETING — ***
-Official issuer notice: 22 Vanke MTN005, outstanding RMB2.21802bn, due 28 Dec, 3% coupon; registration date 18 Dec, final proposals due to be sent by 16 Dec (actual final version unverified), meeting 10:00 Beijing; vote closes 23 Dec 17:00 local / 10:00 CET. No confirmed vote outcome. Rejection or non-resolution raises sector tail risk; successful extension reduces immediate refinancing risk but is not evidence of housing recovery.
-Source: https://www.marketscreener.com/news/china-vanke-seeks-second-extension-on-yuan-note-due-december-28-sources-say-ce7850d8df88f32c
+Issuer notice: RMB2.21802bn MTN005, due 28 Dec; vote deadline 23 Dec 10:00 CET. Extension reduces immediate refinancing pressure, rejection/non-resolution raises housing tail risk. No binding outcome yet.
 
-22 DEC — NO VERIFIED MAJOR NEW DOMESTIC RELEASE — **
-Daily PBoC fixing/liquidity and possible China–US trade headlines remain live; no invented scheduled data release. Watch CNH price and basket divergences, confirmation of truce framework.
+23 DEC — ~02:00–05:00 — HKMA RMB LIQUIDITY TENDER — **
+RMB10bn weekly seven-day facility, minimum O/N PBoC +15bp (~1.40%); normal bid window, confirm schedule/outcome/allocation. Offshore funding and basis transmission, not a policy-rate cut.
 
-23 DEC — ~02:00–05:00 — HKMA RMB LIQUIDITY TENDER IMPLEMENTATION — **
-Weekly RMB10bn seven-day tender commencing 23 Dec as announced; standard bid window 09:00–12:00 HKT (02:00–05:00 CET, exact holiday schedule subject to HKMA); minimum bid PBoC O/N +15bp (~1.40% currently); actual terms/allocations and basis response need observation. Focus offshore liquidity and forward points, not a domestic policy cut. Prior/market pricing not established.
-Source: https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/ ; https://www.hkma.gov.hk/media/eng/doc/key-functions/monetary-stability/rmb-business-in-hong-kong/TC_Offshore_RMB_7day_Liquidity_Tender_Facility.pdf#page=1
-23 DEC — 10:00 — VANKE VOTE DEADLINE — *** (see 21 Dec).
+23 DEC — 10:00 — VANKE MTN005 VOTE DEADLINE — *** (see 21 Dec)
 23 DEC — 14:30 — US PCE / GDP — ****
-Official BEA schedule; exact consensus/prior vintage not independently validated here. PCE inflation breadth and activity could shift Fed pricing and DXY, with CNH spillover. Observe actual futures and time-matched cross-assets after release.
-Source: https://bea.gov/news/schedule
+BEA calendar; consensus/vintage n/v; inflation/activity surprise via Fed futures and DXY.
 
 Beyond five sessions:
-24–25 DEC — production materials / expected MLF, SAFE FX turnover releases — **; tentative schedule for individual publications; year-end funding and offshore holiday liquidity. Avoid assuming MLF net amount/rollover.
-27 DEC — 02:30 — NBS NOVEMBER INDUSTRIAL PROFITS — *** (scheduled). Prior October +20.1% y/y, Jan–Oct +16%; focus technology concentration, margins, receivables and non-tech breadth. Hypothesis: weak domestic activity limits broad profit recovery; a broad surprise challenges it. Source official calendar: https://www.stats.gov.cn/sj/
-31 DEC — official December PMIs — ****; expected conventional release window, exact schedule/consensus to verify. Prior manufacturing 49.4, new orders 49.4, composite 50.0; expansion in orders/employment and wider price improvement more meaningful than headline crossing 50 alone.
-1 JAN 2027 — consumption tax reform effective — ***; implementation rather than a new data print. Monitor tax/policy incidence and possible auto purchase timing distortions in December/January.
-DECEMBER — NPC Standing Committee meeting — **; monitor official convening notice, not yet verified date; do not extrapolate prior-year meeting dates.
-YEAR-END — US Section 301 excess-capacity probe — ***; Greer 20 Nov reported expected conclusion by year-end, not a scheduled release/new investigation or formal deadline; monitor USTR official announcements. Broader US China-restriction legislation and chip licensing are headline risks, no specific confirmed vote/date. Source: https://news.bloomberglaw.com/crypto/greer-sees-us-trade-probe-certainly-concluding-by-year-end ; https://ustr.gov/.
-10 JAN 2027 — trade truce expiry as previously reported — ****; US intent to extend stated 10 Dec, short conditional extension discussed 15 Dec, no verified binding instrument yet. Owner base case renewal, not a lapse; live variable length/terms. Another short roll may be constructive vs expiry but disappointing versus a durable agreement; silence approaching expiry or tighter restrictions negative. A six-month-or-longer extension with credible rare-earth implementation and concrete chip licensing would be supportive relative to short-roll pricing, conditional on USD/risk. No confirmed new licensing. Earlier Jan 5/25 Section 301/USTR leads inherited but dates/relevance not revalidated, excluded as confirmed catalysts. Sources B and https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/.
-Next five sessions are 17, 18, 21, 22, 23 Dec; today's ongoing session included separately.
+24–25 DEC — tentative funding / MLF / FX turnover; no verified individual timings or amounts.
+27 DEC — 02:30 — NBS NOVEMBER INDUSTRIAL PROFITS — ***; prior October +20.1% y/y, Jan–Oct +16%; watch tech concentration, margins, receivables and non-tech breadth.
+31 DEC — official December PMIs — ****; expected conventional window, timing/consensus TBC. Prior manufacturing/orders 49.4; employment/order breadth matters.
+1 JAN 2027 — consumption tax reform effective — ***; monitor incidence and purchase timing, not a new data release.
+DECEMBER / YEAR-END — NPC meeting and potential US Section 301 probe conclusion — tentative, no confirmed announcement dates. Broader licensing/legislation headline risks.
+10 JAN 2027 — reported US–China truce expiry — ****; renewal is working baseline given stated intent, but length/conditions not binding. Short roll versus long-term extension and credible chip access matter; renewed barriers negative to external offset. Watch official text.
+Sources: US Census, ECB, BoJ, desk/HSBC calendar, issuer notices, HKMA, BEA, NBS, China MFA and Reuters; event times as originally verified.
 
 G. RESEARCH GAPS & METHODOLOGY FEEDBACK
-Material gaps:
-• Latest offshore observation is an Asian session extreme rather than live executable quote, exact daily vendor cutoff unspecified. Independent 14–15 Dec NY-late closes and ranges recovered, 11 Dec implied from pips not observed; don't splice. Obtain consistent NY-close vendor plus time-stamped live feed. Separate complete onshore 16:30 Beijing series recovered 8–15 Dec (six observations), not an offshore series. Earlier competing NY 5pm bid numbers 6.69809 on 14 Dec and 6.70296 on 15 Dec quarantined: first duplicates verified 15 Dec onshore close; second differs 27.4 pips from reported 15 Dec NY-late 6.7057. No proof of which is mislabelled; verify quote sides/timestamps. Reuters ten-session onshore streak convention remains unknown. 07:19 CET vendor reference internally inconsistent, excluded.
-• China IRS/OIS/meeting-dated path, quantitative post-15-Dec expected easing and verified derivatives tenors unavailable; no fabricated implied cuts. 11 Dec Bloomberg source-level summary verifies reported 17-year-low claim, not numeric level; no full open article. GoldSquawk curve page restricted; search CFETS FR007 IRS data. Latest executable forward points after 10 Dec unavailable; reattempt 14–16 Dec primary source.
-• Full synchronized daily China/US rates, DXY, Asian peers, CSI300/Hang Seng Tech, commodities and vol panel incomplete; newly sourced 16 Dec midday equity/futures and SHIBOR observations enhance present-session context without filling historical close gaps. D2 independently establishes 10 Dec US CPI and AI-financing-driven US equity shock following the Asia dollar retreat; attribution HIGH for global chronology, MEDIUM for exact offshore contribution. No proof entire offshore loss occurred in US hours. 9 Dec cutoff prevents precise intraday attribution. No synchronized pre-Fed China/US yield series; secondary US par daily data retained; primary Treasury full rows not rendered. 15 Dec DR007 source-reported change conflicts with 14 Dec level; retain level only, clarify benchmarks. Seek full matched close panel.
-• Historical November options turnover/skew recovered via readable Bloomberg reprint; actual current numerical RR and offshore positioning, recent portfolio/custodian flows unavailable. SAFE November monthly data validated, not current-day evidence.
-• Core eight searched individually; verified institutional FX research still uneven. JPM house target missing, Citi named view not house, MS original and date gap. Reuters correctly rendered table resolves GS/DB/OCBC Q2 vs UBS/BofA end-2026; no verified BofA 6.40. CICC strong appreciation scenario/REER and Nomura model remain unverified. Prior targets retained; not a fresh verified consensus. Reattempt primary portal/media for post-14–15 Dec activity forecasts and dated revisions. No uniform forecast average across pairs/teams/vintages.
-• Q3 committee roster verified, exact current roster and Ding NFRA lead unresolved; no inferred personal stances. Monitor PBoC official publication archive and monthly LPR.
-• US extension intention verified; length, formal terms and chip licensing require official bilateral instruments or credible written schedules. Section 301 year-end expectation, NPC timing and specific US legislation remain unscheduled. Vanke payment/default outcome remains unverified; grace period alone insufficient.
-• Calendar exact decision/result times for BoJ/HKMA and later tentative operations, event consensus for 16–23 Dec and actual market pricing require targeted recheck. Vanke meeting and voting times validated from official notice; MTN004 grace ends 27 Jan. Actual final MTN005 proposals, payment and vote outstanding. November industrial profits not yet released.
-• Permanent research updated from 29 Nov–5 Dec to 6–12 Dec in earlier refresh, unchanged in this refresh; prior delivered file verified against newly published Git blob. Retained all earlier sections, incremental current information and direct sources; no shortening. Pruned overlapping catch-up in earlier refresh and retained unique market, forecast and policy analysis. Macro scenario not reset; domestic impulse marked more negative, external settlement buffer separately strengthened as evidence. Independent ledger prevents assuming a recent archive is complete.
-• Session attribution uses a consistent close baseline then professional sources, no forced factor decomposition. The 9 Dec survey is preserved as pre-Fed/pre-activity benchmark; institutional search not equated with complete coverage. Preserve source distinctions and original horizons in future rolling updates.
-• Scout adjudication: validated and integrated additional source-backed data, forecast horizon corrections, dated professional commentary, historic options data and conditional risks. Rejected Scout's incorrect Vanke decimal, MS RRR/fiscal-confusion and uniform two-value-row mapping. Prior alternate Reuters relay attribution corrected in final validation: Business Recorder full wire names Lloyd Chan / MUFG and attributes the AI/export and fiscal emphasis to DBS. Unsupported China IRS numeric estimates, precise derivative-implied cut counts, current hedging levels, exact CICC REER and conditional targets, unverified corporate figures and Nomura/Morgan Stanley leads remain segregated. No forced attribution from news headlines. Existing two-speed structural regime retained; fiscal and AI exposure debates refined, not a new forecast. Older discoveries clearly date-stamped. No new core FX target revisions verified.
-• Final Red Team adjudication (16 Dec): M1 accepted global CPI/equity shock and two-stage Fed narrative, but corrected Reuters CPI poll (−0.1%), actual S&P/Nasdaq/SOX closes and unsupported −4bp 10Y daily claim; attribution confidence conditional on offshore cutoff. M2 accepted three fixing measures and reversed marginal interpretation vs spot, without declaring active defence. M3 accepted global dominance on 9–14, domestic importance 15–16, removed selected-window long-end claim from PM; no fitted beta or proof of exact rate shares. M4 independently restored MUFG/DBS attributions, added bearish Wells Fargo/TD and technical break with secondary-source limits. M5 accepted stated renewal intent, conditional length/terms and Section 301 lead; no binding agreement or unverified legislation schedule. M6 accepted carry hurdle framing, retained nominal 8/9 directional statement but not a return consensus; table instrument unspecified, corrected StanChart sign; no live matched forward. M7 accepted auto-factor overlap, independent FAI stress from explicit weight sensitivity, year-ago household-flow benchmark and diagnostic GDP falsification; not official monthly FAI or a new GDP forecast. M8 accepted conditional FX space and ING instrument disagreement, cash curve discount as evidence consistent with easing but NOT a bound or implied cut count. Minor gaps: separate verified onshore series, contradictory NY observations quarantined, DR007 change unresolved, poll distinction, BoJ yen channel, NPC tentative; back-calculated 6.727 and unverified corporate-conversion turning level not promoted. No change to prior validated forecast horizons or structural thesis, no new numeric core revision. Alternative scenarios integrated in D3/C/E, not standalone recommendations.
+Material unresolved issues / next research actions:
+• Prices: exact offshore daily cutoff and executable 16 Dec quote absent. Keep comparable daily series; alternate 14/15 Dec late-NY offshore 6.6983/6.7057 corroborate, not splice; competing reported 5pm bid quotes quarantined (one duplicates onshore 6.69809 on 15 Dec). Separate local 16:30 USD/CNY closes 8/9/10/11/14/15 Dec 6.6723/6.6758/6.6720/6.6785/6.68770/6.69809; ten-day onshore losing streak not replicated under this convention. Inconsistent 07:19 midpoint excluded. Obtain matched timestamps/close feed.
+• Rates: no current numeric China 1Y IRS or meeting-dated OIS/path; Bloomberg 11 Dec reported extreme but full original inaccessible. Source-reported 15 Dec DR007 daily change conflicts with prior level; retain 1.2766% level only. Need FR007 IRS, matched policy expectations, 14–16 Dec executable forward points, synchronized relative-rate, peers and risk panel.
+• Positioning/valuation: fresh RR, offshore/custodian flows, positions, quantitative REER/fair value absent. SAFE monthly not current daily. November Bloomberg options observations retained; no inferred crowding. Need matched forward maturity and actual settlement/purchase data.
+• Institutions: E5 core leads; underlying MS/Citi/other comparative policy-forecast vintages not independently established; seek new dated post-activity house views. No new post-11 Dec China numeric revision, no claim of fresh consensus. Keep original pair/team/horizon.
+• Policy/trade: exact current PBoC roster after Q3 uncertain, Ding NFRA publication/event date unresolved; verify official calendar and current member communications. Binding US truce extension/length and chip terms absent. Vanke MTN004 principal RMB1.1988bn (not RMB11.988bn); grace not definitive outcome. MTN005 final proposal and vote pending at cutoff. Confirm calendars, LPR/BoJ/HKMA timing, subsequent catalysts and released data on next actual refresh.
+• Editorial transition: v2.2 reconstruction removed repeated raw quote/curve/reconciliation and Scout/Red Team process logs; retained material adjudication conclusions, original observations, forecast horizon/attribution, alternative mechanisms and limitations. No analytical refresh, no invented new data. Previous full adjudicated version is preserved in Git history under blob 793df99545e1ef47243b04df038e8f01ae861658. Next refresh should check new MACRO/WEEK blocks and catch up independently from the 16 Dec morning evidence cutoff.
 
-Research-completion gate: materially complete for primary November activity, bank credit/TSF, SAFE settlements, five-session FX tape, repeated eight core searches, current intraday evidence and key forward events; material derivative/live/cross-asset/institutional access limitations disclosed above. No missing secondary detail blocks usefulness. No claim of GitHub write or verification; automation is responsible for final publication. No modification of permanent archives.
+Selective traceability for important difficult evidence:
+— 15 Dec NBS activity release: https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html ; ING Lynn Song: https://think.ing.com/articles/china-november-data/
+— SAFE November banking FX data / Li Bin, 15 Dec: https://www.safe.gov.cn/safe/2026/1215/28253.html ; https://www.safe.gov.cn/safe/2026/1215/28252.html
+— Reuters credit 14 Dec: https://www.reuters.com/markets/asia/chinas-new-yuan-loans-rebound-more-than-expected-policy-support-2026-12-14/ ; 2025 household-sector comparison: https://pdf.dfcfw.com/pdf/H3_AP202512131799207561_1.pdf
+— 10 Dec global dollar/risk-off: Reuters dollar report https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/ ; Reuters close report (AI concerns) https://www.investing.com/news/economy-news/wall-st-tumbles-around-3-as-ai-fears-jolt-tech-more-rate-hikes-seen-5078748
+— 16 Dec correct named MUFG/DBS Reuters article: https://www.brecorder.com/news/40453893/chinas-yuan-hits-more-than-2-month-low-as-softer-macro-data-weighs
+— Fixing/spot: CFETS https://www.chinamoney.org.cn/english/bmkcpr/index.html?tab=2 ; OCBC 14 Dec https://www.fxstreet.com/news/chinese-yuan-medium-term-gains-against-us-dollar-still-favored-ocbc-202612142048 ; Investing.com USD/CNH historical data.
+— 9 Dec Reuters full forecast comparison with blanks: https://www.zonebourse.com/actualite-bourse/le-yuan-devrait-poursuivre-sa-progression-jusqua-en-2027-mais-a-un-rythme-plus-lent-selon-les-ana-ce7850dade80f223
+— 14 Dec multi-bank policy/GDP comparison: https://en.infomaxai.com/news/articleView.html?idxno=152915 ; BNP WM Monthly Focus FX Dec 2026 and Equity Focus Dec 2026 (separate team, original November spot references); StanChart WM 11 Dec outlook; MUFG 1 Dec monthly FX outlook; DBS 23 Nov outlook; CICC 9 Dec and Xinhua 14 Dec distribution. Their original precise references remain in prior Git blob for re-verification.
+— Options turnover/risk reversal: Bloomberg 7 Dec reprint https://www.livemint.com/market/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk-11796600482977.html ; indicative 10 Dec swap points https://cbonds.com/indexes/231057/
+— China MFA 16 Dec readout: https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml
+— Vanke MTN004 official notice 11 Dec https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101721.pdf ; MTN005 issuer notice 8 Dec https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-08/5949e863-eb87-4c2a-a0e4-5510c319278f.PDF
+— HKMA 7 Dec announcement: https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/
 
 <<CNH_TRADING_END>>
