@@ -1,303 +1,676 @@
 <<BRL_TRADING_BEGIN>>
 
 BRL — MACRO TRADING DESK
-Status: PILOT v0.2 — incremental refresh; live catch-up targeted, not exhaustive
-State initialized: 7 December 2026
-Research baseline references checked: 11 December 2026
-Last analytical update: 11 December 2026, 09:36 Paris / 05:36 Brasilia (latest market close 10 December)
+Status: FINAL REFRESH — ADDITIONAL SCOUT + INDEPENDENT RED TEAM ADJUDICATED — 18 December 2026 | methodology v2.0
+Initialization: 7 December 2026
+Last analytical update: 18 December 2026, European morning / pre-Brazil cash session; original desk cutoff 07:38 Paris, targeted Scout/Owner and Red Team adjudication thereafter (review ~08:30 Paris; evidence retrieval later than cutoff separately identified). No new local session assumed.
+Latest verified local FX close: 17 December 2026, USD/BRL 5.6770 (Reuters USD spot selling quotation)
+Research windows: structural 3–6 months; domestic impulse 9 November–18 December (4–8 November policy baseline retained); five completed sessions 11, 14–17 December; current session separately; incremental institutional sweep 11–18 December, supplemented by November/early December publications.
+Status: complete rolling note; material gaps explicitly identified. No GitHub write in this run — automation is responsible for publication. Mistral Additional Scout (13–18 Dec, older-gap recovery 23 Nov–12 Dec) independently adjudicated and integrated; Claude Red Team (18 Dec) reviewed against original RPM, Focus, legislation and dated market reporting. Seven material findings individually adjudicated in G; analytical timing updated, structural regime retained. The original 07:38 Paris observation cutoff is retained for the FX tape; later retrieval of dated evidence does not make it intraday data.
 
-A. RESEARCH BASELINE & COVERAGE
+PM FLASH
 
-MACRO NOTE
-File: notes/BRL_MACRO_NOTE.txt
-As-of date: 5 December 2026
-Primary 4-week impulse window: 1–28 November 2026
-Macro and public tape update: 29 November–5 December 2026.
-GitHub blob: 4d37a95bdee06f0230e810368ae58479292a7b4a
+**** MACRO — Stagflationary constraint intensifies, not generalized collapse. BCB's 17 December RPM halves 2027 GDP growth forecast to 0.7% from 1.4%, with 2026 at 1.7% versus 1.8%. Its reference-scenario inflation rises to 5.1% for 2027 and 3.4% for end-2028 (September: 3.9% and 3.1%). Near-term projection peaks at 6.05% y/y in February 2027. Focus 14 December: 2027 GDP 0.70% versus 0.71%, IPCA 5.32% unchanged; more recent five-business-day medians 0.58%/5.40%. The headline pause in expected inflation deterioration is not evidence of reanchoring. Official RPM fan chart: probability of IPCA above 4.5% at end-2027 67% (September 33%), and at Q2 2028 26% (6%); calendar-point exceedance, not probability of formal target breach. Daycoval/XP workweek scenarios reinforce cost risk despite slack.
+**** BCB — 15 December minutes confirm unanimously agreed need for more prolonged/restrictive policy when expectations are unanchored, but no directional guidance. RPM estimates Q3/Q4 2026 output gaps +0.4%/+0.1%, turning negative later, reaching -0.6% in Q2 2028. The projected Dec–Feb CPI path implies formal target noncompliance after six outside-band months upon February IPCA publication in March if realized (three months already observed); this is the reference-path outcome, not yet an actual breach or a legal prohibition on cuts. Owner timing shifted later: 13.75% likely maintained through August 2027, with conditional first cut September–Q4; June is a less likely, demand-disinflation scenario. Hold all 2027 is credible; hike risk remains if supply/FX shocks propagate. RPM's Focus conditioning assumes cuts only after August to 13.00% year-end, yet 3.6% inflation at Q2 2028. JPMorgan expects 13.75% throughout 2027. Indicative 2028 CDI forward ~13.49% and 2029–30 ~14.02%, far above a smooth Focus-endpoint path; substantial expected-rate and/or premia gap, not literal forecasts. [P1,P9,R4,A13]
+**** FISCAL — EC 143 promulgated 11 Dec; Law 15,588 sanctioned without veto and published 16 Dec. Late 17 Dec Congress also approved 2027 LDO and LOA (before desk cutoff, after local cash close). Budget projects BRL108.5bn target-adjusted / BRL43.8bn unadjusted primary surplus vs BRL73.2bn central target; December QPC +35bn adjusted / -28bn unadjusted predates final budget. This ~BRL73.5bn adjusted projection gap (~0.5% GDP) is evidence of disparate assumptions, not a measured market risk premium. XP BRL114bn potential gross impact largely revenue under its classification; Morgan Stanley BRL72.4bn from second package largely spending restraint under its classification. Neither sees debt stabilization. Legislative hurdle reduced, execution risk remains: full appropriations approved before 1.8% real spending cap and possible amendment blocks are implemented. Pending Simples ceiling bill could offset part of gains; up-to-BRL100bn annual cost is Durigan's full-implementation all-government estimate, not 2027 federal cost. [R1–R3,R9]
+**** MARKET — USD/BRL 5.6770 on 17 Dec, -1.74% session, -1.27% versus Friday 11 Dec (5.7503), -1.81% from 10 Dec; still +1.92% vs 30 Nov (5.5702). Global risk rebound and weaker DXY explain much of Thursday's direction, NOT the entire week's resilience: DXY rose ~0.50% 11–17 Dec while USD/BRL fell. Ibovespa +0.87%, SPX +3.19%, Nasdaq +4.14%; Jan-28 DI 13.555%, Jan-35 DI 14.005% (late indications, -7/-13bp vs adjustments). Warren cites global risk-on; domestic target commitment, commodity demand and funding/curve developments are plausible complementary drivers, not isolated causal estimates. Investing.com dated Brazil 5Y CDS roughly flat since Friday (+1.45bp to 146.27), insufficient evidence of material weekly risk repricing; potential provider timing/mark noise. BRL outperformed MXN on reported late-day figures (not synchronized). No credibility reset established. [R5–R8,A13,A15]
+*** SELL-SIDE — BofA David Beker revised 2027 USD/BRL to 5.60 (confirmed immediate previous 5.75; older archived 5.85 unconfirmed vintage), reaffirmed 17 Dec; 2027 GDP 0.3%, IPCA 5.2%, two late-2027 cuts. BNP Paribas Wealth Management December revised 3m/12m to 5.60/5.40 from 5.20/5.00; distinct research division, exact publication day not established. Deutsche Bank 4 Dec 6.00 in 2027 is important counterweight to Morgan Stanley 5.25; Goldman 5.25 is rolling 12m, not calendar year-end. SocGen ~5.10 tactical view (30 Nov, attributed EM strategy relay) upgraded; no exact horizon. Goldman November projected 20.9% 12m total return from 5.90 reference, not a current executable carry quote. Do not equate late discovery with fresh revision.
+**** NEXT — 18 Dec market digestion of late budget votes, external accounts and Treasury 2027 funding plan (19:00 Paris briefing), 21 Dec Focus, 23 Dec IPCA-15 plus US GDP/PCE, Christmas liquidity break, 28 Dec credit and Focus, 29 Dec PNAD. BoJ already raised 25bp to 1.50% early today; assess global carry sensitivity, not an observed BRL move. BCB guidance, flow quality, and post-holiday cost resets matter more than one day's reversal.
 
-WEEK NOTES
-File: notes/BRL_WEEK.txt
-Latest saved data window: 29 November–5 December 2026
-GitHub blob: 48ddf76df50594fbeddadd9012db2ebc5dad6fb9
+A. RESEARCH BASELINE & FRESHNESS
 
-CENTRAL BANK RESEARCH
-Primary detailed source: notes/BRL_WEEK.txt — section D. CENTRAL BANK TAPE in each relevant finalized block.
-Latest saved central-bank tape window: 29 November–5 December 2026 (Galipolo remarks 1 December, as described in WEEK synthesis). Coverage is not exhaustive; the tape discloses source and search limitations.
-Supplementary source: notes/BRL_MACRO_NOTE.txt — monetary policy assessment includes selected early-December Galípolo remarks; public tape update through 5 December 2026.
-Read the embedded WEEK central-bank tape first; consult any additional separate feed or supplied Scout material if available. A separate central-bank file is not required.
+A1. VERSION DISCOVERY / RECONCILIATION
+Repository: jeangaga/mon-mini-chat-bot | main | notes/
+MACRO: BRL_MACRO_NOTE.txt, latest marked note dated 5 Dec 2026; 1–28 Nov impulse + public tape 29 Nov–5 Dec; SHA 4d37a95bdee06f0230e810368ae58479292a7b4a. UNCHANGED.
+WEEK: BRL_WEEK.txt, newest complete BEGIN/END block 6–12 Dec 2026; SHA 37415df011520bd27374ce6689ea5eb1445746ba. UPDATED vs prior 48ddf76df50594fbeddadd9012db2ebc5dad6fb9 (29 Nov–5 Dec).
+TRADING: BRL_TRADING.txt, prior pilot v0.2 dated 11 Dec 09:36 Paris; SHA a02ece9c3f4d5c37857698890a0c36805b707771. Existing state retrieved; REFRESH, not reinitialization. New v2.0 sections replace old pilot layout. Initial date, structural scenario, policy debate and institutional records preserved.
+Archive reconciliation: 7–11 Dec Focus/IGP-DI/retail/Copom/services/IPCA/IBC-Br/fiscal and CB roster now within finalized WEEK; compressed below rather than duplicating full release dossier. Prior independent 7 Dec intraday fiscal reversal, 10 Dec divergence of FX vs DI/Treasuries, and 10 Dec Bmg curve commentary remain valuable historical market intelligence; retained in D/C. No permanent archive changed. Red Team finalization uses the complete Scout-integrated draft as its baseline; original GitHub blob references unchanged, not freshly re-retrieved. Scout integration uses the complete 18 Dec initial Trading draft as the baseline, not a new structural reconstruction. The permanent GitHub references and prior blob SHAs above are from the initial refresh; no GitHub write or additional version change claimed.
+Access: GitHub read successful; 6–12 Dec WEEK bounded from actual first BEGIN to END, including D/H/I and Red Team follow-ups. Archived evidence retains original source-quality caveats. Source URLs in this file identify dated evidence; archive claims are labeled separately from fresh verification.
 
-CATCH-UP & MARKET COVERAGE
-Last macro catch-up: 11 December, targeted releases through 10 December; 11 December IPCA and IBC-Br scheduled, not released at 05:36 Brasilia. Full release sweep not certified.
-Last central-bank catch-up: 9 December Copom decision and 10 December economist reactions. No exhaustive speaker sweep certified.
-Last market intelligence update: 10 December close; overnight fiscal legislative news through early 11 December.
-Reconciliation: MACRO NOTE unchanged; WEEK updated to 5 December. Retain 7 December onwards catch-up; incorporate new WEEK synthesis without duplicate release blocks. Official BCB statement primary page not opened; decision and wording cross-checked via multiple sources.
+A2. INDEPENDENT COVERAGE LEDGER
+Stream | Actual evidence cutoff | Search as-of | Outcome
+Domestic hard macro | 11 Dec official IPCA/IBC-Br, 14 Dec FGV October GDP monitor; 15–16 Dec FGV prices | 18 Dec | integrated; FGV labor sentiment 17 Dec and ICOMEX 16 Dec recovered; 18 Dec BoP pending/pre-release.
+Labor | 30 Nov Caged/PNAD (Oct), 17 Dec FGV labor perception to November | 18 Dec | survey and RPM diagnosis, not a fresh hard employment observation.
+Central bank | 9 Dec decision, 15 Dec minutes, 17 Dec RPM/Q&A | 18 Dec | seven-member carry-over audit + targeted individual sweep; original RPM PDF reopened (fan chart, QPC and FX/oil technical box); minutes official indexed text; Q&A independently corroborated; other individual voices not verified.
+Fiscal/political | 11 Dec EC 143 promulgation, 15 Dec sanction/16 Dec publication; 17 Dec Galípolo and late LDO/LOA votes | 18 Dec | law/effective dates, both plenary approvals verified (contemporaneous reporting plus official committee details); sanction/vetoes of budget, execution, Simples outcome and appointments unresolved.
+FX | 17 Dec Reuters close, preceding 10 Dec close | 18 Dec | all five completed sessions same USD/BRL spot convention; today local quote not verified.
+Rates/derivatives | 17 Dec reported DI late-day Jan-28/Jan-35; short DI from UOL; market path not bootstrapped | 18 Dec | actual quoted rates and additional closing marks; 9 Dec B3 options March first-cut probability recovered as historical; approximate 2028 and 2029–30 forward strip calculated; no post-RPM next-meeting odds or exact settlement bootstrap.
+Cross assets | 17 Dec DXY late, Ibovespa close, oil settlement and US final closes | 18 Dec | daily risk rebound versus weekly dollar firmness distinguished; dated CDS history rechecked, mark-timing caveat; MXN partial peer comparison; synchronized peers/UST still incomplete.
+Daily commentary | 11,14,15,16,17 Dec Reuters FX and rates | 18 Dec | named voices on material 11 and 15–17 Dec sessions; 14 Dec still lacks independent named FX-close voice.
+Sell-side | 17 Dec BofA/Santander commentary; older bank outlooks retained | 18 Dec | 8/8 prior independently searched, Mistral incremental sweep evaluated; SocGen tactical evidence upgraded, JPM/MS policy/fiscal evidence added, BofA revision reconciled. Proprietary originals not all readable.
+Economist surveys | 14 Dec Focus (reference 11 Dec) original PDF | 18 Dec | verified; responses over 30 days or shorter five-day subset before some intervening developments.
+Flows | 16 Dec release covers 11 Dec; November contracted flows/8 Dec line auctions archived | 18 Dec | latest net figures, no position-level transactions; Scout found no new line/spot announcement after 8 Dec, independently settled stock not reconciled.
+Carry/valuation | 17 Dec BCB/Fed rates; November bank valuations | 18 Dec | nominal differential current; no tradable forward return or verifiable new fair-value estimate.
+Calendar | 18–30 Dec and January/February policy dates | 18 Dec | official BCB/IBGE/FGV/B3/BEA dates; individual consensus gaps.
 
-B. MACRO SCENARIO — 3–6 MONTHS
+A3. COMPLETENESS GATE
+Verified integrated: 7–12 Dec major data from WEEK; 14 Focus and FGV Monitor; 15 Copom minutes and IGP-10; 16 IPC-S, FX flow release, fiscal sanction publication and scheduled workweek transition; 16 FGV ICOMEX and 17 FGV labor survey (newly recovered); 17 RPM, press conference, CMN decisions checked; late 17 Dec LDO and LOA plenary approval and Simples fiscal counter-risk added following Red Team, with pending sanction and implementation separately tracked. BCB RPM contains QPC fiscal estimates and probabilistic survey box; regional activity release granular outcome still not independently extracted. October tax revenue 24 Nov verified at Ministry of Finance; no November release confirmed at cutoff and tentative 22 Dec date not verified. 18 Dec external sector and PAF scheduled, not incorporated as actuals; no contemporaneous local BRL quote. No confirmed material fresh PNAD/Caged until next scheduled releases. Search national official publication calendars and FGV release calendar; incremental domestic fiscal and international catalyst checks. No perfect research coverage claimed. Market tape complete for dates/prices; named commentary coverage partial (11 Dec recovered). Eight core institutions individually searched in initial refresh; additional Scout outcome independently assessed, distinct from a new full refresh. Detailed remaining gaps in G.
 
-Regime: Domestic slowdown, restrictive monetary policy, emerging cyclical disinflation and persistent fiscal credibility risks.
+B. MACRO SCENARIO & ROLLING IMPULSE
 
-Structural assessment (saved MACRO NOTE, 5 December):
-- Growth: Stagnation to weak growth; renewed contraction risk.
-- Inflation: Improving cyclical inflation, adverse forward trajectory.
-- Labor: Tight labor market despite weakening marginal hiring.
-- Monetary policy: Extended restrictive plateau; easing conditional on inflation convergence.
-- Fiscal: Partial adjustment, structural credibility still unproven.
-- External accounts: Resilient, though actual liquid FX flows are less supportive.
-- BRL: High carry and conditional medium-term recovery potential.
+B1. STRUCTURAL SCENARIO (3–6 MONTHS)
+Inherited 5 Dec MACRO NOTE: restrictive policy, credit/debt service squeeze on consumption/investment, tighter private financing, labor still tight but weaker new jobs, food/energy/FX supply pressures, persistent fiscal risk and high carry with conditional recovery potential. November election-related sovereign repricing, incoming finance minister Trabuco and fiscal adjustment proposals remain key domestic regime features.
+Update: not a fresh structural reset. Incoming data and RPM deepen weakness and constrain disinflation. BCB now explicitly projects a move from modest positive gap to slack; 2027 annual GDP forecast is consistent with the previously adverse impulse, not itself proof of a recession or new tightening requirement. Institutional base case is more restrictive for longer owing to expectations; policy scope may eventually improve as slower demand limits pass-through. High carry still supports the currency conditional on macro credibility, but fiscal/legal progress alone cannot establish durable BRL recovery.
+Owner base (final adjudication): structural regime unchanged, timing reassessed. 13.75% through H1 and likely through August 2027; conditional first easing September–Q4 if core services, expectations, fiscal execution and FX stabilize. Relative to prior June–H2 window, later onset now modal (medium conviction); official conditioning, forecast breach and sticky long forwards make June a more demanding scenario. Hold all 2027 is a credible alternative (JPMorgan et al.). Renewed tightening remains an adverse supply/deanchoring tail if persistent second-round inflation; slower growth alone is not enough. XP's June-start path is a relatively dovish scenario contingent on weaker growth, lower underlying inflation and credible anchoring. Fiscal stress: risk premium, weaker BRL and higher long-end yields even if activity weakens. Invalidation toward earlier easing: broad improvement in services and long-horizon expectations, December IPCA closer to/below Focus's 0.70% than BCB's 0.91%, lasting FX recovery and falling deferred forwards supported by fiscal execution. Against: near-0.9% December IPCA, renewed expectations rise beyond 5.32% (recent subgroup 5.40%), widening FX/credit stress or unfunded fiscal concessions. No mechanical spot FX or present-inflation threshold; breach entails accountability, not an automatic rate action.
 
-Central-bank reaction function:
-- Base case retained: Selic at 13.75% through at least mid-2027; 9 December unanimous hold confirms plateau, not future guidance. Latest policy-horizon projection 3.6% (Q2 2028) vs 3.5%; 2027 projection 5.1% vs 4.7%. Positive output-gap reference removed from risk balance; no proof that slack is already negative. Fed +25bp narrows nominal policy-rate spread to 9.625pp using US target midpoint.
-- Tolerate first-round supply shocks; respond to persistent second-round effects and deteriorating expectations.
-- Weakening growth alone is insufficient to justify cuts.
-- FX depreciation matters through inflation transmission, not a mechanical exchange-rate target.
+B2. ROLLING 4–6 WEEK IMPULSE / SCOREBOARD
+Window 9 Nov–18 Dec, with 4 Nov cycle interruption for context.
+State transition: interrupted easing -> contraction and credit-sensitive demand weakness -> incomplete core disinflation with supply shock -> explicit official stagflationary projections/positive gap closing -> partial market relief without resolution.
+Growth: NEGATIVE | Q3 GDP -0.4% q/q, November PMIs sub-50, broad retail/services contract; October GDP proxies marginally positive with narrow composition. RPM 2027 0.7%; downside skew, recession not established.
+Labor: MIXED, deteriorating marginal hiring | unemployment 5.1%, Caged +3,271 vs +66k expected, RPM 5/7 employment indicators cooling vs July while 3/4 income indicators stronger. FGV perception of difficulty finding work actually eased from 48.4% to 46.1%, but job-quality/social protection concerns persisted; real wage growth exceeding productivity remains a risk.
+Inflation: NEGATIVE level / MIXED momentum | 4.82% headline above 4.5% ceiling, food/import/cost pressures; core deceleration not durable yet. IGP-10 softer but IPC-S rising; 2027/28 Focus high; official fan probabilities shifted adversely and bank workweek estimates widen the range of cost outcomes.
+Financial conditions: RESTRICTIVE | credit rates high, borrower stress, sovereign premium; recent DI/FX easing is market relief, not lower policy rate.
+Fiscal: MIXED | passage of EC 143/Law 15,588 and congressional LDO/LOA approval; composition of adjustment disputed (XP revenue-led vs MS spending-containment-led estimates). LOA +BRL108.5bn adjusted / +43.8bn raw versus QPC +35bn adjusted / -28bn raw (earlier information set; prior raw -54bn). Ambitious budget not equivalent to actual primary savings, structural debt service or stabilization. Simples and mandatory spending risk remain; implementation test.
+External: MIXED | trade and FDI cushion against financial FX flows and stronger USD, higher import/energy costs; ICOMEX Jan–Nov oil surplus materially higher, headline import volumes inflated by platforms.
+Policy: NEGATIVE near-term easing feasibility | unchanged policy rate, more emphasis on expectations, gap projected to turn negative.
+BRL: MIXED | 17 Dec recovery in risk assets, BRL outperforms broad USD week-to-date despite DXY +0.50%; USD/BRL -1.27% 11–17 Dec but +1.92% since 30 Nov verified cash close. No validated durable shift in valuation/credibility; dated CDS near flat across week, with provider timing caveat.
 
-Scenario distribution:
-- Base: Restrictive hold through mid-2027; conditional H2 easing.
-- Dovish: Sustained services disinflation, expectations re-anchoring and fiscal delivery.
-- Hawkish: Persistent depreciation, second-round effects and deterioration in policy-horizon forecasts.
-- Fiscal stress: Widening sovereign premium, weaker BRL and worsening debt dynamics.
+B3. MAJOR DOMESTIC RELEASE / EVENT TAPE
+Source tags [W] finalized BRL_WEEK 6–12 Dec, [M] latest MACRO NOTE, [T] prior TRADING. Carry-over data from these files retain vintage and published commentary; additional sources given below. Reverse chronological with explicit status.
 
-Structural tension: High rates support carry but worsen sovereign debt-service dynamics and suppress domestic demand. The quality of fiscal and monetary credibility matters more than carry alone.
+17 DEC (LATE BRT; 18 DEC EARLY PARIS) — CONGRESS APPROVES 2027 LDO AND LOA — **** [RED TEAM CATCH-UP; VERIFIED]
+LDO: target BRL73.22bn (0.5% GDP), tolerance ±BRL36.61bn; formal lower bound +BRL36.61bn. LOA: projected BRL108.5bn target-adjusted surplus, BRL43.8bn before BRL64.7bn exclusions (principally precatórios; final reporting). CMO official report 17 Dec 15:36/16:51 BRT: total spending BRL7.5tn including BRL2.2tn debt refinancing, primary expenditure limit BRL2.56tn. Planned nominal GDP BRL14.8tn. Full allocation voted, including BRL57.4bn parliamentary amendments plus BRL11.3bn executive-managed parliamentary indications (BRL68.7bn combined). EC 143 reduces real expenditure growth cap to 1.8% from 2.5% for 2027; 10% amendment cuts where necessary and tighter spending constraint to be implemented at execution, not assumed already cut in appropriations. Additional contingent appropriations and protected expenditure categories constrain discretion.
+Comparison (central-government measures, not consolidated Focus % GDP): target-adjusted LOA +108.5bn vs QPC +35bn, XP +116.1bn; unadjusted LOA +43.8bn vs QPC -28bn, XP +51.4bn, MS ~0% GDP. LOA–QPC adjusted gap ≈BRL73.5bn (0.50% of projected GDP), raw gap BRL71.8bn; assumptions/vintage differ, not a market-implied credibility discount or a measure of realized compliance. The December QPC preceded final LOA, but included part of earlier fiscal news. Budget's BRL1,741 minimum wage assumption differs from the later rule-based provisional BRL1,743 estimate; do not treat the budget input as amended or the wage decree as finalized. 
+Timing/source: UOL final plenary accounts at 22:36–22:37 BRT on 17 Dec (02:36–02:37 Paris 18 Dec) corroborate LDO and LOA passage before 07:38 desk cutoff and after local FX close. Official Câmara/Senado CMO detail independently reviewed. Final presidential sanction, vetoes and actual budget execution not yet verified. 
+Macro read-through: procedural certainty up, economic credibility remains contingent. Plan is above central fiscal target on adjusted basis; credible revenue collection, actual expenditure blocks, legal exclusions and debt-financing cost determine realized result. First possible local FX reaction 18 Dec; anticipation already possible. PAF 2027 and next QPC are key tests.
+Sources: [R1–R3], [P1], [A7].
 
-C. MACRO IMPULSE — ROLLING 4–6 WEEKS
+17 DEC — SIMPLES NACIONAL CEILING BILL PLP 108/2021 — *** [RED TEAM CATCH-UP; VERIFIED POLICY RISK]
+Finance Minister Dario Durigan (17 Dec, Agência Brasil) opposed proposed gradual expansion in eligible annual turnover from BRL4.8m to 5.4m in 2027, 6m in 2028, 7m in 2029. His upper cost estimate BRL100bn/year is for Union, states and municipalities at final implementation without offsets, NOT 2027 federal loss; rapporteur Jorge Goetten estimates slightly over BRL20bn under different assumptions. Durigan argues the proposal conflicts with EC 143, a ministerial legal view, not court adjudication. No final floor passage established as of cutoff; no verified cost specific to 2027.
+Macro read-through: risk that exemptions erode planned adjustment; neither the full BRL100bn nor the rapporteur estimate is an automatic subtraction from 2027 LOA. Monitor bill path, compensation, effective dates and budget allocation. 
+Source: [R9].
 
-Window: 1 November–11 December 2026 (realized evidence through 10 December, overnight fiscal developments through 11 December).
-State transition: interrupted easing cycle → confirmed domestic contraction → emerging cyclical disinflation → increasing stagflation risk.
+17 DEC — BCB RELATÓRIO DE POLÍTICA MONETÁRIA (Q4) — **** [NEW]
+2026 GDP 1.7% vs September 1.8%; 2027 0.7% vs 1.4%.
+2026 IPCA 5.5%; 2027 5.1% vs Sep 3.9%; Q2 2028 3.6% vs 3.1% on same quarter in preceding report; end-2028 3.4% vs 3.1%; Q2 2029 3.2%.
+Detail: weaker 2026 exit level explains much of the lower annual 2027 growth; tighter credit, waning fiscal/credit stimulus and global backdrop. Near-term path Table 2.1.2: monthly Dec/Jan/Feb/Mar 0.91/0.83/0.77/0.59%; 12m 5.45/5.98/6.05/5.75%. December report cut-off preceded 11 Dec full November IPCA; do not assume entire published projection path conditions on later data. Annual/quarterly rounded 5.5% and monthly table 5.45% consistent precision. Output gap explicitly +0.4% Q3 and +0.1% Q4, projected -0.6% by Q2 2028: weaker demand creates future capacity but current slack not established.
+Commentary: Galípolo/Picchetti stress functioning transmission and anchoring; Reuters and Bloomberg coverage highlights growth/inflation trade-off; no new unconditional guidance.
+Read-through: more binding convergence constraint despite lower growth. The inflation path is conditional on a higher Focus-implied Selic path (held until August 2027 before cuts), FX starting 5.70 then PPP, oil/energy assumptions. No constant-rate causal decomposition. The 17 Dec report confirms the scenario change, not automatic cut/hike.
+Sources: [P1], [P2], [P3], Section C.
 
-MACRO SCOREBOARD
-- Growth: ↓ — Q3 GDP contraction, weak November PMIs, October retail stagnation and services contraction.
-- Labor: ~ — Record-low unemployment but sharply weaker marginal formal hiring.
-- Inflation: ~ — Softer realized cores; rising inflation expectations and upstream pressure.
-- Financial conditions: ↓ — Credit stress and elevated sovereign premium.
-- Fiscal credibility: ~ — Adjustment measures, material execution risk.
-- Policy outlook: ~ — second unanimous hold; weaker growth offsets higher forecast inflation. No immediate easing signal.
+17 DEC — FGV LABOR MARKET SURVEY (QUARTER TO NOVEMBER) — *** [NEWLY DISCOVERED]
+Actual: 46.1% rate job search difficult/very difficult versus 48.4% in rolling quarter to October; easy/very easy 30.0% versus 30.4%; 32.3% expect job market unchanged in six months (prior 34.5%); 35.2% expect deterioration vs 33.6%, 32.4% improvement vs 31.8%. Consensus not established.
+Commentary: FGV Ibre economist Rodolpho Tobler describes historically tight labor market but emerging concerns about job quality and social protection as activity slows.
+Macro read-through: a small improvement in perceived job-finding difficulty is a counter-signal to the soft hiring tape, not a new hard employment result. Persistent income/productivity tension and perceived job insecurity remain relevant for service inflation and demand.
+Source: [A1] readable dated Estadão relay; original FGV release not independently opened.
 
-MAJOR RELEASE AND POLICY TAPE
-- **** 4 Nov: Copom interrupts sequential easing at 13.75%; raises 2027 inflation projection to 4.7%.
-- **** 10 Nov: Copom minutes reinforce persistence-dependent reaction function.
-- **** 12 Nov: October IPCA 0.14% m/m vs 0.25% consensus. (Official IBGE calendar confirms 12 November; corrected from the first draft.)
-- **** 23 Nov: Galípolo and David reinforce patience and conditional responsiveness; reporting-only evidence in saved WEEK tape.
-- **** 26 Nov: IPCA-15 at 0.22% vs 0.34% expected; Trabuco nominated as future finance minister.
-- **** 27–30 Nov: Unemployment at 5.1%, but weak formal hiring and deteriorating credit conditions.
-- **** 1–3 Dec: Manufacturing PMI 43.4, services 46.8, composite 45.5.
-- **** 2 Dec: Q3 GDP -0.4% q/q vs -0.2% reported consensus.
-- **** 7 Dec [CATCH-UP]: Focus survey reinforces stagflation concerns.
-- *** 7 Dec [CATCH-UP]: November IGP-DI accelerates.
-- **** 7 Dec [CATCH-UP]: Government presents second fiscal adjustment package.
-- *** 8 Dec [CATCH-UP]: Retail +0.1% m/m vs 0.0% Reuters poll; +1.7% y/y vs +1.5%. Seven of eight categories fell; supermarkets +1.1%.
-- **** 9 Dec [CATCH-UP]: Copom unanimous hold 13.75%; 2027 IPCA forecast 5.1% vs 4.7%, Q2 2028 3.6% vs 3.5%.
-- **** 9 Dec [CATCH-UP]: Fed unanimous +25bp to 4.00–4.25%; Reuters reports two further 2027 hikes indicated.
-- **** 10 Dec [CATCH-UP]: Services -0.3% m/m vs +0.1% Reuters poll; -1.3% y/y vs -0.6%.
-- **** 10–11 Dec [CATCH-UP]: Fiscal legislative progress accompanied by dilution of original measures; final promulgation/sanction and implementation not verified.
+17 DEC — BCB DECEMBER QPC / PROBABILITY DISTRIBUTION — **** [NEWLY DISCOVERED IN RPM]
+Official RPM Table 1.2.6: projected 2027 central-government primary deficit BRL28bn, versus BRL54bn in September Copom 281 QPC; target-adjusted surplus BRL35bn versus BRL10bn; lower target tolerance BRL37bn, central target BRL73bn. Government PLOA raw surplus BRL19bn, adjusted BRL83bn. December QPC improvement is not the same measure as Focus public-sector deficit/GDP. RPM probabilistic survey box estimates 33% aggregate probability of negative 2027 growth, and 43% aggregate probability of inflation above tolerance at the relevant horizon (not identical to BCB model's 26%). These are aggregated predictive distributions, not one-third of economists forecasting recession as base case.
+Read-through: earlier market fiscal assessment improved but remained below lower target tolerance and later LOA target-adjusted surplus; survey necessarily predates final 17 Dec votes. Growth downside skew material. QPC inputs and BCB forecast conditioning differ in information cutoff. No automatic revised BCB inflation forecast.
+Source: [P1], pp. fiscal table 1.2.6, survey distributions box pp. 39–47; [A2].
 
-NEW MACRO CATCH-UP — 7 DECEMBER
-Focus survey published 7 December (reference date 4 December):
-Indicator | Four weeks ago | Previous | Latest
-2027 GDP growth | 1.15% | 0.90% | 0.71%
-2027 IPCA inflation | 4.90% | 5.19% | 5.32%
-2027 end-year Selic | 12.50% | 13.00% | 13.00%
-2027 USD/BRL | 5.40 | 5.50 | 5.50
-2026 IPCA | 5.22% | 5.17% | 5.18%
-November 2026 IPCA monthly expectation: 0.36%.
-Source: BCB official Focus report: https://www.bcb.gov.br/content/focus/focus/R20261204.pdf
+16 DEC — FGV ICOMEX (NOVEMBER) — *** [NEWLY DISCOVERED; PRIMARY SOURCE]
+Trade surplus USD7.7bn vs USD5.8bn November 2025; trade turnover USD62.4bn (+23% y/y), Jan–Nov surplus USD78.5bn. FGV projects about USD85bn full-year. Export value +24.4% y/y, export prices +13.9%; import value +22.2%, volume +14.2%; excluding purchased platforms, import value +9%, volume +1.8%. Crude oil 22.5% of export value; soy 5.4%; Jan–Nov crude-oil surplus USD52.7bn vs USD34.6bn 2025. Crude November export price +68.0%, volume +35.8%; imported refined oil still costly. No consensus established.
+Macro read-through: oil price and volume materially underpin external surplus; import composition does not support a domestic-demand rebound. Merchandise surplus not interchangeable with contracted FX flows or BoP financing.
+Source: official FGV [A3], original tables [P23].
 
-HF read-through: The worsening growth/inflation trade-off strengthens the stagflation interpretation of the existing MACRO NOTE. The consensus deterioration is not accompanied by additional expected monetary easing in the latest survey.
+16 DEC — SHORTER WORKWEEK / FISCAL IMPLEMENTATION — **** [NEW / CARRY-OVER]
+EC 141 scheduled reduction from 44 to 42 hours, toward 40 after 12 months; existing no-pay-cut framework. Weekly pay held constant implies hourly wage +4.76% for affected 44-hour worker before productivity/overtime adjustments. Not a forecast of economy-wide wages/ULC. Litigation and compliance uncertain. Projected January wage floor BRL1,743 vs 1,621 (+7.53%); 12m November INPC 4.89%, capped real gain 2.5% yields BRL1,742.77 rounded upward. Final decree not yet independently verified; indexed fiscal impact needs follow-up. [A4]
+Read-through: labor-intensive service prices, margins and hiring response could offset demand-led disinflation. Tax reset adds risk; distinguish one-time relative-price shifts from persistent second rounds. Workweek and tax-shock quantification, dated 30 Nov/14 Dec, below. BCB RPM alternative model notes are not point estimates for realized pass-through. [W] eSocial and EC 141 sources; RPM confirms supply channel.
+Sources: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm
+https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro
 
-November IGP-DI: +1.70% m/m, from +1.15%. Producer prices (IPA) accelerated to 2.28% from 1.52%. FGV economist Matheus Dias highlights renewed agricultural and food-price pressures. This strengthens the risk of upstream inflation transmission despite weakening domestic demand.
-Sources: https://portalibre.fgv.br/press-releases/igp-di-de-novembro-de-2026
-https://portalibre.fgv.br/system/files/divulgacao/noticias/mat-complementar/2026-12/IGP-DI_FGV_press_release_Nov26.pdf
+16 DEC — FGV IPC-S SECOND QUADRISEMANA — *** [NEW]
+Actual +0.76% window; +4.85% trailing 12m; no verified consensus. Housing group +1.12% vs +0.47% first reading; food +1.94% vs +2.25%, transport -0.05% to +0.06%; five of eight groups accelerate. Not official monthly IPCA or a precise proxy for it.
+Macro read-through: not all pressures confined to food, but window/sample differs from IPCA; raises risk for 23 Dec IPCA-15 composition.
+Source: [P4].
 
-NEW WEEK INTEGRATION — 29 NOV–5 DEC
-Inventory adjustment magnified Q3 contraction (~-0.5pp); domestic absorption also weakened. November trade surplus USD7.664bn; sequential trade quantum fell. IPC-Fipe 0.50% from 0.44%, food/personal expenses dominate; PMI price pressures accelerated. Services new orders weakened despite headline rebound; factory job cuts outweighed services hiring. Galipolo 1 Dec emphasized weaker demand reduces supply shock propagation, while remaining restrictive. Source: notes/BRL_WEEK.txt, latest A/B synthesis.
- 
-8–10 DEC [CATCH-UP] — ACTIVITY AND POLICY
-Retail: +0.1% m/m, +1.7% y/y, Reuters polls 0.0% and +1.5%. Cristiano Santos (IBGE) describes stagnation since March. Seven of eight categories down, supermarket +1.1%; headline beat masks weak breadth.
-https://economia.uol.com.br/noticias/reuters/2026/12/08/vendas-no-varejo-do-brasil-avancam-01-em-outubro-diz-ibge.htm
-https://istoe.com.br/vendas-caem-sete-oito-setores-comercio-ibge-outubro-2026
-Services: -0.3% m/m and -1.3% y/y vs +0.1%/-0.6% Reuters polls. Four months without growth. Information/communication -1.2%, professional/admin -1.1%, household services -1.7%; transport +1.5%, other +1.7%. IBGE Rodrigo Lobo identifies betting prohibition's adverse advertising effects; XP Alexandre Maluf sees contraction rather than deceleration. Weakness is not entirely cyclical but extends beyond the regulatory shock.
-https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/
-https://economia.uol.com.br/noticias/reuters/2026/12/10/taxas-dos-dis-tem-quedas-leves-com-decisoes-sobre-juros-e-pacote-fiscal-no-foco.htm
-Copom 9 Dec: second unanimous hold at 13.75%, effective 10 Dec; no next-meeting directional commitment. More explicit cyclical slowdown, removal of positive output-gap reference from risk balance, core disinflation acknowledged but higher headline/expectations. Forecast 2027 5.1% vs 4.7%, Q2 2028 3.6% vs 3.5%; FX assumption 5.70 vs 5.20. Both easing and hiking hurdles high. Direct BCB page not opened; corroborated by published statement reproduction and Bloomberg/Exame/Agencia Brasil.
-https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida
-https://www.bloomberglinea.com.br/mercados/bc-sugere-selic-estavel-a-frente-com-atividade-fraca-e-ipca-alto-segundo-economistas/
-https://exame.com/economia/bc-mantem-cautela-e-nao-da-pistas-sobre-quando-voltara-a-cortar-os-juros/
-Fed 9 Dec: unanimous 25bp hike, range 4.00–4.25%, resilient US demand and elevated inflation. Reuters reports at least two more 2027 increases indicated; not commitments. 
-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/
+15 DEC — FGV IGP-10 (DECEMBER) — *** [NEW]
+Actual +0.65% m/m | survey +0.90% (Febraban/Bloomberg) | prior +0.76%; y/y 6.27% vs survey 6.52%, prior FGV 5.63% (Febraban rounded 5.62%).
+IPA +0.71% vs +0.94%. FGV economist Matheus Dias points to softer mineral/oil raw materials and less construction-material inflation; agricultural group overall accelerates despite declines in selected livestock/dairy items.
+Macro read-through: upstream pressure slows but remains positive; no assurance that cost pass-through into retail services or food abates. IGP-10 and IGP-DI sample periods differ, do not splice.
+Sources: [P5], [P6].
 
-SIGNAL TENSION
-- Weak activity and softer cyclical prices versus persistent labor costs and de-anchored inflation expectations.
-- Attractive carry versus elevated fiscal and external risk.
-- Fiscal adjustment announcements versus uncertainty over actual legislative implementation.
+15 DEC — COPOM MINUTES (283RD MEETING) — **** [NEW]
+See C for dated reaction function. All-member agreement that deanchoring raises necessary restriction and its duration; four adverse supply shocks, slower demand reduces propagation probability, upside risk asymmetry persists. No vote split or commitment.
+Source: [P7]; 8–9 Dec meeting chronology, minutes publication 15 Dec.
 
-RED TEAM
-- Will weaker hiring create genuine labor-market slack?
-- Can disinflation survive lagged FX pass-through and new supply-side cost pressures?
-- Can fiscal policy improve sufficiently to reduce the sovereign risk premium?
+14 DEC — FGV GDP MONITOR (OCTOBER) — *** [NEW]
+Actual +0.1% m/m SA, +0.2% y/y, +0.7% three months y/y, +1.9% trailing 12m. Consensus not established; official latest series prior September approximately -0.1% m/m (prior Febraban survey vintage differs; not directly comparable). Researcher Cláudio Considera attributes improvement to services/stable agriculture and +8.7% m/m exports offsetting declines in other demand components.
+Macro read-through: corroborates near-flat October macro activity but not broad domestic demand recovery. Export-supported headline masks weak private demand; FGV measure distinct from official GDP and IBC-Br. 
+Source: [P8].
 
-D. RECENT MARKET DYNAMICS — 7–10 DECEMBER
+14 DEC — INSTITUTIONAL INFLATION / WORKWEEK AND TAX SCENARIOS — **** [NEWLY DISCOVERED]
+XP (Rodolfo Margato) estimates workweek reform could add up to 0.4pp to 2027 IPCA, 0.2pp already in its baseline. GO Associados (Gesner Oliveira) estimates formal unit labor costs +8% (+8.6% micro firms), with up to 1.2% consumer-price effect in transition under its pass-through assumptions. Different metrics/models, not additive. 2027 IPCA forecasts GO 4.47% (just BELOW 4.5%), ASA 5.0%, XP 5.5%, Warren Rena 5.60% in the same report. Warren inflation strategists Andréa Angelo, Laís Camargo and Júlia Freitas incorporate 0.27pp direct tax-reform effect in 2027; XP estimates up to 0.15pp services VAT effect, 0.05pp incorporated. Warren's updated NOAA-conditioned scenario estimates El Niño's 2027 net impact -0.22pp after late-2026 pressure, not economist consensus. New POF weights may shift relative contributions; official RPM disaggregated exercise estimates -0.06pp on 2027 IPCA, uncertain composition-dependent effect.
+Macro read-through: demand moderation may limit pass-through; do not sum overlapping model scenarios or mistake risk scenarios for baseline CPI. Cost resets and wage/productivity matter despite projected slack. Sources [A5], [P1] pp. 58–60.
 
-USD/BRL selected closes (Reuters unless noted)
-4 Dec 5.7084 (saved MACRO NOTE)
-7 Dec 5.6941
-8 Dec 5.7245 (+0.53%; intraday above 5.80)
-9 Dec 5.6867 (-0.66%, ADVFN, before Copom)
-10 Dec 5.7816 (+1.71% Reuters)
-Change vs 7 Dec close: +1.54% USD/BRL; vs 4 Dec +1.28%.
-Sources:
-https://www.bol.uol.com.br/economia/2026/12/08/dolar-a-vista-fecha-em-alta-de-053-a-r57245-na-venda.htm
-https://br.advfn.com/jornal/2026/12/dolar-hoje-fechamento-9-dezembro-2026-fed-copom
-https://economia.uol.com.br/noticias/reuters/2026/12/10/dolar-tem-alta-forte-puxada-por-pacote-fiscal-e-decisoes-do-fed-e-do-copom.htm
+14 DEC — BCB FOCUS, REFERENCE 11 DEC — **** [NEW]
+Indicator | 7 Dec release | 14 Dec release | 5-business-day subset (14 Dec vintage)
+2026 GDP | 1.70% | 1.70% | 1.70%
+2027 GDP | 0.71% | 0.70% | 0.58%
+2027 IPCA | 5.32% | 5.32% | 5.40%
+2026 IPCA | 5.18% | 5.20% | 5.23%
+2028 IPCA | 4.02% | 4.02% | not shown in same short-sample table
+2029 IPCA | 4.00% | 4.00% | n/a
+2027 Selic | 13.00% | 13.00% | 13.00%
+2028 Selic | 11.00% | 11.00% | n/a
+2026 FX (Dec avg) | 5.60 | 5.60 | 5.65
+2027 FX (Dec avg) | 5.50 | 5.50 | 5.50
+2027 primary balance/GDP | -0.40% | -0.31% | -0.25%
+2027 nominal balance/GDP | -8.64% | -8.64% | -8.60%
+2027 net public debt/GDP | 74.60% | 74.46% | 74.20%
+2027 current account USD bn | -58.85 | -58.40 | -52.80
+2027 DI inflow USD bn | 80.00 | 80.00 | 82.65
+Four weeks earlier in SAME 11 Dec Focus vintage: 2027 GDP 1.02%, IPCA 5.00%, Selic 12.75%. Prior 4 Dec vintage four-week values 1.15%, 4.90%, 12.50% were different observation windows; no contradiction.
+Commentary: Alexandre Maluf/Henrique Raguza (XP, dated 14 Dec) note eight-week IPCA increase paused, fresh-sample 5.40% suggests upside. Different respondents across variables; subset is an indicator not identical panel or forecast of next print.
+Read-through: survey GDP down nine weeks; stable 2027 inflation still far above target. Market expectation not CB forecast. 11 Dec reference predates sanction/RPM; some respondents may have submitted before full IPCA/IBC-Br.
+Sources: [P9] original PDF, [P10].
 
-Ranked catalysts:
-**** Global USD strength after Fed hike and 2027 guidance; US equities risk-off.
-**** Domestic fiscal dilution; legislative progress not equivalent to debt stabilization.
-*** Copom expected hold; limited direct rates reaction.
-*** Weak activity data; reduces hike urgency but not sufficient to reopen immediate cuts.
-Peer confirmation: MXN also weakened 10 Dec, USD/MXN 20.0148 (+1.22%, local reported close); BRL underperformed in indicative non-synchronous comparison. No complete EM peer series verified.
-https://www.jornada.com.mx/noticia/2026/12/10/economia/peso-rompe-la-barrera-de-los-20-pesos-por-dolar-su-peor-nivel-desde-abril-de-2025
+11–16 DEC — FISCAL PACKAGE, LEGAL STAGES — **** [ARCHIVE + NEW]
+7 Dec announcement and 10–11 Dec legislative dilution; EC 143 (PEC 26) promulgated 11 Dec, revenue bill PL 6155 approved and forwarded; Senate official record confirms sanction 15 Dec, publication Law 15,588 on 16 Dec. This resolves previous unknown status. Official Congress record: fully sanctioned by acting President Alckmin 15 Dec, published DOU 16 Dec, rectified 17 Dec, no vetoes. Official law Art. 9: 5% CIDE-Digital on eligible large digital businesses, with rate-reduction provisions; Art. 16 / chapter III bank CSLL rate 25% for specified institutions (from 20% reported); chapter I and III effective 1 April 2027 under Art. 40. Art. 36 imposes 5% withholding on specified LCIs/CRIs/LCAs/CRAs/LIG and eligible FII/Fiagro income from those securities, subject to statutory grandfathering/exemptions; chapter V relevant provisions effective 1 Jan 2027. Chapter II tax-credit rules effective on publication; chapter IV effective 2 Feb. Legislation removes veto uncertainty but regulation, taxpayer response, revenue collections and real expenditure trajectory are unobserved. [A6] Conditional XP in-window projections: 2027 primary +0.1–0.4% GDP under different package scenarios, prior deficit baseline; indicative ~2% GDP stabilizing primary result (model-dependent). XP 11 Dec possible BRL114bn gross effect about BRL94bn revenues / BRL20bn cuts; not realized budget savings nor identical to net swing across vintages. XP primary scenario -BRL22.6bn (-0.2% GDP) to +BRL51.4bn (+0.4% GDP), a net improvement BRL74bn, adjusted +BRL116.1bn (0.8% GDP). Morgan Stanley (Thiago Machado/Ana Madeira; 11 Dec) estimates second package BRL72.4bn (0.6% GDP: BRL19bn revenue +53.4bn spending containment), includes prior BRL40–50bn package in forecast; revised 2027 primary -0.8% to 0.0% GDP and 2028 -0.8% to -0.1%. Methodologies and net-vs-gross measures differ; both see debt rising absent durable curbs on mandatory spending. XP original 11 Dec and dated MS reporting [A7]; [W] Red Team preserved.
+Focus -0.31% 2027 primary from -0.40% is mildly better, not structural stabilization. Galípolo 17 Dec stresses mandatory earmarks/indexation. Repricing risk is now the credibility of implementation; Congress passed the 2027 budget late 17 Dec (see above), but sanction/vetoes, expenditure blocks, Trabuco concrete reforms and Simples risk remain. Fiscal composition is disputed across houses. 
+Sources: [P11], [P12], [P13], [W] XP original anchors:
+https://conteudos.xpi.com.br/economia/pacote-fiscal-ajuste-sera-feito-majoritariamente-pelo-lado-da-receita/
+https://conteudos.xpi.com.br/economia/novo-pacote-fiscal-reduz-o-limite-de-gastos-mas-carece-de-reformas-estruturais/
 
-7 DECEMBER HISTORICAL CATALYST — RETAINED IN RECENT TAPE
+11 DEC — NOVEMBER IPCA — **** [NOW ARCHIVED / PREVIOUS REFRESH WAS PRE-RELEASE]
+Actual +0.36% m/m vs Reuters +0.35%; prior +0.14%; annual 4.82% vs 4.63%, third month above ceiling; food dominates headline. Jan–Nov 4.47%. XP annual core 4.46% vs 4.51%, ex-food diffusion lower; underlying services +0.46%, restaurant prices explain XP's services miss; Bmg labor-intensive 0.56% vs 0.48%. These are professional derived measures, not alternative official targets. Prior INPC 4.89% informs wage reset. 
+Read-through: near-term inflation pressure and worsening forward expectations outweigh partial core relief until cost shock transmission clearer. Black Friday/food effects complicate extrapolation. September (4.58%), October (4.63%) and November (4.82%) already exceeded 4.5%; official RPM Dec/Jan/Feb projections 5.45/5.98/6.05% imply a sixth straight above-ceiling observation in February, published March. Conditional breach is reference-path base case, not an observed formal breach. Focus December monthly 0.70% versus RPM 0.91% (21bp difference) likewise points to continued pressure; neither forecast is actual. The six-month rule triggers an open letter to Finance Minister and RPM accountability note, not a mandated rate decision. [P1,P9,R4]
+Source: [W] full IPCA block and Reuters close [M1].
 
-MONDAY 7 DECEMBER — FISCAL OPTIMISM FOLLOWED BY DISAPPOINTMENT [CATCH-UP]
+11 DEC — OCTOBER IBC-Br — *** [NOW ARCHIVED]
++0.12% m/m SA (Reuters rounded +0.1%), consensus +0.2%; -0.7% y/y, +1.3% trailing 12m as reported, ex-agriculture -0.91% y/y; rolling quarter -0.4%. Taxes support headline; near-flat Q4 carry, not GDP forecast. XP and ASA project Q4 contraction; Genial small growth with downside. FGV 14 Dec marginal positive activity supports narrow stabilization, not strong recovery.
+Source: [W], Reuters [M1].
 
-Market snapshot:
-- USD/BRL close: 5.6941 (-0.24%, Reuters; BRL stronger).
-- Ibovespa: 168,866.78 (-0.83%).
-- January 2028 DI: 13.805%, +4bp, late-session quotation; January 2035 DI: 14.47%, about +2bp.
-- Brent: USD 89.89/bbl (-1.90%).
+10 DEC — OCTOBER SERVICES — **** [ARCHIVE]
+-0.3% m/m vs +0.1% expected; -1.3% y/y vs -0.6% expected; four months no growth. Information/communication -1.2%, professional/admin -1.1%, household -1.7%; transport +1.5%. IBGE Rodrigo Lobo cites betting-advertising disruption; XP Alexandre Maluf identifies contraction. Distortions plus broader demand weakness; no claim that all sector weakness is cyclical.
+Source: [W]; https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/
 
-Intraday sequence (Brasília time):
-Morning: press reports suggested tighter government expenditure limits. USD/BRL fell to 5.6363 and longer-dated DI yields declined by more than 25bp.
-11:57: Reuters quoted DI January 2028 at 13.66% (-11bp) and January 2035 at 14.195% (-26bp); US 10-year yield approximately unchanged at 5.022%.
-Afternoon: second fiscal package presented.
-Late session: BRL relinquished most of its earlier gains; DI yields reversed their rally; equities declined.
+9 DEC — COPOM SELIC DECISION — **** [ARCHIVE]
+13.75% | 13.75% consensus | 13.75% prior; unanimous seven voters. 2027 IPCA 5.1% vs 4.7%, Q2 2028 3.6% vs 3.5%. Risk-balance wording omitted explicit positive gap, no direction commitment; resolved with 17 Dec RPM evidence. See C.
+Source [W].
 
-Key fiscal evidence:
-- Proposed real expenditure growth below 1.8% when the debt ratio is rising.
-- Additional expenditure-containment mechanisms.
-- Proposed increase in bank profit taxation (CSLL) from 20% to 25%.
-- Further reductions in tax exemptions and additional revenue measures.
-- Government estimates approximately R$297.8bn in expenditure-related effects and R$93.1bn in additional revenue over 2027–2030. These are estimated effects of proposals, not realized savings. Congressional approval and implementation remain critical.
+8 DEC — OCTOBER RETAIL — **** [ARCHIVE]
+Restricted +0.1% m/m vs 0.0%, +1.7% y/y vs +1.5%; broad -0.8% m/m; seven of eight sectors decline, supermarkets +1.1%; XP financed/credit-sensitive indicator -3.1%. IBGE Cristiano Santos notes stagnation from March. Transfers and betting reallocation potentially cushion essentials; neither quantified causal GDP support nor permanent shift. September restricted +0.2% revised to +0.1%.
+Source [W]; https://economia.uol.com.br/noticias/reuters/2026/12/08/vendas-no-varejo-do-brasil-avancam-01-em-outubro-diz-ibge.htm
 
-Professional interpretation:
-Fernando Bergallo, director at FB Capital, identified pre-announcement optimism, intraday profit-taking and renewed domestic risk premiums as contributing to the reversal (Reuters, 7 December).
+7 DEC — IGP-DI / FOCUS / FISCAL ANNOUNCEMENT — **** [ARCHIVE]
+IGP-DI November +1.70% vs +1.15%, IPA +2.28% vs +1.52%, food/raw materials; Focus 2027 GDP 0.71%, IPCA 5.32%, Selic 13.00%, FX 5.50 December average. Original proposed fiscal cumulative effects not realization; later dilution and sanction stages distinguished. 
+Source [W] https://portalibre.fgv.br/press-releases/igp-di-de-novembro-de-2026
+https://www.bcb.gov.br/content/focus/focus/R20261204.pdf
 
-HF TAKE: The fiscal package is potentially constructive in absolute terms but disappointed relative to the expectations embedded in the morning rally. Simultaneous FX and rates reversals support a domestic risk-premium interpretation. Equity weakness was additionally affected by proposed higher bank taxation and the global equity sell-off.
-Attribution confidence: high for the fiscal announcement being a material intraday catalyst; lower for the precise contribution of positioning adjustments.
+2 DEC — Q3 GDP — **** [M]
+-0.4% q/q vs -0.2% reported consensus, +1.1% y/y; inventory contribution around -0.5pp, domestic absorption weak; services/commerce lead, industry +1.0% driven by extraction/utilities/construction, manufacturing weak. Official year-end Q4 recession risk, not confirmed second contraction.
+1–3 DEC — NOVEMBER PMI — **** [M/W prior]
+Manufacturing 43.4, services 46.8, composite 45.5; weak orders and employment, price pressures. Survey not GDP.
+30 NOV — DAYCOVAL WORKWEEK STUDY — **** [CATCH-UP WITHIN ARCHIVE WINDOW]
+Rafael Cardoso, Julio Cesar Barros, Antonio Ricciardi re-estimate BCB SAMBA with hours and Q1 PNAD microdata; ~22m affected employees; aggregate wage-weighted hourly cost +1.9% through both stages, assuming no medium-short-term productivity offset. Risk scenario outside base: IPCA +0.5pp 2027 (5.3→5.8%), +0.4pp 2028 (3.8→4.2%), cumulative +0.9pp; GDP growth 1.2→0.8% 2027 (-0.4pp) and 1.8→1.2% 2028 (-0.6pp, not -0.4pp as in Scout), long-run level -1.2%. Conditional policy rate up to 0.5pp higher; with productivity compensating half lost hours, cumulative CPI effect +0.5pp and smaller GDP loss. These are scenario results not forecasts of realized CPI, labor costs or employment. The uncertainty over productivity and monetary response is economically material.
+Source: [A8], dated 30 Nov Bloomberg Línea report of bank study.
 
-Sources:
-Reuters closing FX: https://economia.uol.com.br/noticias/reuters/2026/12/07/dolar-a-vista-fecha-em-baixa-de-024-a-r56941-na-venda.htm
-Reuters intraday DI: https://economia.uol.com.br/noticias/reuters/2026/12/07/taxas-dos-dis-tem-quedas-firmes-com-noticiario-sobre-pacote-fiscal.htm
-Agência Brasil cross-asset close and fiscal measures: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal
-Late-session DI levels, SpaceMoney: https://www.spacemoney.com.br/economia/macroeconomia/dis-sobem-reacao-ruim-mercado-pacote-fiscal/
+27–30 NOV — LABOR AND CREDIT — **** [M]
+Unemployment 5.1%, formal job creation +3,271 vs ~66k expected, weak marginal hiring; bank lending conditions restrictive. Strong real wage bill prevents full demand-collapse narrative.
+26 NOV — IPCA-15 / FINANCE MINISTER — **** [M]
++0.22% m/m vs +0.34% expected; Trabuco nomination helped risk premium, not automatic fiscal adjustment.
+26 NOV — BCB OCTOBER EXTERNAL ACCOUNTS — *** [OLDER COMPLETENESS CATCH-UP / REVALIDATION]
+Current account -USD3.966bn vs Reuters -USD3.1bn expected, October 2025 -USD4.027bn; 12m deficit 2.34% GDP. FDI USD9.086bn vs USD8.0bn expected and USD9.899bn Oct 2025. Primary income -USD7.919bn, services -USD5.080bn, trade +USD8.488bn. Monthly FDI more than offsets current-account deficit arithmetically, but does not imply all forms of capital flow were positive or determine spot. November release still pending. Source [A23].
 
-E. YESTERDAY / TODAY — MARKET TAPE
+24 NOV — FEDERAL TAX REVENUE (OCTOBER) — *** [OLDER COMPLETENESS CATCH-UP; PRIMARY]
+BRL293.975bn | consensus not established | October 2025 BRL261.908bn; nominal +12.24%, real +7.28% y/y. Excluding extraordinary payments, official RFB monthly real growth +3.51%; BRL3bn nonrecurring corporate tax and BRL2.91bn crude-oil export tax flagged. Jan–Oct total BRL2.645tn, real +7.0%. Ministry report published 25 Nov describes official 24 Nov release. November monthly revenue still not released/verified at cutoff; prior-year publication pattern does not establish a 22 Dec 2026 schedule.
+Read-through: revenue resilience partly one-offs and nominal wage base, not proof of structural demand or fiscal adjustment. Source [A9].
 
-THURSDAY 10 DECEMBER
-USD/BRL 5.7816 +1.71%; Dec FX future 5.7920 +1.61% at 17:28 Brasilia. Ibovespa down more than 1% (InfoMoney); broad US equity risk-off. DI closes/late marks (Estadao):
-Jan 2028 13.740% vs 13.744% (-0.4bp)
-Jan 2029 13.820% vs 13.852% (-3.2bp)
-Jan 2031 14.145% vs 14.183% (-3.8bp)
-Jan 2037 14.425% vs 14.422% (+0.3bp)
-US 2Y 4.774% vs 4.811%; US 10Y 4.925% vs 4.958% (same reporting time).
-Fernando Bergallo (FB Capital, Reuters) identifies both global USD/risk-off and domestic fiscal concerns, notably parliamentary earmark cut diluted from 30% to 10%. Luca Girardi (Nomad) questions whether diminished savings can stabilize debt. Local DI front/intermediate rates eased with global bonds and weak activity; long-end resilience to rally signals residual fiscal premium. Do not equate Fed hike with rising Treasury yields on 10 Dec; risk-off supported bonds.
-https://economia.uol.com.br/noticias/reuters/2026/12/10/dolar-tem-alta-forte-puxada-por-pacote-fiscal-e-decisoes-do-fed-e-do-copom.htm
+12 NOV — OCTOBER IPCA — **** [M]
++0.14% m/m vs +0.25% expected; underlying moderation. Correct release date 12 Nov from archive.
+10 NOV — MINUTES / 4 NOV — COPOM HOLD — **** [M]
+First pause after five 25bp cuts to 13.75%; November 2027 inflation projection 4.7%. Current evidence supersedes shorter easing assumptions.
+
+B4. SIGNAL TENSIONS / DEBATES
+1. Technical recession vs stabilization: FGV and IBC-Br mildly positive, but export/tax components support aggregates; high credit costs and broad retail/services weakness indicate constrained private demand. Resolution: Q4 national accounts, November/December revenue/volumes and hard hiring. Do not confuse recovery in growth rates or annual carry with level recovery.
+2. Gap closing vs supply costs: RPM formal gap estimate improves the prior evidence base. Current soft cores do not guarantee low persistence as wage/hours/tax/FX and food shocks materialize. Resolution: non-food/labor services, diffusion, wages/productivity, expectations and observed margin adjustments. Daycoval productivity sensitivity and XP partial-inclusion scenario argue against assuming the cost shock is fully embedded in baseline inflation.
+3. Fiscal law vs sustainability: XP's analysis classifies most of potential BRL114bn gross improvement as revenue, MS assigns most of BRL72.4bn second-package impact to spending containment. Different scope/assumptions, no aggregate one-label conclusion. Congressional LOA approval raises the official adjusted primary benchmark to +BRL108.5bn versus earlier QPC +35bn; actual compliance depends on collection, mandatory expenditure and exclusions. Simples pending proposal introduces countervailing tax-base risk (BRL100bn full implementation across governments is an upper estimate, not a 2027 Union loss). Resolution: sanction/vetoes, March expenditure-blocking process, January QPC, actual collection, spending trajectory and PAF. Neither XP/MS arithmetic establishes stabilized debt.
+4. External cushion vs financial outflows: large merchandise surplus/FDI expectations are not a cash-flow identity; negative financial contracted FX can coexist with resilient BoP. See E4.
+
+C. CENTRAL BANK & POLICY EXPECTATIONS
+
+C1. DOMESTIC REACTION FUNCTION
+Selic 13.75%; inflation target 3%, tolerance 1.5pp (upper 4.5%). 283rd Copom 8–9 Dec, unanimous hold; seven seats active. No timing/direction guidance. Policy path conditional on expectations and convergence, risk balance asymmetric upward. Domestic demand moderation lowers second-round supply risk but current labor market remains relatively tight; FX changes matter through prices/expectations, not a target level.
+Continuous target since January 2025: six straight monthly 12m IPCA readings outside the tolerance interval trigger formal noncompliance, open letter and technical RPM note (Decree 12,079/2024; official 10 July 2025 letter precedent [R4]). Three consecutive readings above 4.5% Sep–Nov 2026; RPM implies another three and therefore formal breach on February data release in March 2027 if realized. Conditional base-case institutional event; no rule forbidding earlier cuts or prescribing hikes.
+9 Dec projections and 15 minutes distinguished from publication of 17 Dec RPM. Official minutes indexed substantive text (direct JS route returns only shell); RPM official 80-page PDF opened at key sections, full report not exhaustively audited. Press conference verified via official notice and dated wire reporting, not full transcript.
+
+C2. RECENT DATED COMMUNICATIONS
+17 DEC — GABRIEL GALÍPOLO — RPM PRESS CONFERENCE — **** [NEW]
+Policy signal: conventional inflation mandate and tools, no forward guidance; do not offset first-round supply shocks mechanically, focus on persistent transmission. Slower growth is evidence of restrictive transmission. Fiscal package moves in constructive direction but fixed earmarks/indexation impede structural change. In the 17 Dec press Q&A Galípolo connected lower policy rates to inflation at/below target, rejected a mechanical reading of fiscal statements as rate signals, and stressed demand, debt sustainability, premia and inflation as transmission channels. Part of fiscal developments captured by QPC were not in the Copom cutoff; he gave no numeric inflation effect. [A2] 
+Incremental reaction: patience grounded in deanchoring and lower demand, not a dovish pivot. The remark is not a new formal rule requiring observed spot IPCA to hit 3% before any cut; the forward-looking relevant horizon, expected convergence and risk balance remain governing. External reporting: Reuters 17 Dec, Bloomberg/InvestNews 17 Dec. Folha 17 Dec reports Galípolo expects Nilton David and Ailton de Aquino to continue until nomination decisions when their terms end February; he did not announce successors or changing votes. No independent legal determination about extension.
+Sources [P2], [P3], [P14].
+
+17 DEC — PAULO PICCHETTI — RPM PRESENTATION / PRESS Q&A — **** [NEW]
+Acting economic policy responsibility; identifies credit as a key transmission channel, argues pause is appropriate until enough evidence supports direction change; concern longer expectations rose despite restriction. No new separate numeric policy forecast or board dissent.
+Official report/presentation confirmed by BCB; Reuters reporting verifies remarks [P3], [P15].
+
+17 DEC — BCB RPM — **** [NEW]
+Official scenario quantitative bridge:
+Variable | September RPM | December RPM
+GDP 2026 | 1.8 | 1.7
+GDP 2027 | 1.4 | 0.7
+IPCA Q4 2027 | 3.9 | 5.1
+IPCA Q2 2028 | 3.1 | 3.6
+IPCA Q4 2028 | 3.1 | 3.4
+IPCA Q2 2029 | not comparable/new horizon | 3.2
+Gap (December projection) Q3/Q4 2026 +0.4/+0.1%; Q2 2028 -0.6%.
+Revision includes higher FX assumption (5.15 September RPM to 5.70 December RPM; November Copom comparison separately 5.20 to 5.70, rounded levels), higher expectations, labor hours and climate assumptions; higher Selic path mitigates inflation relative to lower path. RPM p.63 rate assumptions: hold 13.75% through August 2027, then 13.00% end-2027, 11.00% end-2028, 10.50% end-2029 versus September 12.00/10.50/10.00 (cuts then assumed to resume Jan 2027); higher by at least 50bp at many vertices. Conditioning Focus cutoff 4 Dec unless otherwise specified; not the same as 11 Dec survey or live derivatives. No inference this is the board's planned rate path; no constant-policy counterfactual established by simple difference. RPM p.66 labor radar: five of seven employment indicators cooler, three of four income indicators warmer vs July. 
+Key change: prior note questioned omission of positive output gap. Official point estimate remains positive, though tiny in Q4 and uncertain. Growth below potential can coexist with positive current level gap. This weakens immediate renewed-hike arguments without establishing near-term cuts.
+Official fan chart (Table 2.2.2): end-2027 probability IPCA >4.5% 67% vs September 33%; Q2 2028 26% vs 6%; end-2028 21%. These are conditional modeled point probabilities, not formal six-consecutive-month breach probabilities. The official QPC predictive-distribution box separately gives 43% upper-tail probability at relevant horizon and 33% aggregate probability GDP shrinks in 2027; do not blend these with the BCB fan chart.
+Technical box (RPM pp. 72–76), independently reopened after Scout: constant-Selic linearized impulse responses to permanent 10% BRL depreciation / 10% USD Brent increase imply peak four-quarter IPCA +1.0/+0.46pp, at seven-quarter relevant horizon +0.67/+0.32pp. In December's exercise, +8.9% change in the ten-business-day FX average between Copom meetings (~+0.60pp), not percentage change in rounded 5.20→5.70 anchors or September→December RPM, largely offset by -16% oil; not causal attribution of entire projection change. 90% interval for next-meeting projection revision from these two conditioning factors at 4 Dec sample: -0.77/+0.73pp with constant-rate impulse response, -0.37/+0.38pp using estimated effective pass-through; sensitivity to changing FX/oil correlation. Illustrative model assumptions, not risk-neutral pricing, not deterministic actual CPI changes. Red Team FX sensitivity test: from the 5.70 conditioning anchor to a sustained 5.25–5.40 = approximately 7.9–5.3% lower USD/BRL. Applying the constant-Selic linear response symmetrically and mechanically to the 3.6% horizon projection gives an illustrative ~3.1–3.3%, holding all else fixed; the RPM itself finds historical effective FX pass-through to projection revisions only ~53% of model-implied effect. Not a forecast, recalculated BCB scenario, threshold or guaranteed easing trigger; actual judgment, inflation expectations, oil and policy changes can offset. [P1]
+Sources [P1], [P15], [A10].
+
+15 DEC — COPOM MINUTES, 283RD — **** [NEW]
+Official minutes dated 15 Dec, meeting 8–9 Dec. All members endorse need for greater/longer policy restriction given unanchored expectations. Slowing cyclical activity and credit transmission are clear; labor still resilient. Four supply shocks: oil due to Middle East conflict, El Niño/agriculture/energy, shorter working week labor costs, domestically driven FX weakness. Weaker demand below potential growth can limit second rounds; upside asymmetry remains. Income growing faster than productivity. Fiscal/monetary harmony and expectation anchoring central. Do not assert the board committed to a specific duration or changed targeting hierarchy.
+Professional reaction 15 Dec: Felipe Salles (C6) sees neither fresh tightening requirement nor immediate easing, unchanged January and March hold; Caio Megale/Rodolfo Margato/Alexandre Maluf/Luíza Pinese (XP original) maintain June easing/end-2027 12.50%, their own weaker growth assumptions (1.6% 2026, 0.3% 2027, 1.5% 2028) imply model inflation around 3.1% Q2 2028 under their analysis, not BCB baseline. Distinct private counterfactual.
+Additional named professional reactions (15 Dec, InfoMoney): Pablo Spyer (Ancord) sees no January cut; Paula Zogbi (Nomad) highlights mid-2027 easing to 13% in Focus; Marianna Costa (Mirae) conditions cuts on expectations/FX/fiscal premia; Roberto Luis Troster (Cefeb/Fipe) expects 2–3 meetings unchanged. JPMorgan endorses wait-and-see 13.75% throughout 2027, with deeper slowdown permitting cuts or FX/fiscal stress forcing hikes. Leandro Padulla (ASA) reads omission of positive gap as relatively dovish, maintains 13.25% via two late cuts; official later gap estimate in RPM demonstrates omission did not establish negative current gap. Yihao Lin (Genial) maintains 13.75% H1 and 13.00% year-end, possible Q2 start; earlier archived 12.75% not comparable without revision evidence. Itaú's Diogo Guillen team sees no material new guidance. Paulo Gala notes underlying disinflation and higher policy assumption dampen projection change; his private decomposition not official.
+Sources [P7], [P16], [M6], [A11], [A12].
+
+9 DEC — COPOM DECISION — **** [CARRY-OVER NOW ARCHIVED]
+Seven votes hold; 13.75%. 2027 5.1% vs 4.7%, Q2 2028 3.6% vs 3.5%; assumed 5.70 USD/BRL vs 5.20 in November. Current post-Copom Q&A not contemporaneous decision input. Previous saved 10 Dec commentary: Itaú Pedro Renault neutral guidance, own horizon 3.4%, maintains 13.75%; Goldman institutional view no rapid cuts; XP and Bradesco gradual easing, not board disagreement. UBS Solange Srour sees high hurdle for either direction. [W,T]
+1 DEC — GALÍPOLO FEBRABAN — *** [CARRY-OVER]
+Demand had been above productive capacity; slower demand can reduce supply transmission. Latest official RPM resolves gap interpretation without attributing individual changes in preference. [W,M]
+
+C3. MEMBER COVERAGE AUDIT
+Previous roster sweep 7/7 through 12 Dec preserved, latest vote list corroborated by official minutes. Targeted searches 18 Dec for each name, 13–18 Dec window incl Portuguese official publication/agenda and press. Outcomes:
+Gabriel Muricca Galípolo — NEW VERIFIED 17 Dec Q&A.
+Paulo Picchetti — NEW VERIFIED 17 Dec RPM presentation and press comments; acting responsibilities.
+Nilton José Schneider David — in minutes vote list; Galípolo comments 17 Dec on his term/continuity; NO new verified own policy communication.
+Ailton de Aquino Santos — in vote list; present at 17 Dec media breakfast per reporting; NO independently attributable new policy stance.
+Gilneu Francisco Astolfi Vivan — minutes unanimity; no new verified individual policy communication found.
+Izabela Moreira Correa — minutes unanimity; no new verified individual policy communication found.
+Rodrigo Alves Teixeira — minutes unanimity; no new verified individual policy communication found.
+Vacancies in Economic Policy and Financial System Organization/Resolution remain significant governance risk from archive; no new verified nominations. Up to 6/9 seats available for appointment/reappointment by end-2027 per prior audit, not forecast of voting blocs. Current seven-person quorum unchanged in minutes. Longer-term 28 Feb term expiries (David/Aquino), appointments and PLP 65 mandate proposals remain prospective; no verified change to 3% objective or LC 179 legal hierarchy. CMN 17 Dec official notices include banking authorizations/payment and rural credit regulatory adjustments; no verified target change. Do not treat absence of indexed remarks as silence or unanimity as evidence of future voting majority.
+Official notices: [P7], [P14], [P15], https://www.bcb.gov.br/detalhenoticia/21366/nota
+https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5357&tipo=Resolu%C3%A7%C3%A3o+CMN
+https://www.bcb.gov.br/acessoinformacao/organograma
+https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm
+
+C4. FOUR DISTINCT POLICY-EXPECTATION LAYERS
+Official guidance: present appropriate already-substantially restrictive setting; duration dependent on anchoring, no next-step promise. Reference forecast uses Focus path held through August 2027, not official guidance.
+Economist expectations: 14 Dec Focus 13.00% end-2027 (75bp easing), 11.00% end-2028. In-window pre/post-decision bank distribution from W: 13.75 Itaú/BTG/Citi/JPM; 13.25 Safra/ASA; 13.00 Focus/ANBIMA/SulAmérica; 12.75 Bradesco/Genial/Bmg; 12.50 XP/Santander/Goldman/PicPay/BV. Individual vintage varies; not a current exhaustive survey, not necessarily post-decision revisions. New XP 15 Dec maintained 12.50 in June-start scenario; 15 Dec JPMorgan 13.75% throughout 2027 (confirmed post-minutes, no numeric change); latest Genial 13.00% end-2027 replaces older 12.75% as current reference without claiming established revision; ASA maintains 13.25%; Morgan Stanley reported 7 Dec 13.75% through end-2027 with risk of Q2 easing; BofA 10 Dec two late 25bp cuts = 13.25%; no newer exact rates revision found. C6 15 Dec January/March hold reiterated; saved [M] longer forecast flat.
+Market-implied: DI late indications vs previous adjustments:
+Date | Jan-28 | Jan-35 | convention
+11 Dec | 13.70% | 14.355% | Reuters late close (previous actual adjustment differs)
+14 Dec | 13.595% | 14.18% | Reuters late (vs Fri 13.688/14.343 adjustment)
+15 Dec | 13.575% | 14.13% | Reuters late
+16 Dec | 13.62% | 14.12% | Reuters late
+17 Dec | 13.555% | 14.005% | Reuters late; 16 Dec adjustments 13.627/14.131.
+17 Dec Jan-27 13.654%, Jan-29 13.525%, Jan-30 13.670% at around 17:00 UOL. Additional reported closing marks SpaceMoney: Jan-28 13.560 vs 13.627 prior adjustment (-6.7bp), Jan-29 13.525 vs 13.619 (-9.4bp), Jan-31 13.770 vs 13.876 (-10.6bp). Distinct reporting convention from Reuters late quotes; do not splice into daily series. Luis Felipe Vital (Warren) cited global risk appetite; [A13]. Jan-28/Jan-27 spread about -9.9bp using nonsynchronous adjacent indications. Prior 11 Dec Jan-27 13.652 / Jan-28 13.70 (+4.8bp); flatter then slight inversion. Approx calendar-2027 average compounded CDI ~13.55% using near-expiry Jan-27/Jan-28 diagnostic, not terminal Selic; risk premia, actual day-count, mark/settlement mismatch and convexity not reconciled. Current post-minutes/RPM meeting-dated probabilities and exact terminal expected rate NOT established. 9 Dec Seu Dinheiro reports B3 Copom options 17.7% probability of first cut in March 2027 (historic snapshot, not January probability; no basis to quantitatively infer zero January probability). [A14] No exact cut path inferred from the modest inversion; Scout illustrative 50bp easing estimate rejected as an unsupported terminal inference from an annual-average/risk-premium-containing DI. Jan-35 minus Jan-28 ~45bp vs ~65.5bp on 11 Dec indicative; premium compression and duration/global influence plausible, no pure decomposition.
+RED TEAM PRICED-VERSUS-FORECAST TEST — indicative annual forward CDI strip, 17 Dec close marks [A13]:
+Period | Approx forward CDI (% annual effective) | Illustrative Focus-consistent average Selic | Approx gap
+2027 | 13.55–13.56 | ~13.5 (hold to Aug then staged easing to 13.0) | ~5–6bp
+2028 | 13.49 | ~12.0 (linear 13.0→11.0) | ~149bp
+2029–30 | 14.02 (two-year forward) | ~10.6 (2029 linear 11.0→10.5, illustrative 2030 flat 10.5; not verified 2030 Focus median) | ~340bp
+Formula: approximate annual-effective forward f=((1+y2)^T2/(1+y1)^T1)^(1/(T2-T1))-1. Jan-28 13.560% ≈ one-year; Jan-29 13.525% ≈ two-year; Jan-31 13.770% ≈ four-year. 2027 near-expiry diagnostic above; 2028 f≈13.49%; 2029–30 f≈14.02%. These rounded year fractions are approximations, not B3 252-business-day settlement bootstrap. Focus/RPM survey endpoints are not calendar averages; interpolation is explicitly scenario arithmetic, not implied path. CDI and Selic differ; forward quotes import risk/liquidity premia, convexity and funding conventions. 
+Read-through: central discrepancy is deferred 2028+ pricing rather than whether 2027 average matches survey; a flat/higher rate expectation, higher term/risk premia or both could explain the wedge. Do not equate forwards to certainty of no cuts or conclude all premium resides in fiscal risk. An all-else-equal higher future policy path could lower BCB model inflation, but forward rates are not that counterfactual and this cannot eliminate hike tail. Invalidation: actual B3 settlements/meeting-dated options, consistent 2028+ forward compression on credible fiscal execution or lower expected inflation, not just one-day rally.
+
+Historical 10 Dec Bmg Flavio Serrano curve interpretation (retained): then implied 13.75% endpoint with intervening hikes and cuts; Bmg own 12.75 H2 cuts; do not treat as current. Pre-9 Dec options (3 Dec close ~97% implied hold, indexed B3 not directly opened) expired; not current-next-meeting data. Historical 9 Dec first-cut probability is distinct from expired Dec meeting options.
+Owner scenario: likely hold through August, conditional first cut September–Q4 2027. June conditional upside-disinflation case rather than modal. 2027 calendar-average CDI close to survey-path approximation but deferred forwards substantially higher than interpolated 2028–29 survey endpoints; distinguish expected policy from premia. Front end holds close to policy rate; longer DI rally compatible with risk appetite/growth repricing, not proof of broad expected easing.
+Sources [M4–M8], [P9], [P16], [W], [T]; historical B3 https://www.b3.com.br/pt_br/noticias/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-em-dezembro.htm
+
+C5. MATERIAL POLICY DEBATE / INVALIDATION
+- Pace versus feasibility: extended hold camp sees fiscal/FX/deanchoring block cuts; XP/Bradesco see weakening demand and lower pass-through allowing earlier easing. RPM gap estimate strengthens future disinflation mechanism but expected six-month breach and 3.6% horizon under no cuts until after August push Owner first cut later (September–Q4 conditional); June distinctly more demanding. Longer forwards imply a material 2028+ pricing wedge against the survey, not a pure rate forecast. Test 12 Jan full IPCA (BCB 0.91 vs Focus 0.70 m/m), January Copom wording, IPCA-15 services, short-term surprise, 2027 expectations subset, long horizon trajectory, sustained BRL recovery and deferred forwards. Breach letter if February result is sixth above ceiling; not a legal policy-rate constraint.
+- Four shocks not interchangeable. Fuel/food/FX relative prices can fade, labor-hour transition may change recurring labor costs. Evidence of changes in aggregate margins/productivity and inflation diffusion needed before quantifying permanent pass-through.
+- Current mandate unchanged; prospective appointments/legislative advocacy can affect market perception without actual change in law. If credibility strengthens, both nominal long DI and FX can improve even with high Selic. If credibility-driven premature easing, weaker FX and steeper curve possible.
+Next scheduled Copom 26–27 Jan 2027, no verified option probability for it; 9 Dec March first-cut snapshot is historical. Watch post-RPM B3 option quotes and next survey revisions. No separate generic rates trade recommendation.
+
+D. MARKET INTELLIGENCE
+
+D1. MARKET SNAPSHOT AS OF LAST VERIFIED BRAZIL SESSION
+Instrument | Observation | Timestamp/convention
+USD/BRL 5.6770 | 17 Dec local cash close Reuters -1.74%; +3.43% USD YTD reported
+USD/BRL 5.7503 | 11 Dec cash close; 5.7816 10 Dec; 5.6843 9 Dec; 5.5702 30 Nov (Reuters spot sale). USD/BRL -0.13% vs 9 Dec, +1.92% MTD.
+Jan FX future 5.6880 | 17 Dec 17:02 Brasília, -1.48%, not spot or exact closing settlement
+DXY 106.030 | 17 Dec 17:05 Brasília -0.49% (Reuters); 16 Dec 17:05 106.600 (+0.73%); 11 Dec 105.500, +0.50% 11–17 Dec despite falling USD/BRL. 9 Dec 105.000 agency snapshot (not identical precise time).
+Ibovespa 165,026.19 | 17 Dec cash equity close +0.87% (Money Times), vs 165,174.38 Friday 11 Dec (-0.09% since); 11 Dec week -3.0%
+DI Jan-27 13.654% | 17 Dec around 17:00 UOL indicative
+DI Jan-28 13.555% | 17 Dec late Reuters -7bp vs prior adjustment
+DI Jan-29 13.525% | 17 Dec around 17:00 UOL indicative
+DI Jan-30 13.670% | 17 Dec around 17:00 UOL indicative
+DI Jan-35 14.005% | 17 Dec late Reuters -13bp vs prior adjustment
+Brent Feb 89.66 USD/bbl | 17 Dec reported settlement +4.04% (UOL)
+US Treasury 2Y 4.692% | 15 Dec 16:31 BRT, -4bp; 10Y 4.865% at 16 Dec 09:57, +3bp; 18 Dec Asia wire references 10Y 4.983% (timings not synchronized). No verified 17 Dec close series; do not calculate precise spread vs DI.
+US stocks | Reuters 17 Dec final US closes: Dow 48,973.79 +2.21%, S&P 500 7,196.60 +3.19%, Nasdaq 24,420.18 +4.14%; Nvidia +11.9% reported. Separate US closing convention, not synchronized with local spot. Prior UOL intraday marks superseded as closes, not spliced. [R5]
+MXN | 17 Dec late 19.9135 USD/MXN, +0.32% MXN vs prior LSEG reference (Milenio/Reuters); approximate same-session BRL appreciation +1.77% inverse spot return, outperformance ~1.45pp not strictly synchronized. ZAR/CLP/COP and option skew panel still missing.
+Brazil 5Y USD CDS | Investing.com dated close history: 10 Dec 140.51, 11 Dec 144.82, 14 Dec 145.95, 15 Dec 146.98, 16 Dec 149.46, 17 Dec 146.27bp (-3.19bp day, +1.45bp since 11 Dec). 4 Dec close 140.18 vs 30 Nov 135.83 and 20 Nov 175.36. WGB 17 Dec page last updated 00:15 GMT references 149.46, which matches Investing.com 16 Dec dated mark; provider labeling/timing not independently reconciled against transaction timestamps. Values re-opened on Investing.com; approximate flat weekly spread (+1.45bp), potentially within normal quote noise; no observed bid-offer available. Daily -3.19bp is a provider-mark change, not synchronized CDS/FX event attribution. Vendor difference with 11 Dec OBM 144.50 remains; do not mix providers. [A15,A16]
+DI closing reports | 17 Dec Jan-28 13.560%, Jan-29 13.525%, Jan-31 13.770%; separately reported closing convention, not a correction of the Reuters late marks. [A13]
+Selic-Fed midpoint nominal spread 9.625pp (13.75 - 4.125), down 25bp after 9 Dec Fed hike. Not executable carry.
+Sources [M1–M10], [P3]; [W]. Exact spot series dominates small discrepancy with other providers (UOL 17 Dec 5.677/-1.72% and Money Times 5.6781/-1.72%); no mixing. Local times in Brasília, Paris = +4h in December. 
+
+D2. DAILY PRICE-ACTION TAPE — LAST FIVE COMPLETED TRADING SESSIONS
+Convention: Reuters reported USD spot selling quotation local close. Positive USD/BRL = weaker BRL. Return formula 100*(close/prior close - 1); retain wire rounding. Preceding close 10 Dec 5.7816 (Reuters). All five closes verified, no splicing PTAX or futures. Calculated cumulative USD/BRL -1.81% from 10 Dec, -1.27% week-to-date from 11 Dec. Inverse BRL gain not exactly equal magnitude. Since 30 Nov comparable Reuters cash close 5.5702, USD/BRL +1.92% MTD (BRL -1.88% in inverse terms); vs 9 Dec close 5.6843, -0.13%. DXY +0.50% 11–17 Dec, so weekly BRL resilience is not explained by weaker broad USD; no factor regression or synchronized EM peer panel. [R7]
+
+17 DEC — USD/BRL — -1.74% — ****
+Close: 5.6770; previous 5.7773. Intraday high 5.7535 at 09:01 and low 5.6679 at 15:56 BRT.
+Main market driver: broad global risk rebound / weaker dollar. Domestic RPM lower growth outlook and Galípolo fiscal comments jointly contribute to DI response; not isolated catalyst for FX.
+Commentary: AI/semiconductor equity rebound, global EM demand and weaker DXY coincide with BRL appreciation. Anthony Saglimbene (Ameriprise) links tech rebound to buying previously heavily sold stocks; Reuters mentions reports of US willingness to export more chips to China, not proof a specific trade headline caused BRL move. ECB +25bp to 2.75% and EUR firming may account for part of DXY dip (G10-heavy basket). Oil rose on supply concerns and supported Petrobras/export terms of trade, with inflation trade-off. Safra's editorial desk associates FX timing with Galípolo's renewed target commitment, explicitly not isolated causality; B3 Bora Investir reports commodity-directed capital demand, no underlying foreign-investor transaction data or quantities verified. Domestic rate rally despite stronger BRL is not straightforward yield-spread appeal. [R5,R6,R8,R10]
+Named voices: Lucas Xavier (AW Capital) attributes move principally to international risk appetite, weaker USD; Emerson Junior (Convexa) also sees broader risk-on; Xavier attributes part of rates decline to domestic growth outlook. Luis Felipe Vital (Warren) independently links asset rally to global risk appetite; Mirae Asset economist Marianna Costa highlights weaker activity amid elevated inflation (policy diagnosis, not FX attribution). Rebecca Nossig (Nomad) highlights oil equities contribution, not independent FX target. 
+Cross-asset: DXY 106.030 -0.49% late; DI Jan-28 -7bp and Jan-35 -13bp vs adjustment; Ibovespa +0.87%; Brent +4.04%; final SPX +3.19%, Nasdaq +4.14%, Dow +2.21%; US closes separate timestamp. Rates initially near flat and long DI rallied later; no event study. Brazil CDS provider dated mark 146.27, -3.19bp vs 16 Dec / +1.45bp since 11 Dec, weekly approximately flat; label lag/quote noise not resolved. BRL/MXN outperformance indicative, not timestamp matched. Treasury placed BRL34.79bn prefixados per SpaceMoney without upward curve pressure; auction buyer mix and net FX impact unknown. Debut CNY4.5bn panda bond (about USD674m equivalent) scheduled settlement 17 Dec per Treasury; realized settlement and any local conversion/inflow not independently verified. [A13,A15,A16,A17,R5,R11]
+Attribution confidence MEDIUM-HIGH for global risk direction, MEDIUM/LOW for exact local/commodity-flow or premium contribution; global direction plausible, differential and weekly level not solved.
+Sources [M2], [M7], [M8], [M9], [A13], [A15], [A16], [A17], [R5,R6,R8,R10,R11].
+
+16 DEC — USD/BRL — +0.07% — **
+Close: 5.7773; previous 5.7730. Initial 5.8027 at 09:18; low 5.7489 at 09:43; then range.
+Main driver: Fed-driven USD strength versus local resilience/thin year-end risk-taking.
+Named voices: Fernando Bergallo (FB Capital) notes BRL relatively resilient despite DXY near two-year high earlier; Marcel Lima (Valor Investimentos) views low turnover and limited appetite for fresh positions until January as reasons for consolidation.
+Cross-asset: DXY +0.73% to 106.600 late; Jan-28 DI +3bp vs adjustment at 13.62%, Jan-35 -2bp to 14.12%; US long Treasury yield higher during afternoon. BCB flow release showed weekly outflow but no clean separate FX reaction.
+Commentary: BRL did not follow magnitude of global USD appreciation, no proof of actual position re-entry. 
+Attribution confidence MEDIUM-HIGH on relative resilience/low-vol environment, LOW precise flows.
+Sources [M3], [M5].
+
+15 DEC — USD/BRL — -0.01% — ***
+Close: 5.7730; previous 5.7733. Intraday high 5.8106 (+0.65%) at 11:11, reversed to flat.
+Main driver: stronger USD earlier, seasonal FX demand, later dollar reversal; Copom minutes reiterate caution but no firm directional signal.
+Named professional: Jefferson Rugik (Correparti Corretora) identifies international USD strength and seasonal outbound remittances as morning pressures. Felipe Salles C6 on minutes sees no reason for fresh tightening or cuts now; this is policy analysis, not direct closing move attribution.
+Cross-asset: DXY 105.730 (-0.17%) by 17:06; DI Jan-28 13.575% (-3bp), Jan-35 14.13% (-6bp) versus prior adjustments; UST 2Y down 4bp to 4.692% at 16:31. Reuters links later rates relief to declining Treasury yields after US PPI.
+Commentary: intraday reversal means higher-than-usual restriction language cannot be labeled currency-positive or negative by close; market already broadly expected hold.
+Attribution confidence MEDIUM-HIGH for global/residual seasonal factors, MEDIUM-LOW exact minutes impact.
+Sources [M4], [M6].
+
+14 DEC — USD/BRL — +0.40% — ***
+Close: 5.7733 (prior 5.7503); range 5.7608–5.7898.
+Main driver: broad USD rise ahead of foreign CB meetings; no new major fiscal headline. Focus 5.50 FX/13% Selic 2027 unchanged; still expected fiscal deficit. 
+Commentary: Reuters notes global rate outlook and ECB/BoJ expected tightening. No separately verified named professional voice addressing FX close; Owner inference: pressure principally international with fiscal premium as background. Reuters anonymous DI operator found no specific domestic trigger.
+Cross-asset: DXY +0.41% to 105.920 at 17:04; DI Jan-28 13.595 (-9bp) and Jan-35 14.18 (-16bp) vs adjustments; UST yields lower later. Opposite FX/rate direction argues against domestic hawkish policy repricing.
+Attribution confidence MEDIUM for broad USD, LOW for domestic factor split.
+Sources [M10], [M11].
+
+11 DEC — USD/BRL — -0.54% — ***
+Close: 5.7503 (prior 5.7816); weekly USD +0.74% despite Friday rebound.
+Main driver: partial reversal of post-Fed global USD strength, Treasury relief and domestic fiscal passage; inflation/activity data reportedly limited price impact.
+Commentary: earlier cash dollar 5.7234 intraday low, equities finished 165,174.38 (-0.24% from prior close 165,566.43), consistent with oil/equity headwinds despite FX relief. Marcos Praça (Zero Markets Brasil, UOL 11 Dec) recognizes congressional fiscal advance but warns watered-down measures limit benefits. Owner assessment partial correction of prior risk repricing, not endorsement of final package. Scout André Galhardo relay was inaccessible in Owner audit and is not counted as independently confirmed. [A18]
+Cross-asset: DXY 105.500 -0.18% late; Jan-28 DI 13.70%, Jan-35 14.355% per prior WEEK, weekly -7/-10bp. Treasury yields lower in wire report. 
+Attribution confidence MEDIUM; fiscal approval and global factor coincide, no isolated contribution.
+Source [M1], [W] Reuters/Agência Brasil, [A18].
+
+D2a. UNIQUE HISTORICAL MARKET INTELLIGENCE (OUTSIDE FIVE-SESSION TAPE, RETAINED FOR CONTINUITY)
+10 DEC — USD/BRL +1.71% 5.7816; Fed +25bp and domestic dilution synchronized adverse catalysts, DXY +1.04% 105.680 late, Ibovespa -1.51%; US final closes SPX -2.91%, Nasdaq -3.03%, Dow -3.13% as AI financing concerns and persistent inflation/Fed repricing intensified. Reuters Jeff Schulze (Franklin Templeton Institute) linked selloff to tighter policy and concern over AI funding; US close not synchronized with BRL. [R12] DI Jan-28 13.740% vs 13.744, Jan-31 14.145 vs 14.183; UST 2Y 4.774 vs 4.811 and 10Y 4.925 vs 4.958 at reporting time. Longest maturity near unchanged. Fernando Bergallo (FB Capital) highlights domestic dilution incl parliamentary earmarks 30→10%; Luca Girardi (Nomad) doubts diminished savings stabilize debt. This shows nominal yields can fall while BRL weakens under external risk/fiscal repricing.
+7 DEC — USD/BRL 5.6941 (-0.24%), intraday 5.6363 and Jan-35 DI 14.195% (-26bp at 11:57) on anticipation of fiscal expenditure restraint; late Jan-35 ~14.47 and FX reversal of much morning gain; Ibovespa -0.83%, Brent -1.90%. Bergallo sees optimistic positioning then renewed risk premium/profit-taking; announced proposals disappointed versus embedded expectations. No mechanical causal split and proposal savings not realized.
+Sources [T], https://economia.uol.com.br/noticias/reuters/2026/12/07/dolar-a-vista-fecha-em-baixa-de-024-a-r56941-na-venda.htm
+https://economia.uol.com.br/noticias/reuters/2026/12/07/taxas-dos-dis-tem-quedas-firmes-com-noticiario-sobre-pacote-fiscal.htm
+https://economia.uol.com.br/noticias/reuters/2026/12/10/dolar-tem-alta-forte-puxada-por-pacote-fiscal-e-decisoes-do-fed-e-do-copom.amp.htm
 https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/10/sem-reacao-relevante-ao-copom-taxas-de-juros-tem-leve-queda-com-suporte-dos-treasuries.htm
-https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/
 
-FISCAL LEGISLATION
-PEC 26/2026 approved in Senate two rounds on 10 Dec; removal/weakening of measures incl parliamentary earmarks and education provisions. Chamber first-round approval late 10 Dec; overnight reporting indicates PEC approved in Chamber, but final text/second-round official record and promulgation not independently established. PL 6155/26 revenue bill passed congressional voting early 11 Dec according to UOL; presidential sanction and effective dates not established. Chamber approved bank CSLL increase to 25%, digital levy and tax on newly issued incentivized securities; final provisions require confirmation.
-https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara
-https://www.camara.leg.br/noticias/1327986-deputados-aprovam-texto-base-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-acompanhe/
-https://economia.uol.com.br/noticias/redacao/2026/12/11/camara-vota-emendas-ao-pl-de-ajuste-fiscal-e-conclui-votacao.ghtm
-https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml
+D3. RANKED RECENT MARKET DRIVERS
+**** | Global USD / Fed and risk appetite | alternating; BRL positive 17 Dec, underlying USD headwind persists | REVERSING/EPISODIC | DXY +0.73% 16 Dec then -0.49% 17 Dec but +0.50% 11–17 Dec; US risk rebound (SPX +3.19% Thursday) explains daily direction more than week's BRL resilience. Fed 4.00–4.25% and 2027 hike bias; ECB hike/EUR strength contributes to DXY composition. Medium-high daily, medium weekly attribution.
+**** | Domestic fiscal risk premium / implementation | BRL conditionally positive from passed laws, medium-term credibility gap negative | IMPROVING PROCEDURALLY, unresolved economically | EC 143, no-veto sanction, earlier QPC improvement; late 17 Dec LDO/LOA vote post-FX-close; CDS provider weekly roughly flat (+1.45bp, uncertain timing); Focus deficit, XP/MS debt rising, BCB caution. Simples counter-risk. Medium confidence, no verified premium compression decomposition.
+*** | Brazil growth/monetary path | DI supportive; FX mixed | STRENGTHENING growth-down narrative | RPM 0.7% and gap closing, DI Jan-28 weaker but not new guidance. Medium confidence.
+*** | Financial outflows / seasonal liquidity | BRL vulnerable | PERSISTENT, ambiguous magnitude | -USD1.515bn 7–11 Dec contracted FX; October election repricing and repeated liquidity provision; Santander/BofA caution against extrapolation. Medium, not observed daily positioning.
+*** | Carry/relative policy | BRL structural support, marginal compression | WEAKENING vs external rates | nominal 9.625pp remains substantial; Fed/ECB/BoJ tightening. No mechanically derived FX impact, no forward-cost data.
+** | Oil/commodity price | BRL exporter support, inflation negative | EPISODIC 17 Dec | Brent +4.04%, Petrobras contributed to equities; no net FX factor estimate. 
+Key divergence: BRL appreciated versus USD over 11–17 Dec despite DXY rising; global risk beta explains much of the 10/17 December direction but not the relative resilience. USD/BRL roughly unchanged from 9 Dec, still +1.92% from 30 Nov. DI Jan-35–Jan-28 late slope compressed to ~45bp from ~65.5bp on 11 Dec; changes could embed expectations and/or premia. CDS provider marks approximately unchanged over the week, no synchronized data to establish incremental fiscal re-rating, no basis for treating marks as proof of contrary sovereign move. Domestic credibility communication, commodity demand and supply absorption plausible complements to global and growth drivers. The late budget votes cannot explain the earlier close except via anticipation. Track synchronized CDS, EM peers, DI, foreign flow and auction buyer breakdown. No evidence that fiscal problem resolved or that early easing is priced with certainty.
 
-FRIDAY 11 DECEMBER — 09:36 Paris / 05:36 Brasilia
-Pre-local session and pre-IPCA/IBC-Br release. No current spot quote verified. Overnight fiscal news is fresh but its market reaction cannot yet be attributed. Watch inflation composition and post-vote premium.
+D4. TODAY — 18 DEC EARLY PARIS MORNING
+No new local executable USD/BRL observation independently verified; last local price 17 Dec close, not today's quote. Brazilian local cash session not represented in available observations. 
+External Asian catalyst: BoJ +25bp to 1.50% in 7–2 vote (official 18 Dec statement); Reuters notes expected move, USD/JPY ~161.05 at 04:32 GMT snapshot and Nikkei +1.2%, JGB10Y 2.69% quoted. Watch press conference guidance relative to Fed and potential carry funding/risk appetite transmission; no observed BRL reaction ascribe pre-open. ECB raised 25bp 17 Dec per Money Times report; no assumed spillover decomposition. 
+Domestic focus: late congressional LDO/LOA approval (02:36–02:37 Paris reports), adjusted surplus BRL108.5bn vs prior QPC +35bn; execution and Simples counter-risk (B3), budget-sanction path pending. No observed local reaction yet. BCB November external accounts scheduled (12:30 Paris typical), Treasury PAF 2027 briefing at 19:00 Paris (documents expected 18:30), US consumer sentiment final (Febraban calendar) later; monitor global USD/stock futures, opening BRL and DI, actual FX operations. Prior 17 Dec strong improvement vulnerable to year-end thin volumes. No fabricated intraday quote or assumption of position.
+Sources [P17], [M9], [P6], [P18], [A17], [R1–R3,R9].
 
-F. MARKET EXPECTATIONS, POSITIONING & TRADING THESIS
+E. SELL-SIDE RESEARCH & FX CONSENSUS
 
-MONETARY POLICY PRICING
-10 Dec: Flavio Serrano (Banco Bmg) reports curve implies 13.75% end-2027, but with hikes through April and subsequent cuts; same endpoint is not flat path. Bmg expects four 25bp cuts in H2 to 12.75%. Direct curve bootstrap not available. Bloomberg 10 Dec: XP chief economist Caio Megale expects easing from June, 12.50% end-2027 (supersedes earlier saved XP flat-path report); UBS Solange Srour sees neutral communication, high hurdle in both directions. Schonfeld Paulo Capeleti sees somewhat hawkish outcome, forecast 3.6% vs expected 3.5%. No fresh consensus survey.
-https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/10/sem-reacao-relevante-ao-copom-taxas-de-juros-tem-leve-queda-com-suporte-dos-treasuries.htm
-https://www.bloomberglinea.com.br/mercados/bc-sugere-selic-estavel-a-frente-com-atividade-fraca-e-ipca-alto-segundo-economistas/
+E1. INSTITUTIONAL FORECAST TRACKER
+Pair USD/BRL, higher = weaker BRL. Retain original forecast horizons, teams, vintages; "newly discovered" does not mean new publication. Data retrieval 18 Dec; where report date not given, dated attributable public report is used. A forecast quoted in media is professional reporting, not original bank note. 
+Institution / team | Public vintage | Previous target (horizon) | Latest target / original horizon | status
+Goldman Sachs / Global FX/economics, Kamakshya Trivedi, Andrew Tilton team | 23 Nov, 4 Dec fiscal discussion | saved 5.35 6m | 5.45 3m / 5.35 6m / 5.25 12m; 4 Dec 5.45 3m conditional on stronger fiscal package | RETAINED / added horizons; not post-12 Dec revision [S1,S2].
+J.P. Morgan / EM FX strategy Meera Chandan team | late Nov outlook; 7 Dec conference reporting | no verified numeric house FX target in prior Trading | no verified point target; relatively favorable BRL valuation/carry despite EM currency underweight; conference attendees majority 5.50–6.00 end-2027, ~29% 5.00–5.50 (survey, NOT house forecast) | NEW VERIFIED POLICY COMMENTARY 15 Dec: 13.75% throughout 2027, two-sided risks; same level as pre-decision survey, not a revision. FX point target still not verified [S3,S4,W,A11].
+Morgan Stanley / LatAm FX strategy, Ioana Zamfir and Sofía Palacios Ferrer | 24 Nov and 7 Dec reporting | 5.25 end-2027 | 5.25 end-2027 conditional on fiscal progress, upside USD/BRL risk >6 near term if inadequate; no revision established | PREVIOUS VERIFIED FX FORECAST RETAINED; 11 Dec fiscal primary revision by economics team, separate [S5,S3,A7].
+Citi / economic/FX analysis, analyst name not established | 17 Nov | no numeric in prior Trading | 5.50 through 2027 (not extrapolated 12m); reported CDS/USD/commodity channels stronger than marginal rate differential; 9 Dec pre-decision Selic 13.75 end-2027 | NEWLY DISCOVERED OLDER VERIFIED PROFESSIONAL REPORTING, no post-12 Dec revision; [S6,W]. October long BRL exit in Reuters report dated 27 Oct is historical, not new.
+Bank of America / David Beker, Brazil economics & LatAm strategy | 10 Dec report; 17 Dec confirmation | 5.85 end-2027 archived earlier unconfirmed vintage; verified immediately previous 5.75 end-2027 and 6.00 end-2026 | 5.60 2027 / 5.75 end-2026 (17 Dec); two late 25bp cuts => 13.25%, GDP 0.3%, IPCA 5.2% | VERIFIED REVISION newly integrated, reaffirmation 17 Dec; not a 17 Dec revision [S7,S8,A19].
+BNP Paribas Wealth Management / Gurminder Singh, Investment Strategist FX; privatebanking original | November vs December monthly editions, December text references 2 Dec spot and pre-Fed expectations, exact day not stated | 5.20 3m / 5.00 12m | 5.60 3m / 5.40 12m | VERIFIED PRIMARY MONTHLY-VINTAGE REVISION (+0.40 both, weaker BRL), day precision unresolved; not claim 13–18 Dec new publication. Wealth/private bank distinct from Global Markets [S9,S10].
+Société Générale / EM strategy, individual unidentified | 30 Nov FXStreet / 1 Dec VT relay, same underlying note | none | ~5.10 tactical pullback level; exact horizon not stated | VERIFIED ATTRIBUTABLE SPECIALIST REPORTING (AI-assisted editor-reviewed relay), not primary note; exclude calendar/rolling-maturity consensus; no named individual [A20,S11].
+Deutsche Bank / LatAm strategy, team not named in opened reporting | 4 Dec Bloomberg Línea | 5.30 end-2026 from October 26 secondary report, comparability of teams/forecast vintages not confirmed | 5.65 end-2026, 6.00 in 2027, 6.40 in 2028 as reported | NEWLY DISCOVERED OLDER VERIFIED REPORTING; bearish relative to most peers; do not assert formal 5.30→5.65 revision without confirmed team/horizon [S12].
+Itaú / economics, Diogo Guillen | 4 Dec original indexed in W and dated JB reporting; 16 Dec corroboration | 5.40 end-2026 / 5.60 end-2027 | 5.50 end-2026, 5.60 end-2027; GDP 0.5%, IPCA 6.0%, Selic 13.75% 2027 | verified older 2026 revision; 2027 FX retained; [S13,W,A21].
+XP / macro | 4 Dec W | 5.50 end-2027 | 5.50 end-2026 & end-2027 | retain (original source indexed in W); FX target distinct from 15 Dec new CB analysis.
+MUFG / Global Markets | 1 Dec monthly original in W | n/a | 5.50 end-Q1 2027, 5.20 end-Q4 2027 | retained archive verified. https://mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/
+C6 / Felipe Salles | 6 Dec Money Times, archived | 5.40 end-2026 / 5.80 end-2027 | 5.50 / 6.00 end-2027 | historical revision retained; exact originating day uncertain [W].
+BTG Pactual | 16 Dec Avenue summary | none established | 5.50 end-2027 | reported attributed summary only, original vintage not verified; supplementary comparator not independent update [S13].
+Santander / Felipe Kotinda | 17 Dec report | no established | 5.30 end-2026 / 5.40 end-2027 as reported, distinct from BofA 5.75/5.60 | newly reported professional view; verify originating house note next [S8].
+Focus | 14 Dec publication, 11 Dec reference | 5.60 2026 / 5.50 2027 | same December averages | verified survey, not bank point targets or actual day-end [P9].
+Bradesco / macro | 9 Dec [W] | no current FX forecast established | no numeric FX target; Selic 12.75 end-2027, H2 easing conditional | retained policy view; not forced into FX consensus.
+No forecasts added for missing 1m horizons. Historical BofA 5.85 retained as unreconciled archival lead, not established as immediately previous or in current range; prior Goldman 6m and MS/Itaú end-2027 maintained. SocGen tactical level is not a dated fixed-horizon point estimate. 
 
-HISTORICAL PRE-DECISION PRICING (not current)
-B3 Copom options, published 7 December for 3 December close: approximately 97% implied chance of holding at 13.75%; +25bp 0.84%, -25bp 1.9%. The B3 publication also reports 93.5% hold at 30 November close. Do not describe the 3 December observation as 7 December pricing. The direct B3 page was indexed but could not be opened; its detailed indexed text attributes these figures to B3. A reported 4 December market-implied hold probability of 88% in the saved MACRO NOTE uses an unverified source/vintage; do not combine mechanically into a single series.
-Source: https://www.b3.com.br/pt_br/noticias/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-em-dezembro.htm
+E2. RECENT SELL-SIDE RESEARCH / FORECAST REVISION TAPE
+17 DEC — BOFA / DAVID BEKER — **** [NEW PUBLICATION / REAFFIRMATION]
+View: high BRL rate differential remains sizable, compression alone unlikely to prompt large capital flight. Fiscal credibility and FX volatility are key. 5.75 end-2026 and 5.60 in 2027; same 2027 number as 10 Dec updated forecast. 
+Change: prior state had only older 5.85 end-2027. Forbes additionally confirms 6.00→5.75 2026 and 5.75→5.60 2027 post-Trabuco; older 5.85 remains unreconciled. 17 Dec confirmation, no new revision inferred. [A19] Fiscal progress can lower risk premium even amid adverse growth/inflation. 
+Source [S8].
 
-2027 Selic expectations:
-- Structural scenario: 13.75% through mid-2027, conditional H2 cuts.
-- Focus, published 7 Dec: 13.00% at year-end.
-- DI-implied, saved 4 Dec observation: approximately 13.72% end-2027.
-- Itaú, BTG, C6: 13.75% throughout 2027, as reported in saved MACRO NOTE; XP earlier flat forecast superseded by Megale's new view above.
-- Safra raised its projected average 2027 Selic by 50bp in the 7 December update (different metric; average rather than year-end rate).
-Source: https://oespecialista.safra.com.br/pib-3-trimestre-2026-premissa-selic-safra/
+17 DEC — SANTANDER / FELIPE KOTINDA — *** [NEW PUBLICATION]
+View: earlier exceptionally large remittances involved front-loading; this December not expected to replicate magnitude. Real rates still high, external tightening marginal headwind; reported 5.30 2026, 5.40 end-2027.
+Read-through: counters deterministic seasonal BRL depreciation narrative; not proof of actual daily remittance or predicted spot path realized. 
+Source [S8].
 
-FX CONSENSUS
-Institution | USD/BRL | Horizon
-Goldman Sachs | 5.35 | 6 months
-Morgan Stanley | 5.25 | End-2027
-Itaú | 5.60 | End-2027
-BofA | 5.85 | End-2027
-Focus | 5.50 | End-2027
-Bank forecasts from saved research, not a fresh consensus scan; Focus confirmed in 7 Dec publication.
+15 DEC — JPMORGAN / POLICY ECONOMICS — **** [NEWLY DISCOVERED PUBLICATION]
+13.75% Selic maintained throughout 2027, deeper-than-expected growth slowdown allows earlier cuts while further BRL depreciation with fiscal uncertainty creates hike risk. This verifies post-minutes policy view rather than implying revision to existing pre-decision forecast. No numeric house USD/BRL target retrieved. Distinguish JP relative EM valuation/carry strategy and conference survey from official house rate forecast. [A11]
 
-POSITIONING / FLOWS / VALUATION
-- High carry remains an important structural attraction.
-- Recent market tape suggests sensitivity to fiscal headlines and tactical profit-taking.
-- Sufficiently current institutional positioning, options skew, comparative carry and fair-value data not verified.
-- No evidence sufficient to establish whether long BRL is presently crowded.
-- Peer-relative BRL performance and systematic positioning remain open research topics.
+15 DEC — XP / CAIO MEGALE ET AL. — **** [NEW PUBLICATION]
+View: minutes preserve wait-and-see, weak demand may suppress inflation propagation; private growth assumptions suggest lower policy-horizon inflation than official 3.6%; expects first cut June, terminal 12.50 in 2027. 
+Change: retained from decision-day view; no forecast revision. Key counterweight to Citi/JP/Itaú flat forecasts.
+Source [P16].
+15 DEC — C6 / FELIPE SALLES — *** [NEW PUBLICATION]
+View: neither new hike nor immediate cuts; January and March 13.75 hold. Earlier archived 6.00 USD/BRL end-2027 remains a bearish comparator; no fresh numeric FX revision.
+Source [M6] and [W].
+15 DEC — LOCAL ECONOMISTS / MINUTES — *** [NEWLY DISCOVERED]
+ASA (Leandro Padulla) 13.25% end-2027, two late cuts, more dovish textual interpretation; Genial (Yihao Lin) 13.75% H1, 13.00% end-2027, possible earlier Q2 easing; Mirae (Marianna Costa) prolonged restriction dependent on reanchoring and FX/fiscal premium; Itaú team no new policy signal; Nomad/Ancord/Troster views in C2. These are economist expectations rather than option pricing. [A11]
 
-TRADING ASSESSMENT
-Strategic: Conditional constructive BRL scenario remains intact.
-Tactical: Deteriorated; fiscal dilution and global USD strength outweigh carry at margin.
-Immediate: IPCA composition, IBC-Br, and post-vote fiscal reaction are decisive. No specific position recommendation or user position recorded.
-Key debate: Is BRL's attractive carry sufficient compensation for the combined fiscal, inflation and external monetary-policy risks?
-Latest developments have not invalidated the conditional structural scenario but weaken the tactical configuration. Weak growth alone is not a clean BRL-positive or DI receiver catalyst. A credibility-driven decline in risk premium would be more constructive for BRL than easing driven by growth collapse. No user-specific BRL position has been recorded in this file.
+DECEMBER MONTHLY — BNP PARIBAS WM — **** [NEWLY DISCOVERED REVISION]
+3m 5.20→5.60; 12m 5.00→5.40 since November monthly edition; same horizon convention, weaker BRL targets yet still conditional appreciation vs recent spot. Fiscal uncertainty, inflation and slower growth; expects H2 2027 easing. Exact day not established, report predates some subsequent policy announcements based on language, not a forecast made after 17 Dec. Private banking, not bank-wide FX desk. Their described BCB intervention is their interpretation, does not establish a defended spot level.
+Sources [S9,S10].
+11 DEC — MORGAN STANLEY / THIAGO MACHADO, ANA MADEIRA; XP / TIAGO SBARDELOTTO — **** [CATCH-UP WITHIN ARCHIVE WINDOW]
+Fiscal economics: MS 2027 primary revised -0.8%→0% GDP, 2028 -0.8%→-0.1%; second fiscal package impact BRL72.4bn (0.6% GDP), separate from prior package. XP conditional gross BRL114bn potential, primary balance scenario -22.6→+51.4bn. Both emphasize persistent debt growth. MS FX strategy 5.25 end-2027 is unchanged; do not conflate distinct teams' macro forecast revisions with FX targets. See B3; [A7].
 
-G. FORWARD CATALYST MAP — NEXT FIVE TRADING DAYS
+10 DEC — BOFA / BEKER — **** [NEWLY DISCOVERED REVISION]
+2027 5.75→5.60 reported explicitly; older archived 5.85 remains unreconciled (team/horizon/source not established), do not assert interim 5.85→5.75. End-2026 6.00→5.75 verified in Forbes. [A19] GDP 0.3%, IPCA 5.2%, 50bp late-2027 easing; fiscal constraints despite Trabuco positive signaling. 
+Source [S7]; 17 Dec [S8] corroborates current target.
+7 DEC — JPMORGAN BRAZIL OPPORTUNITIES CONFERENCE — *** [NEWLY DISCOVERED OLDER]
+Investor survey most 5.50–6.00 end-2027 and ~29% 5–5.50; over 45% believe cuts possible. Conference outlook cautious; Fed constraints and domestic risk. Not house point target or market-implied distribution.
+Source [S4].
+7 DEC — MORGAN STANLEY / ZAMFIR, PALACIOS FERRER — **** [CARRY-OVER / SOURCE RECOVERED]
+BRL and CLP preferred recovery candidates; 5.25 end-2027, December outflow estimate ~USD15bn financial, downside risk to BRL >6 if no credible consolidation. Economists 13.75 through end-2027, early cuts risk. Forecast conditional on fiscal de-risking; no new revision.
+Source [S5].
+4 DEC — GOLDMAN SACHS — **** [CARRY-OVER / SOURCE RECOVERED]
+Fiscal quality more determinative than seasonal flows alone; conditional 5.45 in 3m. November rolling targets 5.45/5.35/5.25 3/6/12m. High carry, modelling suggests valuation discount (up to 27% under some prior house models, not independently replicated); no new 17 Dec target. 
+Sources [S1,S2].
+4 DEC — DEUTSCHE BANK — **** [NEWLY DISCOVERED OLDER]
+5.65 2026, 6.00 2027, 6.40 2028; fiscal and inflation expectation deterioration outweigh relative valuation and external support; forecasts gross debt 87.9% GDP 2027 vs 83.4% 2026 (house definitions/vintage). Clear minority outlook against fiscal-recovery camp.
+Source [S12].
+4 DEC — ITAÚ / DIOGO GUILLEN TEAM — *** [OLDER GAP RECOVERY]
+Dated JB professional relay of economics report: 2027 GDP 0.5%, IPCA 6.0% incorporating revised consumption weights, unchanged Selic 13.75% throughout 2027; FX 2026 5.40→5.50 and 2027 5.60 unchanged. Inflation risk symmetric (weak BRL upside, smaller CBS/fuel adjustment downside). Quoted exact prior 2027 IPCA vintage not independently reconciled; level far above latest Focus 5.32%. [A21]
 
-Date | Catalyst | Importance | Key trading question
-11 Dec | November IPCA | **** | At 05:36 BRT not released; latest saved Focus 0.36% m/m; assess services/core and FX pass-through.
-11 Dec | October IBC-Br | *** | Scheduled today per prior calendar; test contraction into Q4.
-11 Dec onward | Fiscal final text, promulgation/sanction, implementation | **** | Does reduced package deliver credible debt stabilization?
-14 Dec | Focus | *** | Further deterioration in 2027 growth/inflation?
-15 Dec (expected usual schedule; exact calendar not independently confirmed) | Copom minutes | **** | How does board weigh growth weakness, supply shocks, expectations and hike/easing thresholds?
-Next week | December monetary policy report (exact date not verified) | **** | Updated forecasts and reaction function.
+30 NOV — SOCGEN / EM STRATEGY — *** [NEWLY DISCOVERED / VERIFIED ATTRIBUTABLE TACTICAL VIEW]
+FXStreet dated specialist relay reproduces team's approximate 5.10 USD/BRL downside level after fiscal/ministerial optimism and potential renewed bullish speculative interest; caution on debt and high nominal deficit. Independent editorial review noted, AI-assisted summary; original proprietary note, named strategist, exact horizon unavailable. VT Markets relay 1 Dec and FXStreet represent one underlying view, not two forecasts. Exclude from comparable fixed-horizon consensus; no verified actual positioning change.
+Sources [A20], [S11].
 
-MAIN REPRICING SCENARIOS (conditional analytical inference)
-- Credible fiscal implementation: BRL stronger, long-end DI premium compression.
-- Hawkish Fed guidance: USD stronger, adverse EM carry environment.
-- Dovish Copom without inflation improvement: front-end DI rally, potentially weaker BRL.
-- Broad-based IPCA undershoot: eventual easing debate reopens.
-- Persistent underlying inflation: prolonged restrictive plateau, stagflation risk.
+26 NOV — GOLDMAN SACHS / GLOBAL FX TRADER — *** [OLDER GAP RECOVERY]
+From reported 24 Nov reference 5.90, house 3/6/12m targets 5.45/5.35/5.25. House 12m projected BRL appreciation 12.4%, carry 7.6%, compound total ~20.9% (3rd of 36 currencies in report). The FX direction is inverse of USD/BRL quote and total return includes carry; do not apply old return to today's 5.677 spot, treat gross model estimate as realized or use a policy-rate spread in its place. Domestic events remain decisive. Source [A22].
 
-Calendar sources:
-IBGE official release calendar: https://www.ibge.gov.br/calendario/conjunturais.html
-BCB official Copom calendar: https://www.bcb.gov.br/detalhenoticia/20739/nota/https%3A/www3.bcb.gov.br/sgspub
-BCB IBC-Br calendar: https://www.bcb.gov.br/acessoinformacao/calendariobc?tituloAgenda=%C3%8Dndice+de+Atividade+Econ%C3%B4mica+Regional+%28IBCR%29
-Federal Reserve official meeting calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-Focus and secondary calendar: https://brradar.com.br/calendario
+E3. CONSENSUS & DISPERSION
+Selected dated explicit end-2027 or calendar-2027 comparator range approximately 5.20–6.00 (MUFG 5.20, Morgan Stanley 5.25, Santander 5.40 as reported, XP/Citi 5.50, Itaú/BofA 5.60, Deutsche/C6 6.00). Citi stated throughout 2027, not strict year-end target, Deutsche report describes 2027 figure; comparison indicative and not statistical consensus. Goldman rolling 12m 5.25 and BNP WM rolling 12m 5.40 excluded from calendar-year average; SocGen now verified attributable tactical level ~5.10 excluded because no explicit comparable horizon. Focus December average 5.50 remains central survey benchmark, 3.12% lower than 5.6770 spot arithmetically, not a tradable expected return or end-date comparable.
+Agreement: carry/valuation important but fiscal policy/external USD/dollar volatility determine timing. Constructive camp (MS, GS, MUFG) sees discounted currency and potential credibility-driven mean reversion. Cautious camp (DB, C6) sees risk sufficiently persistent to keep USD high despite carry. Citi's econometric emphasis on fiscal CDS/USD/commodities vs rates is an important counterweight to simplistic interest-differential narratives.
+Evolution: BofA 5.60 stronger-BRL revision from explicit 5.75, but weak 2027 growth outlook; BNP WM revises weaker-BRL 3m/12m from Nov despite still-favorable directional view. These are opposite directional forecast changes, dated differently and different divisions; no quantified consensus dispersion time series. Prior five-bank inventory was sparse; expanded coverage does not itself mean market consensus shifted.
+Material debate: 17 Dec spot 5.677 is closer to mainstream FX forecasts, with relative resilience versus DXY over the week, not exclusively broad risk beta nor proved domestic de-risking. CDS dated marks near flat vs Friday, quote/timestamp limits. Actual fiscal execution, normalization of financial flows and credible policy communications required; persistent USD strength, labor/food inflation and weaker credibility could move spot toward DB/C6 adverse scenario. Month-to-date depreciation remains ~1.9% USD/BRL.
+Institutional rate debate: BCB extended restriction vs 0–125bp easing among bank 2027 paths. Owner modal first easing September–Q4 conditional, earlier June XP downside-growth alternative, full-year hold plausible. C4's indicative 2028–29/30 forward strip substantially above Focus-consistent interpolated rates: key disagreement between risk-premium-inclusive curve and survey endpoints, not a literal no-easing forecast. Actual gap mechanism supports eventual cuts only conditionally.
 
-OPEN RESEARCH GAPS
-- Verify 11 Dec IPCA, IBC-Br and post-vote price action after publication/local open.
-- Complete targeted macro and central-bank coverage sweep from the last saved windows, accounting for the latest MACRO NOTE.
-- Direct DI curve and meeting-option pricing still needed; latest reported curve observation 10 Dec.
-- Complete synchronized peer relative performance (MXN/ZAR and other EM); indicative MXN comparison now available.
-- Additional named market voices, current positioning/flows, options signals, carry and valuation.
-- Verify fiscal final text, legal promulgation/sanction and effective dates; overnight reporting only for final congressional stages.
+E4. POSITIONING, FLOWS, CARRY & VALUATION
+16 DEC — CONTRACTED FX FLOWS (BCB THROUGH 11 DEC) — ***
+Reuters 16 Dec: net positive USD208m in December through 11 Dec; week 7–11 Dec net negative USD1.515bn. Prior completed November net -USD3.698bn; financial -8.221bn, commercial +4.523bn by difference; YTD to 4 Dec net +26.747bn, trade +61.408bn/financial -34.661bn. These are contracted FX flows, not entire balance of payments, CFTC, actual fund portfolio transactions or pure flight. Weekly outflow after positive early December; do not extrapolate year-end total or infer realized flows on 15–17 sessions. 
+Source Reuters [M3], [W] https://www.infomoney.com.br/mercados/brasil-tem-fluxo-cambial-negativo-de-us3698-bilhoes-em-novembro-diz-bc/
+8 DEC — USD LIQUIDITY — *** [ARCHIVE]
+BCB full aggregate USD2bn sold in two temporary sale-repurchase lines; 10 Dec settlement, repurchases 2 Feb/4 Oct 2027. Estimated outstanding conditional USD11.5bn includes unsettled lines, not verified stock. Earlier 19 Nov outright USD1bn spot auction is distinct. Rollover of traditional swaps scheduled 4 Jan for 1 Feb maturity, not new outright sale or FX target. Scout searched new announcements 13–17 Dec without verifying a later sale/line auction; no proof of absence. Latest cumulative outstanding/liquidity operations since 12 Dec not reconciled; conditional USD11.5bn estimate not settled stock. No new intervention asserted.
+Source Reuters https://economia.uol.com.br/noticias/reuters/2026/12/08/bc-vende-total-de-us2-bilhoes-em-dois-leiloes-de-linha.htm and [W].
+Positioning: no current independent CFTC/actual custodian/option skew or fund allocations verified. MS's USD15bn estimated December financial outflow is a forecast, not observed. Rugik seasonal remittances and Lima low volumes are professional observations, not transaction counts. Goldman 4 Dec disputes seasonality as deterministic; Santander 17 Dec notes previous unusual front-loading. 
+Gross nominal rate gap: 9.625pp (Selic 13.75, Fed midpoint 4.125), vs 9.875 pre-hike. If Focus 2027 13.00 and Fed midpoint 4.625 under illustrative two 25bp hikes, end-2027 differential 8.375pp (scenario, not priced forwards). Not equivalent to carry in a forward or after margin/hedging/transaction costs.
+Valuation: Goldman/MS November models suggest significant discount; GS 26 Nov return decomposition (12.4% projected spot BRL gain, 7.6% model carry, 20.9% combined from 5.90 reference) is historical institutional expectation, not executable return or fair value. Deutsche agrees valuation is relatively cheap but expects further depreciation. No refreshed quantitative fair-value model; no precise realized real-rate/carry comparison without synchronized expected inflation and financing basis. 
+Debate: volatility/FX depreciation can offset interest income. Risk appetite, growth repricing, local credibility communication and commodity demand plausibly contributed on 17 Dec; CDS week roughly unchanged, not proof of a sustained fiscal-compression narrative. DXY weekly rose despite BRL gains. DI forward strip (C4) shows material 2028+ wedge over smooth survey assumptions; expected-rate vs premia decomposition unresolved. No inference of tradable carry from that strip. Commodity-directed capital demand reported by B3 editorial [R8], not independently verified foreign-investor net flow. Panda bond scheduled settlement not actual FX conversion [R11].
 
-PILOT MAINTENANCE RULES
-- Saved research is the starting point, never the endpoint.
-- One rolling file per currency; do not reproduce the permanent archives.
-- Track actual coverage dates independently for each stream, even if stored in the same WEEK file.
-- Maintain multi-horizon state: slow macro scenario; rolling 4–6 week impulse; recent 3–5 trading days; yesterday/today; forward catalysts.
-- Label uncovered material research [CATCH-UP], integrate into its appropriate horizon; remove redundant detail once adequately covered in permanent files. Preserve market intelligence and trading debates that permanent files do not cover.
-- Timestamp and source market observations; distinguish verified evidence, professional commentary and analytical inference. Do not treat stale observations as current.
-- Integrate validated external Scout contributions into the relevant section, with attribution.
-- Keep the framework provisional and refine through actual trading discussions.
+E5. EIGHT-BANK RESEARCH COVERAGE / PROVISIONAL LEADS
+18 Dec targeted name + Brasil/BRL/USD/BRL + December/2027 + forecast/câmbio/Copom searches, original portals and professional relays where surfaced; each bank searched individually, latest search date 18 Dec. Scope priority 11–18 Dec, extension to November/early Dec for old forecasts. Results:
+1 Goldman — PREVIOUS VERIFIED FORECAST RETAINED; restored full horizons and dated fiscal view; no post-11 Dec newer verified target.
+2 JPMorgan — NEW VERIFIED POLICY VIEW (15 Dec publication newly discovered); 13.75% all 2027 and asymmetric conditional risks in either direction; no numeric FX house forecast (conference survey distinct).
+3 Morgan Stanley — PREVIOUS VERIFIED FX FORECAST RETAINED; newly discovered VERIFIED 11 Dec fiscal economics revision; no new FX target.
+4 Citi — NEWLY DISCOVERED OLDER VERIFIED FORECAST/POLICY VIEW; 17 Nov 5.50 throughout 2027, no new current-window report.
+5 BofA — NEW VERIFIED FORECAST REVISION (10 Dec newly integrated) / NEW VERIFIED COMMENTARY 17 Dec; current target 5.60 reaffirmed; older 5.85 unreconciled; verified immediate 5.75 and 2026 6.00 previous values.
+6 BNP Paribas — VERIFIED PRIMARY MONTHLY FORECAST REVISION, December vs November private banking; day-level publication date unavailable, not fresh-day revision; global FX desk still unresolved.
+7 Société Générale — VERIFIED ATTRIBUTABLE TACTICAL COMMENTARY; 30 Nov FXStreet and 1 Dec VT Markets same note ~5.10; no explicit horizon or strategist; original note inaccessible.
+8 Deutsche Bank — NEWLY DISCOVERED OLDER VERIFIED FORECAST, December 4 Bloomberg Línea; bearish counterweight; no newer report found.
+Coverage: initial refresh 8/8 individually searched 18 Dec; Scout subsequent incremental sweep with Owner targeted validation (not a second full eight-bank search). Six institutions have verified fixed/calendar-horizon or duration-specific numeric FX forecasts (GS, MS, Citi, BofA, BNP WM, DB); SocGen seventh numeric tactical level, explicitly no horizon; JPM verified qualitative FX/policy view, point-target gap. New policy commentary JPM 15 Dec, MS fiscal revision dated 11 Dec, older discoveries GS return decomposition, SocGen tactical, BofA prior revision history; Citi/DB retained. BofA fresh reaffirmation 17 Dec, BNP primary edition change unknown precise day. No claim all 8 issued fresh research. Institutional original proprietary PDFs mostly inaccessible; BNP primary successfully reviewed; specialist/editor-reviewed or professional reporting qualified. Maintain exact source/vintage for later revalidation; unresolved leads in G.
+
+F. FORWARD CATALYST MAP
+
+Next five domestic listed trading sessions: 18, 21, 22, 23, 28 December (including today if not yet opened); if counting strictly after today's close, 29 December is fifth. 24/25 Dec B3 no sessions, 31 Dec/1 Jan also closed. Some OTC/settlement activity differs; no claim every offshore FX market closed. Paris winter time = Brasília +4h, US ET +6h; BCB web calendar displays some times localized/variant, use known official dates and clearly identify time uncertainty.
+
+18 DEC — BRAZIL OPEN / FISCAL FOLLOW-THROUGH — ****
+Congress approved the 2027 LDO and LOA after 17 Dec local close, before cutoff. No pre-open BRL reaction verified; prior QPC +BRL35bn adjusted vs official LOA +108.5bn, actual raw balance comparison -28bn vs +43.8bn. Focus: sanction/vetoes, credible implementation and PAF; assess BRL/DI/sovereign quotes jointly, not presumed positive even with headline surplus. Simples PLP 108/2021 still material pending legislative risk, schedule unconfirmed, costs and offsets not resolved. [R1–R3,R9]
+
+18 DEC — 12:30 Paris (08:30 BRT, calendar secondary/typical; BCB event time may display 11:30 in UTC) — EXTERNAL SECTOR NOV — ****
+Consensus current account -USD4.3bn; prior -USD4.0bn (rounded Febraban/Bloomberg calendar); October actual -USD3.966bn vs Reuters -USD3.1bn consensus; FDI USD9.086bn vs USD8.0bn expected; 12m current-account deficit 2.34% GDP (Reuters 26 Nov re-opened; precise USD60.6bn rolling level not independently confirmed). [A23] No pre-release November result assumed. FDI separate, no verified consensus. Focus: financing quality vs adverse contracted financial FX; larger deficit/weak FDI can pressure BRL especially if USD stronger. Pending at this pre-local observation cutoff; verify official result.
+18 DEC — 18:30 Paris documents / 19:00 Paris briefing (14:30/15:00 BRT) — TREASURY 2027 ANNUAL FUNDING PLAN (PAF) — ****
+Official Ministry notice 16 Dec [A17]. No numeric consensus; market focus on issuance composition, duration, funding needs, debt trajectory and cash buffer following fiscal package. Larger gross funding or reduced duration capacity could pressure long DI/debt premia; credible debt management may cushion sovereign risk but not resolve structural primary imbalance. No actual PAF figures at cutoff.
+
+18 DEC — US CONSUMER SENTIMENT FINAL — ** 
+Febraban Bloomberg consensus 55.7 vs prior 51.5 (calendar vintage), time not independently verified; US resilience vs price expectations may affect USD.
+18 DEC — BoJ decision already delivered — *** 
+1.50%, widely expected. Track press briefing, JPY and risk conditions. No local reaction yet established.
+21 DEC — ~12:25–12:30 Paris — FOCUS — ****
+Prior 2027 IPCA 5.32%, GDP 0.70%, Selic 13.00% and FX 5.50 Dec average; assess if RPM and fiscal sanction change aggregate/short sample; no numeric consensus applicable. Dates official, time XP 08:25 BRT or BCB calendar 11:30 UTC.
+22 DEC — 12:00 Paris — FGV CONSUMER CONFIDENCE — ***
+December after weak credit and wages; prior and consensus not verified. Broad confidence weakness corroborates demand slowdown, but not hard expenditure. Source FGV calendar.
+23 DEC — 13:00 Paris (09:00 BRT typical calendar) — DECEMBER IPCA-15 / IPCA-E — ****
+Prior IPCA-15 +0.22% November m/m. No verified current poll; withdraw previous provisional +0.28% as unusable. Full-month December IPCA Focus 0.70% vs RPM 0.91% is NOT a directly comparable IPCA-15 forecast (different window/weights); Red Team rough 0.5–0.6% interpolation also not adopted as consensus. Directional risk of acceleration, especially food, services, holiday discount reversal and diffusion. Broad nonfood/core acceleration challenges earlier easing; softer underlying even with food pressure helps separate first-round effect. Official IBGE date confirmed [P19,P9,P1].
+23 DEC — 14:30 Paris (08:30 ET) — US Q3 GDP THIRD ESTIMATE / NOV PCE — ****
+BEA official schedule confirmed. Consensus not independently verified; focus on core inflation, demand and Fed repricing. Strong upside USD and risk appetite cross-effects on BRL cannot presume single sign.
+23 DEC — 12:00 Paris — FGV INCC-M / CONSTRUCTION CONFIDENCE, IPC-S THIRD WINDOW — **
+Price/labor cost and construction credit constraints; prior/consensus not verified. 
+24–25 DEC — B3 HOLIDAY CLOSURE — ***
+Year-end liquidity and offshore/domestic session mismatch. 24 Dec limited specified OTC/settlement operations; no listed session. 25 no B3 trading. No automatic position inference.
+28 DEC — ~12:25/12:30 Paris — FOCUS / BCB CREDIT STATS (NOV) — ****
+Credit flow, defaults, bank rates and consumption transmission; compare with restrictive October borrowers, no verified consensus. Official BCB date. FGV industrial confidence also 12:00 Paris.
+29 DEC — 13:00 Paris typical — PNAD CONTÍNUA (November moving quarter) — ****
+Prior unemployment 5.1%; no verified consensus. Employment/wages/productivity-sensitive income are more relevant than unemployment alone. FGV IGP-M/services/commerce confidence also 12:00.
+30 DEC — ~12:30 Paris — NOV BCB FISCAL STATISTICS — ****
+Monitor primary and nominal balance/debt before new adjustment takes effect; no consensus established. Fed minutes prospective 30 Dec per secondary calendar, exact confirmation pending.
+JANUARY — WAGE FLOOR / TAX TRANSITION — ****
+1 Jan BRL1,743 rule-based minimum wage estimate vs LOA BRL1,741 assumption, final presidential decree outstanding; consumption tax transition; specific fuel CBS scheduled 8 Jan per archived legal guidance; Warren incorporates 0.27pp direct tax-reform impact, XP separate services VAT estimate (B3); no verified realized net effect. 12 Jan full December IPCA official IBGE date: Focus 0.70% vs RPM 0.91% m/m; explicit 21bp forecast gap, composition and expectations key for first-cut window. 26–27 Jan next Copom and FOMC (official calendars [R13]); foreign tightening/pricing relevant to BRL, no verified Jan Fed odds. 28 Feb two director terms expire; appointments timing uncertain. 4 Mar provisional betting MP deliberation deadline; MARCH 2027 — February IPCA release (exact date/time to confirm): conditional six-month formal breach and subsequent open letter to Finance Minister plus RPM accountability note if Dec–Feb stay above 4.5%, RPM central path implies this; not a legal prohibition on policy easing. Monitor fiscal blocks and first bimonthly revenue/expenditure assessment in March, exact dates to confirm. [R4,R1,R2] No predetermined policy outcome or appointment preference.
+Sources: [P18], [P19], [P20], [P21], [P22], [A17], [A23] and [W].
+
+G. RESEARCH GAPS & METHODOLOGY FEEDBACK
+
+1. Priority next: 18 Dec BCB November external sector/FDI and official 2027 PAF release/briefing, opening BRL and DI with timestamp; update today separately, never replace one completed session. 21 Dec Focus and 23 Dec IPCA-15.
+2. Policy: 17 Dec RPM fan chart, QPC fiscal table and FX/oil technical box validated from original PDF. Q&A lower-rate remark verified by Money Times but not a mechanical current-inflation cutoff; full original transcript and remaining models/alternative labor scenario material not exhaustively audited. 7/7 previous roster preserved, no independently verified new nominations; track legal status and terms. 9 Dec 17.7% March first-cut B3 options vintage confirmed, January zero inference rejected, post-15/17 Dec meeting probability and exact settlement curve bootstrap still missing; indicative later forwards added C4, no unsupported 50bp endpoint inference. Breach accountability rule independently verified, actual Dec–Feb prints pending. 
+3. Markets: full five-session cash FX prices complete; 11 Dec Marcos Praça recovered, 14 Dec independent named FX voice gap remains. CDS mismatch adjudicated: use Investing.com dated closes (11 Dec 144.82, 16 Dec 149.46, 17 Dec 146.27); WGB 17 Dec 00:15 GMT page references a mark matching Investing.com 16 Dec, but label/timing alignment vs underlying dealer quotes remains uncertain. Scout 140.51→149.46 is +6.37% (+8.95bp), not +4.1%; those marks map to 10 and 16 Dec in dated table; 146.27 versus 140.51 equals +4.10% but not the 11–17 completed-session return. Correct comparable 11–17 close +1.45bp (+1.00%); 17 Dec -3.19bp. CDS weekly broadly flat within plausible quote noise (actual bid/offer not available); daily reported mark change not robust evidence of synchronized relief. Red Team inability to open December series independently resolved by Owner re-opening dated Investing.com table, but provider/label timing not synchronized and underlying transaction times unknown. Reuters final US close and 30 Nov/9 Dec spot comparators verified; DXY daily/weekly narrative corrected. Need B3 settlement/option curves, UST, CLP/COP/ZAR peer panel, implied volatility/skew, CFTC/custodian flows; no inferred positions promoted to fact.
+4. Macro audit: recovered FGV labor survey (perceptions actually modestly improved, quality caution), ICOMEX import/export composition primary source, QPC in original RPM, October official revenue. November revenue and exact next release date unresolved; 16 Dec regional activity granular evidence remains missing. Final wage decree pending; Daycoval 2028 GDP effect corrected from Scout -0.4pp to -0.6pp, XP baseline increment distinct from full risk; GO 4.47% below 4.5%, Warren -0.22pp El Niño is house not consensus. Official final fiscal law published 16 Dec, rectified 17 Dec, no veto; late LDO/LOA votes recovered and fiscal comparison improved; presidential sanction/vetoes, Simples, actual budget execution and structural spending remain gaps. Additional reported government headline package amount and unverified provisions not needed to establish actual fiscal saving. 
+5. Institutions: SocGen tactical 5.10 upgraded to attributable specialist relay but not fixed-horizon forecast; original desk note, strategist missing. JPM post-minutes policy confirmed, numeric USD/BRL target still missing. BNP WM edition original validated but exact date and separate Global Markets forecast unknown. BofA immediate prior values verified; older 5.85 remains unresolved and not assigned to a fabricated revision. GS/MS/Citi/DB no newer verified FX target from incremental sweep. Proprietary research coverage declines with paywalls. No fabricated targets/means. Supplementary Scout leads not promoted where date/source insufficient (e.g., 11 Dec Galhardo article inaccessible; older 16 Nov curve pricing and further sectoral 6x1 employment estimates not independently validated; no need to change scenario). 
+6. Scout adjudication: accepted material dated evidence with primary/verifiable professional corroboration (official RPM/QPC, press Q&A, law, B3 historical options, DI quotes, Treasury calendar, ICOMEX, federal revenue, labor survey, JP/MS/BofA/GS/SocGen and local economists). Qualified/adjusted as above: CDS dating/arithmetic, reaction function, survey probabilities vs respondent shares, partial peer comparison, Daycoval model and El Niño attribution, forecast horizon and source-quality limitations. Deferred or retained as leads when original/full reporting inaccessible (no new BCB intervention claim, unresolved positioning/flow series, exact November tax date, precise rolling-dollar October BoP deficit level (monthly figures and 2.34% ratio verified) and specific unverified older comments). Original market tape/prices and structural scenario preserved; higher inflation tail increases confidence in extended hold risks, no new structural regime. Red Team adjudicated below; accepted material timing/attribution improvements, not a structural reset.
+7. No generic strategic/tactical recommendation section; debate integrated where evidence resides. No user position presumed; conditional scenarios are analytical, not position instructions. I'm not a financial advisor.
+8. Publication status: automation delivery override. GitHub READ succeeded in earlier draft (SHAs in A); no create/update/commit/write or post-write verification attempted for Scout or Red Team integration; automation is sole publisher. Full UTF-8 note supplied to automation. Preserve marker validation.
+
+G1. INDEPENDENT RED TEAM ADJUDICATION (CLAUDE, 18 DEC ~08:30 PARIS; OWNER FINAL)
+RT-01 HIGH — ACCEPTED: late congressional LDO/LOA approval independently corroborated by dated UOL final accounts plus official committee reporting. Budget targets distinguished from raw result and previous survey; projection gap ~BRL73.5bn adjusted, not a quantitative traded risk discount. Approved appropriations do not mean 1.8% cap already implemented. REJECTED unsupported certainty of completely unpriced event; anticipation possible. UNRESOLVED sanction/vetoes, actual implementation and buyer/funding response. Updated A/B/D/F/FLASH.
+RT-02 HIGH — ACCEPTED: official continuous target rule, Sep–Nov observed above-ceiling readings, official Dec–Feb forecast implies formal breach on February data in March; conditional forecast outcome, not current breach. Owner modal first cut shifted from broad June–H2 to Sep–Q4 with probable hold through August; June weaker-growth alternative; full-year hold plausible. REJECTED mechanical requirement observed IPCA be 3% or in band before cuts; no legal rate prohibition. FX 5.25–5.40 illustration admitted only as linearized constant-Selic sensitivity, not BCB rerun/target; actual effective pass-through may be lower. UNRESOLVED future inflation, FX and expectations; official model and Focus independently reopened. Updated A/B/C/F/FLASH.
+RT-03 HIGH — ACCEPTED: 17 Dec SpaceMoney marks imply approximate 2028 forward CDI 13.49% and 2029–30 14.02%, large wedge over a smooth survey endpoint interpolation. REJECTED literal 'market prices no easing cycle' or conclusion deferred gap entirely credibility premium; risk/term/liquidity/convexity and CDI–Selic basis not disentangled, 2030 assumption illustrative. Higher policy path could lower inflation all else equal, but no counterfactual forecast and no basis to dismiss hike risk. UNRESOLVED exact B3 settlement/meeting-dated bootstrap. Updated C/E/FLASH.
+RT-04 HIGH — ACCEPTED: 11–17 Dec DXY +0.50% despite USD/BRL -1.27%, daily risk-on not whole-week dollar weakness; Reuters cash 30 Nov 5.5702 implies +1.92% month-to-date, 9 Dec 5.6843 implies -0.13% since. Verified final US closes (+3.19% SPX on 17 Dec; -2.91% on 10 Dec); ECB hike, chip rebound, Safra timing discussion, B3 commodity-oriented demand report, existing verified domestic auction. Panda bond official settlement scheduled 17 Dec, realized local conversion unverified. Daily attribution reduced to MEDIUM-HIGH with uncertain local contribution. REJECTED precise causal residual absent beta estimation/synchronized peers; no proof specific China trade-deal headline or buyer flows moved BRL. UNRESOLVED synchronized peer/flow/auction panel. Updated B/D/E/FLASH.
+RT-05 MEDIUM — ACCEPTED: XP vs Morgan Stanley composition classification differs; Simples risk added. Qualified Durigan up to BRL100bn annual all-government full implementation without offsets vs rapporteur ~BRL20bn; not 2027 federal cost. REJECTED treating estimate as realized or immediate erosion of equal amount from fiscal package. UNRESOLVED actual bill passage, timing, offsets and cost. Updated B/F/FLASH.
+RT-06 MEDIUM — ACCEPTED: remove unverified +0.28% IPCA-15 indicative calendar figure. REJECTED replacing with rough 0.5–0.6% as consensus; different collection window, composition and weights. Official Focus full December 0.70% vs RPM 0.91% confirmed; January print a decisive near-term check. UNRESOLVED genuine IPCA-15 professional consensus. Updated B/C/F.
+RT-07 MEDIUM — ACCEPTED: weekly CDS mark move small and not evidence of material change; labeling/bid-offer/synchronization cannot be established. Owner independently reopened Investing.com dated December table, retains 144.82/149.46/146.27 observations and +1.45bp comparison. REJECTED removing verified series merely because Red Team could not retrieve it; neither systemic de-risking nor contrary direction proved. UNRESOLVED source timing and quote quality. Updated D/E/G/FLASH.
+Minor findings: ACCEPTED explicit distinction 5.15 Sep RPM→5.70 Dec RPM, 5.20 Nov Copom→5.70 Dec, and 8.9% actual ten-business-day-average change used in model exercise; official Jan 26–27 FOMC date added; LOA BRL1,741 wage assumption reconciled with provisional BRL1,743, decree awaited. No new local session or post-cutoff release imputed. 
+Owner synthesis: core stagflationary constraint, extended hold and relief without confirmed credibility reset survive. Conditional breach and later easing onset now emphasized; deferred forward wedge, domestic resilience relative to broad dollar, budget execution and Simples risk are explicit tests. Prior validated macro releases, actual five-session tape, bank targets and Scout evidence preserved except superseded/qualified items. Additional evidence retrieval was targeted, not a repeat full refresh; latest observation cutoff unchanged.
+
+SOURCE INDEX — INCREMENTAL EVIDENCE AND AUDIT
+Note: underlying web sources are dated professional reporting/primary releases; no long verbatim extracts. [W], [M], [T] refer to repository files/version in A; citations inside archived notes remain historical.
+
+[P1] Banco Central do Brasil, RPM December 2026, official PDF, pp. 6–7, 62–67 and selected projections: https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf
+[P2] Reuters, 17 Dec, growth/inflation forecast and near-term peak: https://www.reuters.com/world/americas/brazil-central-bank-lifts-inflation-forecasts-halves-2027-growth-outlook-2026-12-17/
+[P3] Reuters, 17 Dec, Galípolo and Picchetti, fiscal and policy: https://www.reuters.com/world/americas/brazils-galipolo-welcomes-fiscal-package-warns-structural-challenges-2026-12-17/
+[P4] FGV, IPC-S 16 Dec: https://portalibre.fgv.br/noticias/inflacao-pelo-ipc-s-subiu-076-na-segunda-quadrissemana-de-dezembro-de-2026
+[P5] FGV, IGP-10 15 Dec: https://portal.fgv.br/noticias/igp-10-dezembro-2026
+[P6] Febraban, 14–18 Dec calendar (Bloomberg survey): https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/ISEB_14dez26.pdf
+[P7] BCB official minutes, 283rd, published 15 Dec, indexed text: https://www.bcb.gov.br/publicacoes/atascopom
+[P8] FGV Monitor, 14 Dec: https://portalibre.fgv.br/noticias/economia-cresce-01-em-outubro-em-comparacao-ao-mes-anterior
+[P9] BCB Focus 11 Dec reference (14 Dec publication): https://www.bcb.gov.br/content/focus/focus/R20261211.pdf
+[P10] XP Focus 14 Dec (original indexed report, open JS failure): https://conteudos.xpi.com.br/economia/boletim-focus-projecoes-para-o-pib-de-2027-seguem-em-queda-14-12-2026/
+[P11] Senate 11 Dec passage: https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao
+[P12] Agência Brasil EC 143, 11 Dec: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal
+[P13] Senate legislation record for PL 6155, sanction 15 Dec: https://www25.senado.leg.br/web/atividade/materias/-/materia/176914
+[P14] Folha, 17 Dec, directors/terms: https://www1.folha.uol.com.br/mercado/2026/12/galipolo-diz-que-firetores-de-fiscalizacao-e-politica-monetaria-ficam-ate-decisao-de-lula-sobre-nomes-do-bc.shtml
+[P15] BCB press conference announcement and presentation: https://www.bcb.gov.br//detalhenoticia/21353/nota
+https://www.bcb.gov.br/conteudo/home-ptbr/TextosApresentacoes/RPM%20_4T2026_17_12_26.pdf
+[P16] XP minutes analysis, 15 Dec: https://conteudos.xpi.com.br/economia/ata-do-copom-crescimento-mais-fraco-e-inflacao-persistentemente-alta-exigem-serenidade-e-cautela/
+[P17] BoJ official decision, 18 Dec: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
+Reuters Asia reaction: https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/
+[P18] BCB official statistical release calendar: https://www.bcb.gov.br/estatisticas/notas_calendario
+[P19] IBGE official next releases: https://www.ibge.gov.br/calendario-divulgacoes-novo.html
+[P20] FGV official calendar: https://portalibre.fgv.br/calendario-de-divulgacao
+[P21] B3 Christmas/New Year operations: https://b3.com.br/pt_br/noticias/confira-o-funcionamento-da-b3-nos-feriados-de-natal-e-ano-novo.htm
+[P22] BEA official calendar: https://www.bea.gov/news/schedule
+[P23] FGV ICOMEX official November tables dated 16 Dec: https://portalibre.fgv.br/system/files/divulgacao/noticias/mat-complementar/2026-12/ICOMEX_FGV_Press%20release_Dezembro2026.pdf
+[M1] Reuters, 11 Dec close: https://www.portaldoholanda.com.br/mundo/dolar-a-vista-fecha-em-baixa-de-054-a-r57503-na-venda-1
+Reuters 11 Dec open/realized IPCA IBC-Br: https://economia.uol.com.br/noticias/reuters/2026/12/11/dolar-inicia-sessao-em-queda-ante-o-real-em-sintonia-com-o-exterior.htm
+Reuters 10 Dec preceding close: https://economia.uol.com.br/noticias/reuters/2026/12/10/dolar-tem-alta-forte-puxada-por-pacote-fiscal-e-decisoes-do-fed-e-do-copom.amp.htm
+[M2] Reuters, 17 Dec USD/BRL: https://economia.uol.com.br/noticias/reuters/2026/12/17/dolar-a-vista-fecha-em-queda-de-174-a-r56770-na-venda.htm
+[M3] Reuters, 16 Dec USD/BRL and flow: https://economia.uol.com.br/noticias/reuters/2026/12/16/dolar-a-vista-fecha-em-alta-de-007-a-r57773-na-venda.amp.htm
+[M4] Reuters, 15 Dec USD/BRL: https://economia.uol.com.br/noticias/reuters/2026/12/15/dolar-a-vista-fecha-com-variacao-negativa-de-001-a-r57730-na-venda.htm
+[M5] Reuters, 16 Dec DI: https://economia.uol.com.br/noticias/reuters/2026/12/16/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario.htm
+[M6] Reuters, 15 Dec DI: https://economia.uol.com.br/noticias/reuters/2026/12/15/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries.htm
+[M7] Reuters, 17 Dec DI closing: https://br.investing.com/news/economy-news/taxas-dos-dis-caem-em-meio-a-mudancas-nas-projecoes-do-bc-e-comentarios-de-galipolo-2156940
+[M8] UOL, 17 Dec cross-assets and named voices: https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/17/fechamento-dolar-bolsa-ibovespa-17-dezembro-2026.ghtm
+[M9] Money Times 17 Dec final equity close/ECB and daily market: https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/
+[M10] Reuters, 14 Dec USD/BRL: https://economia.uol.com.br/noticias/reuters/2026/12/14/dolar-a-vista-fecha-em-alta-de-040-a-r57733-na-venda.htm
+[M11] Reuters, 14 Dec DI: https://economia.uol.com.br/noticias/reuters/2026/12/14/taxas-dos-dis-caem-em-dia-de-agenda-esvaziada-e-recuo-dos-rendimentos-dos-treasuries.amp.htm
+[S1] InfoMoney Goldman 4 Dec fiscal and 3m target: https://www.infomoney.com.br/mercados/dolar-ajuste-fiscal-crivel-no-brasil-pode-fazer-moeda-cair-a-r-545-aponta-goldman-sachs/
+[S2] IstoÉ Dinheiro 23 Nov Goldman horizons: https://istoedinheiro.com.br/goldman-sachs-real-projecao-dolar-2027
+[S3] InfoMoney late-Nov JPM/MS/GS outlook: https://www.infomoney.com.br/mercados/dolar-cambio-real-segue-pressionado-por-fiscal-mas-bancoes-veem-espaco-para-alta-em-2027-entenda/
+[S4] InfoMoney 7 Dec JPMorgan conference: https://www.infomoney.com.br/mercados/jpmorgan-ve-trabuco-reduzindo-riscos-mas-alerta-para-2027-dificil-para-brasil/
+[S5] Bloomberg Línea 7 Dec Morgan Stanley: https://www.bloomberglinea.com/mercados/dolar-en-america-latina-las-monedas-que-morgan-stanley-ve-con-mayor-potencial-de-alza-en-2027/
+[S6] Investing.com 17 Nov Citi: https://www.investing.com/news/forex-news/citi-forecasts-brazilian-real-to-weaken-to-550-per-dollar-in-2027-93CH-5032448
+[S7] Folha 10 Dec BofA: https://www1.folha.uol.com.br/mercado/2026/12/2027-e-um-ano-perdido-para-o-brasil-com-baixo-crescimento-e-alta-inflacao-diz-bofa.shtml
+[S8] Seu Dinheiro 17 Dec BofA/Santander: https://www.seudinheiro.com/2026/bolsa-dolar/dolar-remessas-de-lucros-perdem-forca-mas-outros-fatores-ainda-podem-pressionar-o-cambio-no-fim-do-ano-lils/
+[S9] BNP Paribas WM December original: https://privatebanking.bnpparibas.com/en/insights/market-strategy/currencies-focus-december-2026.html
+[S10] BNP Paribas WM November original: https://professionalbanking-wealthmanagement.bnpparibas.com/en/insights/market-strategy/currencies-focus-november-2026.html
+[S11] SocGen VT Markets 1 Dec supporting specialist relay, same underlying note as [A20]: https://www.vtmarkets.com/en-asia/live-updates/societe-generale-sees-brazilian-real-extending-gains-targets-usd-brl-at-5-10-amid-fiscal-strain/
+[S12] Deutsche Bank reporting Bloomberg Línea 4 Dec: https://bloomberglinea-bloomberglinea-prod.cdn.arcpublishing.com/mercados/dolar-y-tasas-en-america-latina-los-paises-donde-deutsche-bank-preve-que-suban-y-bajen-en-2027/
+October 26 historical comparator only: https://www.exchangerates.org.uk/news/47581/2026-10-26-brazilian-real-forecast-deutsche-bank-sets-5-30-year-end-view-after-lula-surprise.html
+[S13] Avenue 16 Dec, dated comparator summary: https://connection.avenue.us/analises/insights-avenue/dolar-nos-ultimos-24-meses/
+
+
+ADDITIONAL SCOUT VALIDATION SOURCES — OWNER REOPENED 18 DEC (newly discovered older publications flagged in tape)
+[A1] Estadão 17 Dec FGV labor survey, Portal do Holanda readable relay: https://www.portaldoholanda.com.br/economia/fgv-461-dizem-que-esta-dificil-conseguir-trabalho-323-esperam-mercado-igual-em-6-meses
+[A2] Money Times 17 Dec Galípolo Q&A and fiscal/QPC cutoff: https://www.moneytimes.com.br/nao-somos-sommeliers-de-politica-fiscal-galipolo-fala-sobre-pacote-do-governo-e-expoe-desafios-de-trabuco-jcav/
+[A3] FGV primary ICOMEX 16 Dec: https://portalibre.fgv.br/noticias/crescimento-das-importacoes-foi-influenciado-pela-compra-de-plataformas-e-o-petroleo
+[A4] UOL 15 Dec wage projection/decree pending: https://economia.uol.com.br/noticias/redacao/2026/12/15/salario-minimo-de-2027-veja-quais-beneficios-terao-reajuste.ghtm
+[A5] InfoMoney 14 Dec institutional workweek/tax/climate estimates: https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/
+[A6] Congress official full-sanction status: https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-6155-2026
+Official corrected law: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm
+[A7] XP original 11 Dec: https://conteudos.xpi.com.br/economia/pacote-fiscal-ajuste-sera-feito-majoritariamente-pelo-lado-da-receita/
+MS and XP 11 Dec comparison: https://www.infomoney.com.br/economia/pacote-ajuste-fiscal-2027-divida-publica/
+[A8] Bloomberg Línea 30 Nov Daycoval study: https://www.bloomberglinea.com.br/brasil/fim-da-escala-6x1-pode-somar-05-ponto-ao-ipca-de-2027-e-reduzir-pib-calcula-daycoval/
+[A9] Ministry of Finance 25 Nov, RFB 24 Nov release: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/arrecadacao-das-receitas-federais-em-outubro-soma-r-293-975-bilhoes
+RFB monthly official report: https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-out-2026.pdf
+[A10] BCB original RPM tables/boxes [P1]; prior/current fan comparison also Veja 17 Dec: https://veja.abril.com.br/economia/banco-central-corta-pela-metade-projecao-do-pib-de-2027-e-ve-inflacao-de-51/
+[A11] InfoMoney 15 Dec banks/strategists minutes reaction: https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/
+[A12] Paulo Gala 15 Dec economist analysis: https://www.paulogala.com.br/ata-copom-dezembro-2026/
+[A13] SpaceMoney 17 Dec DI closes, Vital, bond sale: https://www.spacemoney.com.br/economia/macroeconomia/juros-futuros-recua-dolar-fraco/
+[A14] Seu Dinheiro 9 Dec B3 Copom options historical snapshot: https://www.seudinheiro.com/2026/economia/copom-mantem-taxa-selic-em-1375-na-ultima-reuniao-de-2026-mlim/
+[A15] Investing.com Brazil 5Y USD CDS dated close series: https://www.investing.com/rates-bonds/brazil-cds-5-years-usd-historical-data
+WGB 17 Dec 00:15 GMT update (lagged 149.46 mark) https://www.worldgovernmentbonds.com/country/brazil/ ; historical page rendered chart values unavailable https://www.worldgovernmentbonds.com/cds-historical-data/brazil/5-years/
+[A16] Milenio/Reuters 17 Dec MXN and LatAm risk: https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-17-diciembre-2026
+[A17] Treasury official PAF notice 16 Dec: https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/avisos-de-pauta/2026/dezembro/tesouro-nacional-divulga-plano-anual-de-financiamento-paf-da-divida-publica/
+[A18] UOL 11 Dec Marcos Praça: https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/11/dolarbolsaibovespafechamento11dezembro2026.ghtm
+[A19] Forbes BofA revision history and economics: https://forbes.com.br/forbes-money/2026/12/2027-sera-um-ano-perdido-para-o-brasil-diz-bank-of-america/
+[A20] FXStreet 30 Nov SocGen attributed EM tactical level (AI-assisted, editor-reviewed; no underlying proprietary original): https://www.fxstreet.com/news/brazilian-real-further-gains-eyed-against-us-dollar-societe-generale-202611301417
+[A21] JB dated 4 Dec Itaú report: https://www.jb.com.br/colunistas/o-outro-lado-da-moeda/2026/12/1061745-mercado-nao-viu-e-nao-gostou-do-pacote-fiscal.html
+[A22] InfoMoney 26 Nov Goldman return decomposition/horizons: https://www.infomoney.com.br/mercados/real-dolar-goldman-retorno-209-12-meses/
+
+[A23] Reuters 26 Nov October external accounts: https://economia.uol.com.br/noticias/reuters/2026/11/26/brasil-registra-deficit-em-conta-corrente-de-us3966-bi-em-outubro-diz-bc.htm
+
+[R1] UOL 17 Dec 22:37 BRT, final LDO vote: https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm
+[R2] UOL 17 Dec 22:36 BRT, final LOA vote, raw/adjusted balances, execution of spending limits: https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-orcamento-2027.ghtm
+[R3] Official Senate/Câmara CMO report 17 Dec (committee-stage details; final votes separately confirmed): https://www12.senado.leg.br/noticias/materias/2026/12/17/comissao-conclui-orcamento-de-2027-que-sera-votado-hoje-pelo-congresso
+https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional
+[R4] Official continuous inflation-target rule Decree 12,079/2024 arts 2,6 and BCB 10 July 2025 letter: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm
+https://www.bcb.gov.br/content/controleinflacao/controleinflacao_docs/carta_aberta/OF_CIO_17431_2025_BCB_SECRE_01.pdf
+BCB historical monthly target table: https://www.bcb.gov.br/controleinflacao/historicometas
+[R5] Reuters 17 Dec Wall Street final markets report, Boursorama French relay 22:47 Paris: https://www.boursorama.com/bourse/actualites/wall-street-termine-en-nette-hausse-portee-par-la-tech-f9397dcb22d2fb92891275c785ea2686
+[R6] Reuters 17 Dec ECB decision/risk assets: https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/
+[R7] Reuters comparable USD/BRL cash closes 30 Nov and 9 Dec: https://economia.uol.com.br/noticias/reuters/2026/11/30/dolar-a-vista-fecha-em-alta-de-100-a-r55702-na-venda.htm
+https://economia.uol.com.br/noticias/reuters/2026/12/09/dolar-a-vista-fecha-em-baixa-de-070-a-r56843-na-venda.amp.htm
+[R8] B3 Bora Investir 17 Dec commodity-oriented demand commentary (not net foreign transaction data): https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567/
+[R9] Agência Brasil 17 Dec Durigan Simples costs, distinct scope and phase-in: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples
+[R10] Safra editorial 17 Dec correlation of FX move and target commitment: https://oespecialista.safra.com.br/dolar-cai-galipolo-meta-inflacao-pessoas-expostas/
+[R11] Ministry of Finance original panda bond issuance, 10 Dec, updated 14 Dec, scheduled settlement: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1/
+[R12] Reuters 10 Dec final US stock closes, AI financing and Fed worries: https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/
+[R13] Federal Reserve official meeting calendar (2027 January 26–27): https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 
 <<BRL_TRADING_END>>
