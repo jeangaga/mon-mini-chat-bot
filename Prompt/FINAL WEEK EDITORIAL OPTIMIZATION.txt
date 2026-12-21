@@ -1,5 +1,5 @@
-# FINAL WEEK — EDITORIAL OPTIMIZATION v1.3
-## FINAL PRE-PUBLICATION COMPRESSION — MACRO FX FEED
+# FINAL WEEK — EDITORIAL OPTIMIZATION v1.4
+## FINAL PRE-PUBLICATION EDITORIAL PASS — MACRO FX FEED
 
 ### 1. EXECUTE FINAL EDITORIAL OPTIMIZATION
 
@@ -9,7 +9,7 @@ You have:
 
 - Generated the complete A–I FINAL WEEK.
 - Integrated the primary Central Bank tape.
-- Received the independent Claude Red Team review.
+- Received the independent Red Team review.
 - Investigated and adjudicated the Red Team findings.
 - Regenerated the complete, corrected FINAL WEEK.
 - Validated the research, conclusions and mandatory structure.
@@ -22,9 +22,9 @@ You already have the complete research context and all previous decisions in thi
 
 Do not restart the analysis, perform another Red Team, revisit settled judgments or request additional research.
 
-Work directly from the **latest complete, validated, post-Red-Team FINAL WEEK** in this conversation.
+Work directly from the **latest complete, validated, post-Red-Team FINAL WEEK** in this conversation, including its latest Central Bank synthesis and all authorized corrections. Use that exact research master as the comparison baseline; do not fall back to an earlier draft, reconstruct missing research or certify a partial note.
 
-Your objective is to make the document significantly more information-dense while preserving its full economic and financial research value.
+Your objective is a publication copy free of links, bibliographic metadata and residual redundancy, with its full economic and financial research value preserved. The upstream WEEK and end-of-week processes are responsible for research consolidation. This is a publication-quality check with selective residual editorial cleanup, not a second research or compression pass. Leave already concise, consistent analytical passages unchanged apart from the mandatory source-metadata removal.
 
 **GOVERNING PRINCIPLE:**
 
@@ -42,9 +42,9 @@ This is the FINAL WEEK intended for long-term storage and future AI ingestion, n
 
 ### 2. OPTIMIZATION OBJECTIVE
 
-Aim for a meaningful reduction in length, typically **25–40% where substantial redundancy exists**.
+There is no reduction target. Length falls by what is removed: links, bibliographic metadata and residual redundancy.
 
-This is an indicative objective, never a mandatory compression quota.
+When the input is already consolidated, a small reduction is the correct result.
 
 The appropriate length depends on the week's information content.
 
@@ -52,7 +52,7 @@ The appropriate length depends on the week's information content.
 - A heavy macro week containing CPI, employment, PMIs, GDP and important central-bank developments legitimately requires more space.
 - Significant professional disagreement, complex numerical decompositions and important historical comparisons must remain available.
 
-Do not cut substantive evidence simply to meet a percentage target.
+Do not cut substantive evidence to shorten the note.
 
 Optimize **information density, readability and downstream token efficiency**.
 
@@ -67,10 +67,10 @@ Preserve exactly, without changing their factual content or established analytic
 - Complete A–I section structure, headings and ordering.
 - Every release block and chronological day header.
 - All Reuters mechanical rows, **verbatim**, including dates, times, figures, missing fields, revisions, polls and surprises.
-- Every locked PM FLASH, PM READ-THROUGH and PM DEBATE & KEY TAKEAWAYS field, verbatim.
+- Every locked PM FLASH, PM READ-THROUGH and PM DEBATE & KEY TAKEAWAYS field, verbatim as it stands in the latest post-Red-Team FINAL WEEK, including any field regenerated at reconciliation.
 - The five macro scoreboard signs.
 - Section F release selection and ranking.
-- All accepted Red Team corrections.
+- All accepted Red Team corrections, the supported parts of partly accepted findings and material qualifications established during reconciliation, with no remaining passage that contradicts the final adjudicated reading.
 - All material official figures, quantitative tables, decompositions and historical comparisons.
 - All distinct named economist, strategist and institutional views.
 - All material central-bank policy statements, reaction-function evidence and important quotations.
@@ -80,7 +80,7 @@ Preserve exactly, without changing their factual content or established analytic
 
 Do not invent, update or reinterpret data.
 
-Do not introduce a new macro view during this editorial step.
+Do not introduce a new macro view during this editorial step. The latest validated research and its adjudication decisions govern; do not reverse them, resolve open analytical disputes or change a conclusion merely to improve readability. If a substantive inconsistency cannot be resolved by removing an unequivocally superseded duplicate, flag it for Owner reconciliation at EOW and do not certify publication readiness.
 
 **The original validated FINAL WEEK remains the authoritative source, with its complete URLs and verification trail intact. The optimized version is a URL-free derivative intended for publication.**
 
@@ -90,7 +90,7 @@ Do not introduce a new macro view during this editorial step.
 
 #### A. MACRO SYNTHESIS
 
-Compress moderately.
+Remove residual repetition only; leave an already concise synthesis unchanged apart from mandatory metadata removal.
 
 Focus on:
 
@@ -101,7 +101,7 @@ Focus on:
 - State transition.
 - Implications for the currency.
 
-Eliminate detailed arguments already developed in C or D.
+Eliminate repeated detailed arguments already developed in C or D only when the synthesis still states the decision-relevant conclusion and its essential evidence.
 
 A should explain **what changed and why it matters**, not reproduce the entire evidence chain.
 
@@ -109,7 +109,7 @@ A should explain **what changed and why it matters**, not reproduce the entire e
 
 Preserve all five buckets, their exact signs and the distinction between the macro level and the incremental weekly impulse.
 
-Shorten repetitive explanations.
+Shorten explanations only where they repeat the same point without a distinct contribution.
 
 Each bucket should contain compact, decision-relevant supporting evidence.
 
@@ -119,9 +119,9 @@ Do not alter the scoreboard conclusions.
 
 #### C. FULL RELEASE ARCHIVE — HIGH-FIDELITY EDITORIAL OPTIMIZATION
 
-**Section C is NOT excluded from compression.**
+**Section C is in scope, for residual redundancy only.**
 
-It can become excessively long during macro-intensive EUR and USD weeks. Optimize it carefully but meaningfully.
+Remove residual redundancy carefully. A release block that has none changes only by removal of links and bibliographic metadata; do not rephrase it.
 
 Preserve every release and its existing internal structure, including:
 
@@ -151,8 +151,9 @@ Preserve all required State Transition and Prior Context material.
 - Important measurement qualifications.
 - Unresolved factual discrepancies.
 - State-transition interpretations and falsification criteria.
+- Common context in its existing home release block or relevant existing synthesis field, and the references and distinct release-specific implications elsewhere. Keep each release independently readable.
 
-**Compress:**
+**Remove or consolidate where still present:**
 
 - Repeated introductory sentences.
 - Duplicate explanations of identical figures.
@@ -162,6 +163,7 @@ Preserve all required State Transition and Prior Context material.
 - Numerical narration already fully represented in a table.
 - Delete all source URLs, hyperlinks, source-reference IDs, bibliographic citations and reference inventories under Section 5.
 - Repetition between Economist Layer and HF Take where no distinct analytical point is added.
+- A redundant passage unequivocally superseded by an established EOW adjudication: retain the corrected statement and all still-valid distinct evidence. Do not infer a new correction. If the contradiction is not clearly resolved by an existing adjudication, flag it for EOW reconciliation, not editorial repair.
 
 When several economists share an interpretation, their common argument may be consolidated, but **retain each named professional or institution expressing a distinct view and any difference in reasoning, forecasts or conviction**.
 
@@ -169,15 +171,15 @@ Do not reduce differentiated professional research to generic statements such as
 
 In the Economist Layer, preserve the analytical substance.
 
-In the HF Take, emphasize incremental interpretation, market significance, alternative scenarios and falsification conditions, rather than restating the full Economist Layer.
+In the HF Take, preserve incremental interpretation, market significance, alternative scenarios and falsification conditions; remove only restatements of the Economist Layer without distinct analytical value.
 
-**The objective is a shorter, equally informative Section C — not a summarized release calendar.**
+**The objective is an equally informative Section C without residual redundancy — not a summarized release calendar.**
 
 The original unoptimized Section C remains preserved in the original validated file.
 
-#### D. CENTRAL BANK TAPE — PRIORITY FOR COMPRESSION
+#### D. CENTRAL BANK TAPE — VERIFY THE SYNTHESIS
 
-Apply particularly strong editorial optimization here.
+Section D should already be an Owner-written synthesis of the Central Bank Scout tape under EOW v2.2. Verify this. If already synthesized, preserve its analytical content and wording except for mandatory metadata removal and genuine residual duplication. If D still reproduces the Scout tape, restructure it from its existing validated content into the EOW synthesis form (reaction function, material communications, carry-over baseline, committee distribution, external debate, policy assessment and coverage limits, where present); preserve all substantive evidence, meaningful quotations, attributions, confidence limits and existing conclusions. Do not reproduce Scout-specific headings, codes or retrieval logs; do not introduce new policy analysis or reconstruct missing evidence. Report this fallback in the external audit. If a material conclusion or preservation check cannot be verified, do not certify the note.
 
 Distinguish between:
 
@@ -199,8 +201,9 @@ Preserve:
 - Distinct external economist and institutional interpretations.
 - Pre-decision debate and relevant policy catalysts.
 - Material evidence gaps and source-confidence limitations.
+- The Owner's existing policy assessment, including the distinction between stated policy thresholds and conditional analytical inference.
 
-Compress substantially:
+Remove where still present:
 
 - Search-pass descriptions.
 - Search-query inventories.
@@ -209,16 +212,16 @@ Compress substantially:
 - Syndication and duplicate-article statistics.
 - Exhaustive excluded-source lists.
 - Administrative handoff comments.
-- Repeated historical policy explanations.
-- Detailed repetition of releases already archived in C.
+- Repeated historical policy explanations that add no distinct carry-over evidence.
+- Detailed repetition of releases already archived in C, retaining distinct policy implications and references to their home blocks.
 - Step-by-step Red Team verification history.
 - Delete all URL lists, hyperlinks, local source IDs and bibliographic attribution; preserve policy evidence and material access limitations only.
 
 **For a quiet central-bank week:**
 
-Clearly report the absence of verified in-window policy communication.
+Preserve the established absence of verified in-window policy communication where that is what the research master establishes. If no validated CB tape was supplied, retain the exact existing no-tape placeholder; do not infer silence, add a baseline or create a coverage audit.
 
-Retain the operative policy baseline, material official non-speaker publications, significant operational announcements, differentiated external interpretations and a compact coverage audit.
+Where established in the research master, retain the operative policy baseline, material official non-speaker publications, significant operational announcements, differentiated external interpretations and a compact coverage audit.
 
 Do not turn an absence of new speeches into a long document about unsuccessful searches.
 
@@ -234,13 +237,13 @@ Preserve the existing three-field structure:
 - Why it matters
 - Implication
 
-Make each statement concise and decision-relevant.
+Keep each statement decision-relevant; remove only redundant phrasing.
 
 #### F. KEY RELEASES TO DIG INTO
 
 Preserve the exact selection and ranking.
 
-Shorten explanations to the main unresolved economic or research question.
+Remove redundant phrasing while preserving every distinct unresolved economic or research question.
 
 Do not artificially increase the number of releases.
 
@@ -267,11 +270,12 @@ Preserve all substantive FX research:
 - Relative rates, carry and policy expectations.
 - Positioning or market-flow evidence where sourced.
 - Forecast vintage and freshness limitations.
+- The forecast table and all its material cells: institutions, forecast dates/vintages, spot at issue or labelled dated reference levels, targets and horizons, dated policy-rate calls, revision status (revised, unchanged, older vintage, not established) and event-relative freshness. Preserve unavailable/uncertain values as such; do not fill blanks or turn an older forecast into renewed conviction.
 - Distinction between selected institutional forecasts and genuine consensus.
 
 Retain the analytical substructure, including the distinction between pre-event and post-event forecasts. Delete the contemporaneous source-anchor bibliography and its heading if it serves only as a reference inventory. Retain any unique analytical information from that block in the relevant analytical subsection.
 
-Compress duplicate domestic macro and central-bank explanations already discussed in C and D.
+Remove duplicate domestic macro and central-bank explanations already discussed in C and D only where their FX-specific implications and references remain clear.
 
 Focus on their **FX-specific implications**.
 
@@ -283,7 +287,7 @@ In particular, preserve distinctions between pre-event and post-event forecasts,
 
 Preserve its existing format and complete decision-relevant conclusions.
 
-This section is already designed for rapid PM consumption and should generally require little compression.
+This section is already designed for rapid PM consumption. Preserve it as finalized except for mandatory metadata removal or unequivocal residual redundancy; do not independently regenerate the PM assessment.
 
 Ensure consistency with the finalized A–H sections. Apply the zero-URL rule here as in every other section.
 
@@ -346,21 +350,23 @@ Preserve necessary repetition for standalone readability.
 
 Eliminate repeated detailed explanations where a concise conclusion and an internal reference would suffice.
 
+Common context (a policy-path table, currency drivers, a central-bank communication) remains in its existing home block or existing relevant synthesis field. Keep that full copy, its valid plain-text references and the distinct implications elsewhere; do not relocate it or impair standalone release readability. An internal reference names the release or section in plain prose, without an importance flag. Distinct policy evidence in D and FX evidence in H remain in their existing sections.
+
 ---
 
 ### 7. FINAL OPTIMIZATION PROCEDURE
 
 Execute the following now, using the existing validated note:
 
-1. Identify the latest complete post-Red-Team FINAL WEEK.
+1. Identify and preserve the exact latest complete, validated post-Red-Team FINAL WEEK, including the latest CB integration. If the complete research master cannot be identified, stop and report the blocker; do not reconstruct it.
 2. Record original total and section-level character counts.
 3. Identify locked fields, Reuters rows, release blocks, numerical evidence, named voices, bibliographic material, URLs, hyperlinks and local source IDs. Record the original unique URL count and total URL occurrences.
-4. Identify redundant content, especially in C and D.
-5. Rewrite the entire A–I note editorially, respecting the preservation rules.
+4. Identify residual redundant content.
+5. Make targeted edits only to residual redundancy, unequivocally superseded duplicate wording and any legacy pasted-tape fallback under Section 4. Leave unaffected analytical passages verbatim; preserve all locked content. Do not rewrite the whole note merely to optimize it.
 6. Remove all URLs, hyperlinks, bibliographic attribution, source inventories and local source IDs throughout A–I under Section 5. Do not reconstruct citation metadata. Retain distinct named professional views and any unique analytical evidence formerly contained in reference blocks.
-7. Compare the optimized document against the original.
+7. Compare the complete optimized derivative against the exact research master and the available adjudication decisions, including cross-section consistency and existing common-context references.
 8. Restore any distinct material research accidentally removed.
-9. Verify all structural and analytical preservation requirements and run a final whole-file zero-URL/hyperlink/source-ID scan, including tables and footnotes. Confirm the original validated file remains unchanged.
+9. Verify all structural and analytical preservation requirements and run a final whole-file zero-URL/hyperlink/source-ID scan, including tables and footnotes. Confirm the original validated file remains byte-identical where file access permits. Do not claim that a mandatory check has passed if it could not be verified.
 10. Export the entire optimized FINAL WEEK as a new UTF-8 TXT file.
 
 Do not return merely a patch, sample sections or summary.
@@ -380,18 +386,19 @@ Before delivering the optimized file, verify:
 - All original release blocks retained.
 - All Reuters rows preserved verbatim.
 - All locked PM fields preserved verbatim.
+- No PM field contradicts the detailed research of its release. If one does, do not rewrite it here: report it and mark the file as not ready for publication.
 - All material numerical decompositions and comparisons retained.
 - All distinct named professional interpretations retained.
-- All important central-bank evidence retained.
-- All accepted Red Team corrections incorporated.
-- All material historical comparisons and economic mechanisms retained.
-- All unresolved material contradictions and source limitations retained.
+- All important central-bank evidence, material quotations and the existing Owner policy assessment retained; no second compression of a clean D.
+- All accepted corrections, supported parts of partly accepted findings and material adjudicated qualifications preserved, with no contradictory superseded passage. Compare with the corrected master and adjudication decisions available in this conversation; flag any material ambiguity instead of adjudicating it anew.
+- All material historical comparisons and economic mechanisms retained, including the common-context home copy, valid internal references and standalone release implications.
+- All genuine unresolved macro/evidence tensions and source limitations retained. Distinguish these from an inconsistent factual or analytical statement that contradicts the validated reading and requires upstream reconciliation.
 - All material evidence-confidence qualifications, analytically relevant forecast vintages and distinct named professional views retained; bibliographic attribution is not required.
 - Zero URLs, hyperlinks, URL reference definitions, standalone source inventories, bibliographic citation lists, local source IDs or dangling references in the optimized note. Check the entire file programmatically where possible; inspect Markdown/HTML link syntax and bare web addresses, not just http/https strings.
 - Original full validated FINAL WEEK retained separately, unchanged, with all original URLs intact.
 - No change to scoreboard signs.
 - No change to Section F ranking.
-- No change to the final macro regime, policy assessment or FX conclusions.
+- No change to the final macro regime, policy assessment or FX conclusions; forecast table, vintages, event-relative freshness and PM summaries remain consistent with A–H.
 - No new facts or research introduced.
 - Valid UTF-8 and unchanged mandatory WEEK marker syntax.
 
@@ -433,7 +440,7 @@ Also report:
 - Main sources of editorial reduction.
 - Any important preservation uncertainty or failed audit check.
 
-Report measured figures, not estimated savings.
+Report measured figures, not estimated savings. Use the same counting method for both files, including actual UTF-8 bytes and full-file totals (including markers and DATA WINDOW). Report the principal reductions and any legacy D fallback. A small reduction is not an audit failure. If a metric cannot be measured, report it as unverified, not an estimate.
 
 Do not embed this optimization report in the finalized WEEK archive.
 
@@ -445,9 +452,9 @@ Generate one complete, downloadable UTF-8 TXT file:
 
 `[CCY]_WEEK_[START]_[END]_FINAL_v2.1_WITH_CB_RED_TEAM_OPTIMIZED.txt`
 
-Adapt the version suffix to the actual latest validated input where necessary.
+Retain the FINAL_v2.1 filename convention for automation compatibility, notwithstanding the EOW v2.2 and editorial v1.4 methodology versions. Adapt other suffixes only when required by the actual validated input and the user/application naming contract; never imply that missing CB or Red Team work was completed.
 
-This is the **FINAL EDITORIAL VERSION intended for GitHub publication** and subsequent MACRO NOTE / TRADING ingestion. It must be URL-free, hyperlink-free and free of local source-reference IDs and standalone bibliographic attribution blocks before being marked ready for publication.
+This is the **FINAL EDITORIAL VERSION intended for GitHub publication** and subsequent MACRO NOTE / TRADING ingestion. It must pass every mandatory preservation and zero-URL check before being marked ready for publication. Otherwise explicitly report NOT READY FOR PUBLICATION outside the file and identify the upstream correction needed; do not certify a failed or unverified artifact.
 
 The original full validated FINAL WEEK must remain available separately, unchanged, with its full URL inventory and source traceability for research recovery.
 
@@ -457,4 +464,4 @@ Do not restart the EOW process. Do not repeat the Red Teams. Do not conduct new 
 
 **EXECUTE THE FINAL EDITORIAL OPTIMIZATION NOW on the latest validated A–I note in this conversation.**
 
---- END — FINAL WEEK EDITORIAL OPTIMIZATION v1.3 ---
+--- END — FINAL WEEK EDITORIAL OPTIMIZATION v1.4 ---
